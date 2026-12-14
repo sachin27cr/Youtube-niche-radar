@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Niche RPM Radar</title>
+<meta name="claude:search" content="A tool ranking YouTube niches by how much a US view pays: advertiser CPM, creator RPM, real median RPM, Q4 swing and faceless fit. Pick a niche to see what is trending in it and estimate monthly ad earnings. Paste a YouTube Data API key to scan the fastest-growing US videos and rising keywords per niche. Dark plum dashboard with range bars, like a niche finder or RPM calculator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1a0f1f;--bg2:#24152b;--bg3:#2f1d38;--ink:#fff;--mut:#c9b8d6;--rose:#ff8fa3;--dusk:#8f7aa8;--line:#3d2a47}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(24px,3.4vw,34px);font-weight:500;margin-bottom:8px}
+a{color:var(--rose)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.mut{color:var(--mut)}.small{font-size:13px}
+button,select,input{font:inherit;font-size:16px;color:var(--ink);background:var(--bg3);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:8px 12px}
+button{cursor:pointer}button:hover{border-color:var(--dusk)}
+:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+pre,.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{padding:40px 0 18px}
+header h1{font-size:clamp(32px,5.2vw,52px);font-weight:300;max-width:20ch}
+header h1 b{font-weight:700}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px 28px;margin-top:22px}
+.kpis div{min-width:140px}
+.kpis strong{display:block;font:700 clamp(26px,3.4vw,38px)/1 "Inter Tight",sans-serif}
+.kpis span{font-size:13px;color:var(--mut)}
+</style>
+<header class="wrap">
+  <h1>A US finance view pays up to <b>$17 per 1,000</b>. A music view pays about <b>$1</b>.</h1>
+  <p class="mut" style="max-width:68ch;margin:14px 0 0">20 YouTube niches ranked by what a US view earns the creator (RPM), with what's trending in each and an earnings calculator. Click any niche for details.</p>
+  <div class="kpis">
+    <div><strong>$5–17</strong><span>Finance US RPM (vidIQ)</span></div>
+    <div><strong>$10.22</strong><span>Highest real median RPM: Education (AIR, 300 channels)</span></div>
+    <div><strong>+60%</strong><span>Finance Q4 RPM swing (AIR)</span></div>
+    <div><strong>3–5×</strong><span>US view vs India/Brazil view (vidIQ)</span></div>
+  </div>
+</header>
+
+<style>
+#rank{padding-top:10px;padding-bottom:34px}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
+.ctrl label{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--mut)}
+.ctrl input[type=checkbox]{min-height:auto;width:20px;height:20px;accent-color:var(--rose)}
+.rows{display:grid;gap:2px}
+.row{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) 88px;gap:12px;align-items:center;padding:8px 10px;border-radius:8px;cursor:pointer;background:none;border:0;text-align:left;width:100%;min-height:44px}
+.row:hover,.row.on{background:var(--bg3)}
+.row .nm{font-weight:600;font-size:15px}
+.row .nm small{display:block;font-weight:400;color:var(--mut);font-size:12px}
+.track{position:relative;height:18px;background:var(--bg2);border-radius:9px}
+.bar{position:absolute;top:0;bottom:0;border-radius:9px;background:linear-gradient(90deg,var(--dusk),var(--rose))}
+.dot{position:absolute;top:-4px;width:4px;height:26px;background:#fff;border-radius:2px;transform:translateX(-2px)}
+.val{font:600 15px "Inter Tight",sans-serif;text-align:right}
+.axis{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) 88px;gap:12px;padding:0 10px;font-size:12px;color:var(--mut)}
+.axis .ticks{position:relative;height:16px}
+.axis .ticks span{position:absolute;transform:translateX(-50%)}
+.legend{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--mut);margin-top:10px}
+.legend i{display:inline-block;width:26px;height:10px;border-radius:5px;background:linear-gradient(90deg,var(--dusk),var(--rose));vertical-align:middle;margin-right:6px}
+.legend b{display:inline-block;width:4px;height:14px;background:#fff;vertical-align:middle;margin-right:6px}
+@media(max-width:620px){.row,.axis{grid-template-columns:minmax(0,1fr) 70px}.row .track,.axis .ticks{grid-column:1/-1;grid-row:2}.axis span.h{display:none}}
+</style>
+<section id="rank" class="wrap">
+  <h2>Ranked by US creator RPM</h2>
+  <div class="ctrl">
+    <select id="sort" aria-label="Sort by">
+      <option value="rpm">Sort: US RPM (midpoint)</option>
+      <option value="cpm">Sort: advertiser CPM (top)</option>
+      <option value="real">Sort: real median RPM</option>
+      <option value="fit">Sort: RPM × faceless fit</option>
+      <option value="hot">Sort: live momentum (needs scan)</option>
+    </select>
+    <label><input type="checkbox" id="faceless"> Faceless-friendly only (fit 4–5)</label>
+  </div>
+  <div class="axis"><span class="h"></span><div class="ticks" id="ticks"></div><span></span></div>
+  <div class="rows" id="rows"></div>
+  <div class="legend"><span><i></i>US RPM range (what you keep per 1,000 views)</span><span><b></b>Real median RPM, mixed-country audiences (AIR Media-Tech)</span></div>
+</section>
+
+<style>
+#detail{background:var(--bg2);padding:34px 0}
+.dgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px}
+@media(max-width:860px){.dgrid{grid-template-columns:minmax(0,1fr)}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:14px;margin:16px 0}
+.stats div{border-top:2px solid var(--line);padding-top:8px}
+.stats strong{display:block;font:700 24px/1.1 "Inter Tight",sans-serif}
+.stats span{font-size:13px;color:var(--mut)}
+.topics{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:10px}
+.topics li{background:var(--bg3);border-radius:8px;padding:10px 12px}
+.topics li small{display:block;color:var(--mut);font-size:13px}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:10px;background:var(--rose);color:#1a0f1f;font-weight:600;margin-right:6px}
+.tag.ev{background:var(--dusk);color:#fff}
+.calc{background:var(--bg3);border-radius:12px;padding:18px}
+.calc label{display:block;font-size:14px;color:var(--mut);margin:10px 0 4px}
+.calc input,.calc select{width:100%}
+.calc input[type=range]{min-height:auto;padding:0;accent-color:var(--rose)}
+.out{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
+.out strong{font:700 clamp(30px,4vw,42px)/1 "Inter Tight",sans-serif;color:var(--rose)}
+</style>
+<section id="detail">
+  <div class="wrap dgrid">
+    <div>
+      <p class="mut small" style="margin:0 0 6px">Selected niche</p>
+      <h2 id="dName"></h2>
+      <p id="dWhy" class="mut" style="margin:6px 0 0"></p>
+      <div class="stats" id="dStats"></div>
+      <h3 style="font-size:20px;font-weight:500">Trending now in this niche</h3>
+      <ul class="topics" id="dTopics"></ul>
+      <div id="dLive"></div>
+    </div>
+    <div class="calc">
+      <h3 style="font-size:20px;font-weight:500">Earnings calculator</h3>
+      <label for="cV">Views per month</label>
+      <input id="cV" type="number" inputmode="numeric" min="0" step="1000" value="250000">
+      <label for="cU">US share of viewers: <b id="cUv">70%</b></label>
+      <input id="cU" type="range" min="0" max="100" value="70">
+      <label for="cF">Format</label>
+      <select id="cF"><option value="long">Long-form (8+ min)</option><option value="short">Shorts</option></select>
+      <label for="cS">Season</label>
+      <select id="cS"><option value="1">Normal month</option><option value="1.5">Q4 peak (Nov–Dec)</option><option value="0.5">Early January dip</option></select>
+      <label for="cR">Your assumed US RPM ($)</label>
+      <input id="cR" type="number" min="0" step="0.1">
+      <div class="out">
+        <span class="mut small">Estimated ad revenue per month</span><br>
+        <strong id="cOut">$0</strong>
+        <p class="mut small" id="cRange" style="margin:6px 0 0"></p>
+        <p class="mut small" id="cYear" style="margin:2px 0 0"></p>
+      </div>
+      <p class="mut small" style="margin-top:12px">Non-US viewers are counted at ¼ of the US rate (vidIQ: US views earn 3–5× India/Brazil). Shorts use a separate $0.04–0.40 RPM band (Kineclip 2026). Q4 ×1.5 and January ×0.5 follow vidIQ's seasonal notes; actual swings vary by niche.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+#live{padding-top:34px;padding-bottom:34px}
+.drop{border:2px dashed var(--dusk);border-radius:12px;padding:20px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.drop.over{border-color:var(--rose);background:var(--bg2)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mut);font-weight:500;font-size:13px}
+td.n{text-align:right;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.chips span{background:var(--bg3);border:1px solid var(--line);border-radius:14px;padding:4px 10px;font-size:13px}
+.chips span b{color:var(--rose);font-weight:600;margin-left:6px}
+.steps{margin:10px 0 0;padding-left:20px;color:var(--mut)}
+.steps code{background:var(--bg3);padding:1px 6px;border-radius:4px;color:#fff}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<section id="live" class="wrap">
+  <h2>Live trend scan</h2>
+  <p class="mut" style="max-width:70ch;margin:0">Pulls the fastest-growing US videos from the last 7 days in every niche straight from the YouTube Data API, with rising title keywords and an estimated payout per video. Results are cached in this browser for 3 hours so reopening the page costs no quota.</p>
+  <div class="drop" style="margin-top:16px">
+    <div style="flex:1 1 260px"><label for="key" class="small mut">YouTube Data API key</label><br>
+      <input id="key" type="password" autocomplete="off" placeholder="Paste your key (AIza…)" style="width:100%"></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button id="saveKey">Save key</button>
+      <button id="scanAll" style="background:var(--rose);color:#1a0f1f;border-color:var(--rose);font-weight:600">Scan all niches</button>
+    </div>
+  </div>
+  <p class="small" id="scanInfo" style="margin:10px 0 0">No scan yet.</p>
+  <p class="mut small" id="quota" style="margin:2px 0 0"></p>
+  <div id="usChart"></div>
+</section>
+
+<style>
+footer{background:var(--bg2);padding:28px 0 40px;font-size:13px;color:var(--mut)}
+footer li{margin:4px 0}
+</style>
+<footer>
+  <div class="wrap">
+    <details>
+      <summary style="cursor:pointer;min-height:44px;display:flex;align-items:center;color:#fff">How to read these numbers, and sources</summary>
+      <p><b style="color:#fff">CPM</b> is what advertisers pay per 1,000 ad impressions. <b style="color:#fff">RPM</b> is what you keep per 1,000 total views, after YouTube's 45% cut and unmonetized views. "US RPM" comes from vidIQ where it gives one (finance, insurance, legal, real estate, health services) and from vidIQ's US history niche report. For other niches it's <i>derived</i> as CPM × 0.34, the ratio in vidIQ's own Tier-1 table. "Real median" is AIR Media-Tech's measured median from 3,595 channel-months, May 2025–May 2026, across mixed-country audiences. Niches marked * have fewer than 10 channels. Blog rankings often claim $20–60 RPM; real medians are far lower, so plan with the lower end. Live scans use YouTube search ordered by view count, US region, English, last 7 days, two queries per niche; "views/day" is total views divided by days since upload, and est. payout is views × the niche's midpoint RPM (Shorts at the Shorts estimate). Faceless fit (1–5) is Claude's estimate of how well the niche works with AI voiceover, stock footage and code-made visuals.</p>
+      <ul>
+        <li><a href="https://www.vidiq.com/blog/post/most-profitable-youtube-niches">vidIQ: Highest-paying YouTube niches in 2026</a></li>
+        <li><a href="https://air.io/en/air-data-findings/which-youtube-niche-makes-the-most-money-in-2026-ranked-by-real-rpm-and-cpm">AIR Media-Tech: real RPM by niche, 300 channels</a></li>
+        <li><a href="https://vidiq.com/youtube-niches/history/">vidIQ niche report: History</a></li>
+        <li><a href="https://kineclip.com/blog/youtube-rpm-by-niche-faceless/">Kineclip: Shorts RPM by niche</a></li>
+        <li><a href="https://blog.google/products-and-platforms/products/youtube/youtube-top-trends-creators-songs-2026/">YouTube 2026 US end-of-year lists</a></li>
+        <li><a href="https://www.nerdwallet.com/news">NerdWallet news (Dec 2026 Fed hike, November jobs)</a></li>
+        <li><a href="https://www.aitoolsrecap.com/Month/december">AI Tools Recap, December 2026</a></li>
+        <li><a href="https://www.buildfastwithai.com/blogs/ai-weekly-recap-week-06-december-2026">Build Fast with AI weekly recap, 6 Dec 2026</a></li>
+        <li><a href="https://kworb.net/youtube/trending_overall.html">Kworb YouTube trending</a> · <a href="https://trendoday.com/youtube/2026/12/13">Trendoday YouTube US, 13 Dec</a></li>
+      </ul>
+    </details>
+  </div>
+</footer>
+
+<script>
+{
+const S={vidiq:'vidIQ 2026',air:'AIR Media-Tech',yt:'YouTube 2026 US year-end list',nw:'NerdWallet, Dec 2026',fox:'Fidelity via FOX 13',ai:'AI Tools Recap, Dec 2026',bf:'Build Fast with AI, 6 Dec 2026',kw:'Kworb, 13 Dec 2026',td:'Trendoday, 9–13 Dec 2026',kip:'Kiplinger 2026 review',vh:'vidIQ History report'};
+// cpm [lo,hi] US advertiser CPM; rpm [lo,hi] US creator RPM; dr = rpm derived; real = AIR median (mixed countries); q4 = AIR Q4 swing; fit = faceless fit (Claude's estimate); sh = Shorts RPM estimate
+const N=[
+{id:'finance',n:'Personal finance & investing',cpm:[15,50],rpm:[5,17],real:2.01,rs:1,q4:'+60%',fit:5,sh:.35,why:'Banks, brokers and card issuers bid hardest for US viewers who are about to move money.',t:[
+ ['Fed raised rates 0.25 pt in December to 4.00–4.25%: what it means for savings, loans and mortgages','nw',1],
+ ['US hiring fell by 6,000 in November: recession and job-security explainers','nw',1],
+ ['Year-end 401(k) and IRA top-ups, 2027 contribution limits and tax moves','',0],
+ ['Affordability squeeze and the "K-shaped economy"','kip',1],
+ ['New Year debt-payoff and budgeting plans (January search spike)','',0]]},
+{id:'insurance',n:'Insurance',cpm:[20,50],rpm:[7,17],fit:4,sh:.3,why:'Insurer customer lifetime values are huge, so they outbid almost everyone.',t:[
+ ['Retiree health-care costs for 2026 retirees up 7.5% (Fidelity estimate)','fox',1],
+ ['2027 health plan and Medicare changes explained','',0],
+ ['Home and auto premiums rising: how to cut your bill','',0]]},
+{id:'legal',n:'Legal',cpm:[15,45],rpm:[5,15],fit:3,sh:.25,why:'Law firms pay premium rates for injury, immigration and tenant-rights audiences.',t:[
+ ['"Lawyer explains" breakdowns of viral court cases','',0],
+ ['Tenant, workplace and consumer-rights explainers','',0]]},
+{id:'realestate',n:'Real estate & mortgages',cpm:[15,40],rpm:[5,13],fit:5,sh:.3,why:'Mortgage lenders and brokers chase buyers in a rate-sensitive market.',t:[
+ ['Mortgage rates after the December Fed hike: buy now or wait?','nw',1],
+ ['Housing market 2027 forecasts by metro (data-driven, code-friendly)','',0]]},
+{id:'saas',n:'B2B software & SaaS',cpm:[10,30],dr:1,fit:4,sh:.25,why:'SaaS customers are worth thousands a year, so CPMs run high on small audiences.',t:[
+ ['AI agents inside business tools: CRM, support, accounting','',0],
+ ['Tool comparisons and "I replaced X with Y" videos','',0]]},
+{id:'ai',n:'AI & emerging tech',cpm:[10,25],dr:1,fit:5,sh:.25,why:'Software and cloud advertisers, plus a fast news cycle that keeps search demand high.',t:[
+ ['Google DeepMind released Nano Banana 3 (layer-by-layer image editing), 9 Dec','ai',1],
+ ['Alibaba published the first Qwen4 open weights; FLUX 3.1 Video launched','bf',1],
+ ['Nvidia, Microsoft, OpenAI and Notion launched the Interoperable Context standard','ai',1],
+ ['Anthropic pushed its next pre-training run to January and set out AI-law principles','ai',1]]},
+{id:'mmo',n:'Make money online & marketing',cpm:[10,25],dr:1,fit:4,sh:.25,why:'Course sellers, ad platforms and fintechs target this audience. Heavy competition.',t:[
+ ['AI side hustles and automation income experiments','',0],
+ ['New Year "how I\'d make my first $1,000" videos (January spike)','',0]]},
+{id:'crypto',n:'Cryptocurrency',cpm:[15,40],dr:1,fit:5,sh:.3,why:'Exchanges bid high, but ad policy limits some crypto advertisers, so RPM swings a lot.',t:[
+ ['Run the live scan: crypto topics change daily','',0],
+ ['Data-driven market recaps and on-chain explainers (code-made charts)','',0]]},
+{id:'education',n:'Education & science',cpm:[8,20],dr:1,real:10.22,q4:'barely moves',fit:5,sh:.15,why:'Highest real median RPM in AIR\'s 300-channel data, and adult viewers watch longer.',t:[
+ ['"How it works" animated explainers (engineering, space, the body)','',0],
+ ['Explainers tied to the news cycle: AI, space launches, the economy','',0]]},
+{id:'history',n:'History & documentaries',rpm:[3.6,9.6],fit:5,sh:.06,why:'vidIQ rates US demand for "history documentary" 94/100. Evergreen videos keep earning for years.',t:[
+ ['"History documentary" demand scored 94/100 (US)','vh',1],
+ ['Company rise-and-fall documentaries (business-doc crossover, higher CPM)','',0],
+ ['Dark and untold history, long sleep-length narrations','',0]]},
+{id:'tech',n:'Technology & gadgets',cpm:[5,30],dr:1,real:2.33,fit:4,sh:.25,why:'Wide range: consumer unboxings sit near $5–12 CPM, developer and enterprise content $20–30.',t:[
+ ['Holiday gift guides and Black Friday leftover deals (until 25 Dec)','',0],
+ ['CES 2027 previews (early January)','',0]]},
+{id:'auto',n:'Automotive',cpm:[10,25],dr:1,real:5.69,rs:1,fit:3,sh:.15,why:'Car makers, insurers and lenders all buy this audience.',t:[
+ ['Year-end car deals and best 2027 models','',0],
+ ['EV vs hybrid cost breakdowns','',0]]},
+{id:'health',n:'Health & wellness',cpm:[7,20],dr:1,real:1.23,fit:3,sh:.12,why:'Pays well on paper, but medical-misinformation policy and low real medians make it risky.',t:[
+ ['New Year fitness and nutrition resolutions (January spike)','',0]]},
+{id:'parenting',n:'Parenting & family',cpm:[8,15],dr:1,fit:3,sh:.08,why:'Baby and family brands pay well. Avoid "made for kids" content, which disables personalized ads.',t:[
+ ['Holiday toy and gift guides','',0]]},
+{id:'travel',n:'Travel',cpm:[4,14],dr:1,fit:3,sh:.08,why:'Airlines and hotels bid seasonally. Hard to automate without footage.',t:[
+ ['FIFA World Cup 2026 was a top US YouTube topic this year','yt',1]]},
+{id:'diy',n:'Product reviews & DIY',cpm:[4,15],dr:1,real:2.39,rs:1,q4:'+22%',fit:2,sh:.1,why:'Affiliate income often beats AdSense here.',t:[
+ ['"Squishy" was a top US trending topic in 2026','yt',1]]},
+{id:'beauty',n:'Beauty & fashion',cpm:[4,12],dr:1,fit:2,sh:.08,why:'Strong Q4 retail spike, but needs a face or hands on camera.',t:[
+ ['Holiday gift sets and get-ready-with-me videos','',0]]},
+{id:'gaming',n:'Gaming',cpm:[4,15],dr:1,real:2.05,fit:3,sh:.06,why:'Huge viral reach, low pay per view.',t:[
+ ['Grand Theft Auto VI: a top 2026 US trending topic','yt',1],
+ ['The Witcher 4 story trailer from The Game Awards 2026 is trending worldwide','kw',1],
+ ['Injustice 3 reveal, God of War Laufey trailer','kw',1],
+ ['Fortnite Winterfest 2026 starts 17 Dec','kw',1]]},
+{id:'entertainment',n:'Entertainment & vlogs',cpm:[2,8],dr:1,real:2.43,q4:'+4%',fit:3,sh:.06,why:'Easiest views, lowest pay.',t:[
+ ['Avengers: Doomsday in theaters 18 Dec: breakdowns and Easter eggs','td',1],
+ ['Spider-Man: Beyond the Spider-Verse and Godzilla x Kong: Supernova trailers','td',1],
+ ['The Backrooms, The Amazing Digital Circus, Michael Jackson, KATSEYE (2026 top topics)','yt',1]]},
+{id:'music',n:'Music',cpm:[1,3],dr:1,real:2.28,q4:'+21%',fit:4,sh:.04,why:'Lowest CPM, but long watch sessions. Includes sleep and frequency audio.',t:[
+ ['Grand Theft Auto VI: The Album tracks are charting','kw',1],
+ ['Sleep and focus soundscapes: long watch time per viewer','',0]]}
+];
+for(const x of N){if(x.dr)x.rpm=[+(x.cpm[0]*.34).toFixed(1),+(x.cpm[1]*.34).toFixed(1)];x.mid=(x.rpm[0]+x.rpm[1])/2}
+const MAX=18,esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id),money=v=>'$'+(v>=1000?Math.round(v).toLocaleString('en-US'):v.toFixed(v<10?2:0)),num=v=>Math.round(v).toLocaleString('en-US');
+let sel='finance',scan=null;
+try{sel=localStorage.getItem('nr-sel')||sel}catch(e){}
+if(!N.find(x=>x.id===sel))sel='finance';
+
+$('ticks').innerHTML=[0,3,6,9,12,15,18].map(v=>`<span style="left:${v/MAX*100}%">$${v}</span>`).join('');
+
+function hot(x){return scan&&scan.niches&&scan.niches[x.id]?scan.niches[x.id].totalViewsPerDay:0}
+function drawRows(){
+  const k=$('sort').value,f=$('faceless').checked;
+  let L=N.filter(x=>!f||x.fit>=4);
+  const key={rpm:x=>x.mid,cpm:x=>x.cpm?x.cpm[1]:0,real:x=>x.real||0,fit:x=>x.mid*x.fit,hot:x=>hot(x)}[k];
+  L=[...L].sort((a,b)=>key(b)-key(a));
+  $('rows').innerHTML=L.map(x=>{
+    const l=x.rpm[0]/MAX*100,w=(x.rpm[1]-x.rpm[0])/MAX*100;
+    const sub=k==='hot'&&scan?num(hot(x))+' views/day in scan':(x.dr?'derived from CPM':'reported RPM')+' · fit '+x.fit+'/5';
+    return `<button class="row${x.id===sel?' on':''}" data-id="${x.id}"><span class="nm">${esc(x.n)}<small>${sub}</small></span><span class="track"><span class="bar" style="left:${l}%;width:${Math.max(w,1)}%"></span>${x.real?`<span class="dot" style="left:${Math.min(x.real/MAX*100,100)}%" title="Real median $${x.real}"></span>`:''}</span><span class="val">$${x.rpm[0]}–${x.rpm[1]}</span></button>`}).join('');
+}
+$('rows').addEventListener('click',e=>{const b=e.target.closest('.row');if(!b)return;sel=b.dataset.id;try{localStorage.setItem('nr-sel',sel)}catch(e){}drawRows();drawDetail(true);$('detail').scrollIntoView({behavior:'smooth',block:'start'})});
+$('sort').addEventListener('change',drawRows);$('faceless').addEventListener('change',drawRows);
+
+function drawDetail(reset){
+  const x=N.find(y=>y.id===sel);
+  $('dName').textContent=x.n;$('dWhy').textContent=x.why;
+  const st=[
+    [x.cpm?`$${x.cpm[0]}–${x.cpm[1]}`:'n/a','US advertiser CPM'],
+    [`$${x.rpm[0]}–${x.rpm[1]}`,'US RPM'+(x.dr?' (derived)':'')],
+    [x.real?'$'+x.real+(x.rs?'*':''):'n/a','Real median RPM (AIR)'],
+    [x.q4||'n/a','Q4 swing (AIR)'],
+    [`$${x.sh.toFixed(2)}`,'Shorts RPM (est.)'],
+    [x.fit+'/5','Faceless fit']];
+  $('dStats').innerHTML=st.map(s=>`<div><strong>${s[0]}</strong><span>${s[1]}</span></div>`).join('');
+  $('dTopics').innerHTML=x.t.map(t=>`<li>${t[2]?'<span class="tag">Dec 2026</span>':'<span class="tag ev">Seasonal / evergreen</span>'}${esc(t[0])}${t[1]?`<small>Source: ${S[t[1]]}</small>`:'<small>Angle suggested by Claude, not a measured trend</small>'}</li>`).join('');
+  drawLive(x);
+  if(reset)$('cR').value=x.mid.toFixed(1);
+  calc();
+}
+function calc(){
+  const x=N.find(y=>y.id===sel),v=+$('cV').value||0,u=+$('cU').value/100,s=+$('cS').value,sh=$('cF').value==='short';
+  $('cUv').textContent=Math.round(u*100)+'%';
+  const geo=u+(1-u)/4;
+  const r=sh?x.sh:(+$('cR').value||0);
+  const m=v/1000*r*geo*s;
+  $('cOut').textContent=money(m);
+  if(sh){$('cRange').textContent=`Shorts at about $${x.sh.toFixed(2)} RPM. The same views as long-form at $${x.mid.toFixed(1)} would pay ${money(v/1000*x.mid*geo*s)}.`}
+  else{const lo=v/1000*x.rpm[0]*geo*s,hi=v/1000*x.rpm[1]*geo*s;$('cRange').textContent=`Range for this niche: ${money(lo)} – ${money(hi)}`+(x.real?` · at the real median ($${x.real}): ${money(v/1000*x.real*s)}`:'')}
+  $('cYear').textContent=`About ${money(m*12)} a year at this rate.`;
+}
+['cV','cU','cF','cS','cR'].forEach(i=>$(i).addEventListener('input',calc));
+
+function vidRows(list,x){
+  return `<div class="scroll"><table class="stack"><thead><tr><th>Video</th><th>Views</th><th>Views/day</th><th>Age</th><th>Est. ad payout</th></tr></thead><tbody>${list.map(v=>`<tr><td><a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}">${esc(v.title)}</a><br><span class="mut small">${esc(v.channel)}${v.isShort?' · Short':''}</span></td><td class="n">${num(v.views)}</td><td class="n">${num(v.viewsPerDay)}</td><td class="n">${(+v.ageDays).toFixed(1)}d</td><td class="n">${money(v.views/1000*(v.isShort?x.sh:x.mid))}</td></tr>`).join('')}</tbody></table></div>`;
+}
+function drawLive(x){
+  const d=scan&&scan.niches&&scan.niches[x.id];
+  const btn=`<button class="scanOne" data-id="${x.id}" style="margin-top:14px">${d?'Rescan':'Scan'} ${esc(x.n)} now (≈200 units)</button>`;
+  if(!d){$('dLive').innerHTML=`<p class="mut small" style="margin-top:14px">No live data yet for ${esc(x.n)}.</p>${btn}`;return}
+  $('dLive').innerHTML=`<h3 style="font-size:20px;font-weight:500;margin-top:22px">Live: rising keywords (last ${DAYS} days)</h3>
+  <p class="mut small" style="margin:2px 0 0">Scanned ${esc(new Date(d.at).toLocaleString())}</p>
+  <div class="chips">${(d.keywords||[]).map(k=>`<span>${esc(k.term)}<b>${num(k.viewsPerDay)}/day</b></span>`).join('')||'<span>No repeated keywords</span>'}</div>
+  <p class="mut small">${num(d.videoCount)} new videos · ${num(d.totalViewsPerDay)} views/day combined · median ${num(d.medianViewsPerDay)}/day · ${Math.round((d.shortsShare||0)*100)}% Shorts</p>
+  ${vidRows((d.videos||[]).slice(0,8),x)}${btn}`;
+}
+function drawUS(){
+  if(!scan||!scan.usTrending||!scan.usTrending.length){$('usChart').innerHTML='';return}
+  const L=[...scan.usTrending].sort((a,b)=>b.viewsPerDay-a.viewsPerDay).slice(0,12);
+  const ent=N.find(y=>y.id==='entertainment');
+  $('usChart').innerHTML=`<h3 style="font-size:20px;font-weight:500;margin:24px 0 8px">YouTube US trending chart, sorted by views per day</h3><p class="mut small" style="margin:0 0 8px">Payout estimated at the entertainment midpoint ($${ent.mid.toFixed(1)}), since most chart videos are entertainment, music or gaming.</p>${vidRows(L,ent)}`;
+}
+// ---------- Live YouTube Data API scanning ----------
+const API='https://www.googleapis.com/youtube/v3/',DAYS=7,PER=25,CACHE_H=3;
+const Q={finance:['personal finance','investing stocks retirement'],insurance:['insurance explained','medicare health insurance'],legal:['lawyer explains','legal rights explained'],realestate:['housing market mortgage rates','real estate investing'],saas:['software review business','best CRM software'],ai:['AI news','AI tools tutorial'],mmo:['make money online','side hustle'],crypto:['crypto news','bitcoin price analysis'],education:['science explained','how it works documentary'],history:['history documentary','untold history'],tech:['tech review','smartphone review'],auto:['car review','new car buying'],health:['health explained doctor','weight loss nutrition'],parenting:['parenting tips','baby essentials'],travel:['travel guide usa','travel vlog'],diy:['diy home improvement','product review'],beauty:['skincare routine','fashion haul'],gaming:['gaming news','gameplay walkthrough'],entertainment:['movie trailer breakdown','celebrity news'],music:['new music','official music video']};
+const STOP=new Set("a an the and or but of to in on for with at by from is are was were be been being this that these those it its i you he she we they me my your our their his her them us vs v how what why who when where which will can do does did not no yes new best top just more most than then so if as all any up out about into over after before it's i'm you're don't can't won't official video full episode ep part live 2025 2026 2027 shorts short ft feat".split(' '));
+let KEY='',busy=false;
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+KEY=store.get('nr-key','');if(KEY)$('key').value=KEY;
+scan=store.get('nr-scan2',null)||{niches:{},usTrending:[]};
+// quota counter, resets at midnight Pacific (YouTube's quota day)
+const pDay=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles'}).format(new Date());
+let q=store.get('nr-quota',{day:pDay(),used:0});if(q.day!==pDay())q={day:pDay(),used:0};
+function showQuota(){$('quota').textContent=`Quota used today in this browser: ≈${num(q.used)} of 10,000 units (resets at midnight Pacific, 1:30 PM IST).`}
+function spend(u){if(q.day!==pDay())q={day:pDay(),used:0};q.used+=u;store.set('nr-quota',q);showQuota()}
+async function yt(ep,params,cost){
+  params.key=KEY;
+  const r=await fetch(API+ep+'?'+new URLSearchParams(params));
+  spend(cost);
+  const j=await r.json().catch(()=>({}));
+  if(!r.ok){
+    const reason=(j.error&&j.error.errors&&j.error.errors[0]&&j.error.errors[0].reason)||'';
+    const msg=(j.error&&j.error.message)||('HTTP '+r.status);
+    if(reason==='quotaExceeded')throw new Error('Daily quota used up. It resets at midnight Pacific (1:30 PM IST).');
+    if(/API key not valid|keyInvalid/i.test(msg+reason))throw new Error('API key not valid. Check you copied the whole key.');
+    if(/referer|referrer/i.test(msg))throw new Error('Key blocked for this site. Add this page\'s address to the key\'s website restrictions in Google Cloud.');
+    if(/has not been used|disabled/i.test(msg))throw new Error('YouTube Data API v3 is not enabled for this key\'s project.');
+    throw new Error(msg);
+  }
+  return j;
+}
+function isoDur(s){const m=/P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/.exec(s||'');if(!m)return 0;const [d,h,mi,se]=m.slice(1).map(x=>+(x||0));return d*86400+h*3600+mi*60+se}
+function shape(v,now){
+  const sn=v.snippet,st=v.statistics||{},secs=isoDur(v.contentDetails&&v.contentDetails.duration);
+  const age=Math.max((now-new Date(sn.publishedAt))/864e5,.25),views=+(st.viewCount||0);
+  return {id:v.id,title:sn.title,channel:sn.channelTitle,published:sn.publishedAt,ageDays:+age.toFixed(2),views,viewsPerDay:Math.round(views/age),isShort:secs<180}
+}
+async function details(ids){
+  const out={};
+  for(let i=0;i<ids.length;i+=50){const j=await yt('videos',{part:'snippet,statistics,contentDetails',id:ids.slice(i,i+50).join(','),maxResults:50},1);for(const v of j.items||[])out[v.id]=v}
+  return out;
+}
+function keywords(vids,top=15){
+  const score={},count={};
+  for(const v of vids){
+    const w=(v.title.toLowerCase().match(/[a-z0-9$']+/g)||[]).filter(x=>!STOP.has(x)&&x.length>2);
+    const g=new Set(w);for(let i=0;i<w.length-1;i++)g.add(w[i]+' '+w[i+1]);
+    for(const t of g){score[t]=(score[t]||0)+v.viewsPerDay;count[t]=(count[t]||0)+1}
+  }
+  const ranked=Object.keys(score).filter(t=>count[t]>=2).sort((a,b)=>score[b]-score[a]||b.split(' ').length-a.split(' ').length);
+  const pick=[];
+  for(const t of ranked){if(pick.some(p=>p.includes(t)||t.includes(p)))continue;pick.push(t);if(pick.length===top)break}
+  return pick.map(t=>({term:t,titles:count[t],viewsPerDay:Math.round(score[t])}));
+}
+async function scanNiche(id){
+  const now=new Date(),after=new Date(now-DAYS*864e5).toISOString().replace(/\.\d+Z$/,'Z');
+  let ids=[];
+  for(const qq of Q[id]){
+    const j=await yt('search',{part:'id',q:qq,type:'video',order:'viewCount',regionCode:'US',relevanceLanguage:'en',publishedAfter:after,maxResults:PER},100);
+    ids.push(...(j.items||[]).map(i=>i.id&&i.id.videoId).filter(Boolean));
+  }
+  ids=[...new Set(ids)];
+  const det=await details(ids);
+  const vids=ids.filter(i=>det[i]).map(i=>shape(det[i],now)).sort((a,b)=>b.viewsPerDay-a.viewsPerDay);
+  const vpd=vids.map(v=>v.viewsPerDay).sort((a,b)=>a-b);
+  scan.niches[id]={at:now.toISOString(),videoCount:vids.length,totalViewsPerDay:vpd.reduce((a,b)=>a+b,0),medianViewsPerDay:vpd.length?vpd[vpd.length>>1]:0,shortsShare:vids.length?+(vids.filter(v=>v.isShort).length/vids.length).toFixed(2):0,keywords:keywords(vids),videos:vids.slice(0,15)};
+  store.set('nr-scan2',scan);
+}
+async function scanUS(){
+  const j=await yt('videos',{part:'snippet,statistics,contentDetails',chart:'mostPopular',regionCode:'US',maxResults:50},1);
+  const now=new Date();scan.usTrending=(j.items||[]).map(v=>shape(v,now));scan.usAt=now.toISOString();store.set('nr-scan2',scan);
+}
+const fresh=id=>{const d=scan.niches[id];return d&&(Date.now()-new Date(d.at))<CACHE_H*36e5};
+function info(t){$('scanInfo').textContent=t}
+function needKey(){if(KEY)return false;info('Paste your API key above and press Save key first.');$('key').focus();return true}
+async function run(list,force){
+  if(busy||needKey())return;busy=true;$('scanAll').disabled=true;
+  const todo=list.filter(id=>force||!fresh(id));
+  try{
+    for(let i=0;i<todo.length;i++){
+      const x=N.find(y=>y.id===todo[i]);info(`Scanning ${x.n} (${i+1} of ${todo.length})…`);
+      await scanNiche(todo[i]);drawRows();if(todo[i]===sel)drawDetail(false);
+    }
+    if(list.length>1){info('Fetching the US trending chart…');await scanUS();drawUS()}
+    info(todo.length?`Done. Scanned ${todo.length} niche${todo.length>1?'s':''}${list.length-todo.length?`; ${list.length-todo.length} were still fresh (under ${CACHE_H} h old) and reused.`:'.'}`:`All niches were scanned under ${CACHE_H} h ago, so cached results are shown. Use Rescan on a niche to force it.`);
+  }catch(e){info('Stopped: '+e.message)}
+  busy=false;$('scanAll').disabled=false;drawRows();drawDetail(false);
+}
+$('saveKey').addEventListener('click',()=>{KEY=$('key').value.trim();store.set('nr-key',KEY);info(KEY?'Key saved in this browser. Press Scan all niches, or Scan on any niche.':'Key cleared.')});
+$('scanAll').addEventListener('click',()=>{
+  const n=N.filter(x=>!fresh(x.id)).length;
+  if(n*201+1+q.used>10000){info(`A full scan needs about ${num(n*201)} units but only about ${num(Math.max(0,10000-q.used))} are left today. Scan single niches instead.`);return}
+  run(N.map(x=>x.id),false);
+});
+$('detail').addEventListener('click',e=>{const b=e.target.closest('.scanOne');if(b)run([b.dataset.id],true)});
+showQuota();
+{const ages=Object.values(scan.niches).map(d=>new Date(d.at));if(ages.length)info(`Showing cached results for ${ages.length} niche${ages.length>1?'s':''}, newest from ${new Date(Math.max(...ages)).toLocaleString()}.`);else if(!KEY)info('Paste your API key above to start.')}
+
+drawRows();drawDetail(true);drawUS();
+}
+</script>
+</body>
+</html>
