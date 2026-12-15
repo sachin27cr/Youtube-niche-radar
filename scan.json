@@ -1,0 +1,6710 @@
+{
+ "generated": "2026-12-15T10:30:36.848454+00:00",
+ "days": 7,
+ "region": "US",
+ "niches": {
+  "finance": {
+   "at": "2026-12-15T10:30:36.848454+00:00",
+   "queries": [
+    "personal finance",
+    "investing stocks retirement"
+   ],
+   "videoCount": 50,
+   "totalViewsPerDay": 1812077,
+   "medianViewsPerDay": 18644,
+   "shortsShare": 0.7,
+   "keywords": [
+    {
+     "term": "money",
+     "titles": 8,
+     "viewsPerDay": 567173
+    },
+    {
+     "term": "gold",
+     "titles": 7,
+     "viewsPerDay": 350446
+    },
+    {
+     "term": "wealth",
+     "titles": 3,
+     "viewsPerDay": 259444
+    },
+    {
+     "term": "loan",
+     "titles": 6,
+     "viewsPerDay": 243875
+    },
+    {
+     "term": "need",
+     "titles": 3,
+     "viewsPerDay": 230696
+    },
+    {
+     "term": "motivation",
+     "titles": 2,
+     "viewsPerDay": 214221
+    },
+    {
+     "term": "jewellery",
+     "titles": 3,
+     "viewsPerDay": 213042
+    },
+    {
+     "term": "rich",
+     "titles": 2,
+     "viewsPerDay": 182372
+    },
+    {
+     "term": "interest",
+     "titles": 4,
+     "viewsPerDay": 177604
+    },
+    {
+     "term": "lakh",
+     "titles": 3,
+     "viewsPerDay": 162919
+    },
+    {
+     "term": "investing",
+     "titles": 2,
+     "viewsPerDay": 160812
+    },
+    {
+     "term": "should",
+     "titles": 3,
+     "viewsPerDay": 149084
+    },
+    {
+     "term": "use",
+     "titles": 2,
+     "viewsPerDay": 116287
+    },
+    {
+     "term": "free",
+     "titles": 2,
+     "viewsPerDay": 114616
+    },
+    {
+     "term": "explained",
+     "titles": 4,
+     "viewsPerDay": 112741
+    }
+   ],
+   "videos": [
+    {
+     "id": "r9z95oIdK9Y",
+     "title": "പണം കൈയിൽ നിൽക്കാത്തതിന് പിന്നിലെ ഈ ശീലങ്ങൾ | #money #motivation #facts #shortsfeed #inspiration",
+     "channel": "Mr UG",
+     "published": "2026-12-08T14:00:29Z",
+     "ageDays": 6.85,
+     "views": 1307574,
+     "likes": 4500,
+     "comments": 54,
+     "viewsPerDay": 190768,
+     "durationSec": 15,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "p5a9cOr1wi0",
+     "title": "How Much Money Do You Need to Be Called Rich in India?| The Real Game Of Wealth",
+     "channel": "Hungry Investor",
+     "published": "2026-12-12T10:16:12Z",
+     "ageDays": 3.01,
+     "views": 462034,
+     "likes": 6774,
+     "comments": 1674,
+     "viewsPerDay": 153499,
+     "durationSec": 51,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "f8XgCXC2Va8",
+     "title": "Price vs Value: Understand This Before Investing",
+     "channel": "Krishan Sharma ",
+     "published": "2026-12-12T05:41:14Z",
+     "ageDays": 3.2,
+     "views": 419190,
+     "likes": 4584,
+     "comments": 37,
+     "viewsPerDay": 130958,
+     "durationSec": 56,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "p_z9-5peQJs",
+     "title": "😱 Gold Jewellery Bank Lo Petti… Interest Lekunda Money Use Cheyocha?",
+     "channel": "Vishnu Deekonda",
+     "published": "2026-12-12T11:50:02Z",
+     "ageDays": 2.94,
+     "views": 337774,
+     "likes": 8241,
+     "comments": 0,
+     "viewsPerDay": 114700,
+     "durationSec": 59,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "76-BPxOqu58",
+     "title": "Wall Street Is Warning About Another Lost Decade. Should You Worry?",
+     "channel": "Erin Talks Money | Erin Moriarity",
+     "published": "2026-12-10T14:45:21Z",
+     "ageDays": 4.82,
+     "views": 541326,
+     "likes": 4764,
+     "comments": 636,
+     "viewsPerDay": 112236,
+     "durationSec": 1453,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "1csilTvz4nU",
+     "title": "₹50 Lakh Home: Cash Payment or Home Loan? Which Is Smarter?",
+     "channel": "MoneyMinded.official",
+     "published": "2026-12-09T12:30:10Z",
+     "ageDays": 5.92,
+     "views": 583624,
+     "likes": 13380,
+     "comments": 66,
+     "viewsPerDay": 98635,
+     "durationSec": 65,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "_Ng-65sTHFI",
+     "title": "Buying gold jewellery? STOP! Don't let the jewellery shop fool you. 🚨",
+     "channel": "Devendhar Gundeti",
+     "published": "2026-12-13T03:30:33Z",
+     "ageDays": 2.29,
+     "views": 191401,
+     "likes": 4206,
+     "comments": 32,
+     "viewsPerDay": 83519,
+     "durationSec": 98,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "_45oUAIht3Y",
+     "title": "Marathi Comedy Whatsapp Status5#marathi#whatsappstatus#trending #comedy #shorts#youtubeshorts#short",
+     "channel": "Marathi_meme_world",
+     "published": "2026-12-10T07:14:56Z",
+     "ageDays": 5.14,
+     "views": 426544,
+     "likes": 0,
+     "comments": 30,
+     "viewsPerDay": 83052,
+     "durationSec": 6,
+     "isShort": true,
+     "categoryId": "23"
+    },
+    {
+     "id": "XlNCw513W5k",
+     "title": "Tax-Free Returns or Higher Wealth? What's Better?",
+     "channel": "Budget Padmanaban",
+     "published": "2026-12-13T05:30:34Z",
+     "ageDays": 2.21,
+     "views": 168037,
+     "likes": 1949,
+     "comments": 49,
+     "viewsPerDay": 76091,
+     "durationSec": 49,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "UvoJ0CKgrUs",
+     "title": "Trump is GAMBLING YOUR 401k!",
+     "channel": "Farron Balanced",
+     "published": "2026-12-14T04:00:03Z",
+     "ageDays": 1.27,
+     "views": 92794,
+     "likes": 6735,
+     "comments": 663,
+     "viewsPerDay": 72996,
+     "durationSec": 158,
+     "isShort": true,
+     "categoryId": "25"
+    },
+    {
+     "id": "xjCjKnFV9Tc",
+     "title": "$300k is (still) ALL YOU NEED live off dividends FOREVER [Best Monthly Dividend ETF Portfolio 2027]",
+     "channel": "Investing Simplified - Professor G",
+     "published": "2026-12-08T14:00:27Z",
+     "ageDays": 6.85,
+     "views": 496740,
+     "likes": 6389,
+     "comments": 415,
+     "viewsPerDay": 72471,
+     "durationSec": 1174,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "IPwN1ZCEvD4",
+     "title": "Same $10,000, Three Different Lives: What Made the Difference?",
+     "channel": "Sonju Sir",
+     "published": "2026-12-09T23:21:11Z",
+     "ageDays": 5.46,
+     "views": 365301,
+     "likes": 0,
+     "comments": 138,
+     "viewsPerDay": 66845,
+     "durationSec": 165,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "o8ULlzEvTHI",
+     "title": "₹1 Lakh Ki Diamond Ring Bechoge Toh Kitna Milega?! 💎 Gold vs Diamond #shorts",
+     "channel": "PAISAPATAL",
+     "published": "2026-12-13T02:00:26Z",
+     "ageDays": 2.35,
+     "views": 107451,
+     "likes": 833,
+     "comments": 3,
+     "viewsPerDay": 45640,
+     "durationSec": 39,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "nXNO-WtPNkA",
+     "title": "🚨 Gold Loan Auction Alert! Banks Selling Pledged Gold? | LTV Rules Explained #GoldLoan #Shorts",
+     "channel": "SmartSIP With Vikas",
+     "published": "2026-12-10T04:06:42Z",
+     "ageDays": 5.27,
+     "views": 212500,
+     "likes": 1488,
+     "comments": 11,
+     "viewsPerDay": 40349,
+     "durationSec": 65,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "3O_C5lDCcJE",
+     "title": "Things You Must Do After Closing Your Loan | Loan Closure Documents explained",
+     "channel": "Hungry Investor",
+     "published": "2026-12-10T14:05:41Z",
+     "ageDays": 4.85,
+     "views": 188813,
+     "likes": 1125,
+     "comments": 2,
+     "viewsPerDay": 38925,
+     "durationSec": 47,
+     "isShort": true,
+     "categoryId": "27"
+    }
+   ]
+  },
+  "insurance": {
+   "at": "2026-12-15T10:30:36.848454+00:00",
+   "queries": [
+    "insurance explained",
+    "medicare health insurance"
+   ],
+   "videoCount": 50,
+   "totalViewsPerDay": 613074,
+   "medianViewsPerDay": 4464,
+   "shortsShare": 0.62,
+   "keywords": [
+    {
+     "term": "medicare",
+     "titles": 25,
+     "viewsPerDay": 459127
+    },
+    {
+     "term": "insurance",
+     "titles": 24,
+     "viewsPerDay": 190793
+    },
+    {
+     "term": "explained",
+     "titles": 19,
+     "viewsPerDay": 135471
+    },
+    {
+     "term": "news",
+     "titles": 2,
+     "viewsPerDay": 95658
+    },
+    {
+     "term": "one",
+     "titles": 4,
+     "viewsPerDay": 81305
+    },
+    {
+     "term": "benefits",
+     "titles": 3,
+     "viewsPerDay": 81269
+    },
+    {
+     "term": "question",
+     "titles": 2,
+     "viewsPerDay": 80431
+    },
+    {
+     "term": "billion",
+     "titles": 2,
+     "viewsPerDay": 75611
+    },
+    {
+     "term": "sanders",
+     "titles": 5,
+     "viewsPerDay": 69710
+    },
+    {
+     "term": "wyden",
+     "titles": 5,
+     "viewsPerDay": 69710
+    },
+    {
+     "term": "hold",
+     "titles": 2,
+     "viewsPerDay": 62365
+    },
+    {
+     "term": "bernie",
+     "titles": 2,
+     "viewsPerDay": 62365
+    },
+    {
+     "term": "press",
+     "titles": 2,
+     "viewsPerDay": 62365
+    },
+    {
+     "term": "ron",
+     "titles": 2,
+     "viewsPerDay": 62365
+    },
+    {
+     "term": "health",
+     "titles": 4,
+     "viewsPerDay": 55573
+    }
+   ],
+   "videos": [
+    {
+     "id": "jkDSAHUjbtY",
+     "title": "The Moment Medicare for All Supporters Realize They Just Got Played",
+     "channel": "NERK NEWS",
+     "published": "2026-12-10T18:00:15Z",
+     "ageDays": 4.69,
+     "views": 435250,
+     "likes": 3277,
+     "comments": 628,
+     "viewsPerDay": 92848,
+     "durationSec": 275,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "OEV7ChAX8oM",
+     "title": "Dr. Oz, the man Trump put in charge of Medicare and Medicaid, just sat down on Fox News",
+     "channel": "Real Awais",
+     "published": "2026-12-13T07:30:29Z",
+     "ageDays": 2.13,
+     "views": 195992,
+     "likes": 1390,
+     "comments": 72,
+     "viewsPerDay": 92228,
+     "durationSec": 6,
+     "isShort": true,
+     "categoryId": "25"
+    },
+    {
+     "id": "1juEfOnpkPk",
+     "title": "'I Have One Simple Question...': Rand Paul Issues Savage Rebuke Of Medicare For All",
+     "channel": "Forbes Breaking News",
+     "published": "2026-12-09T17:21:11Z",
+     "ageDays": 5.71,
+     "views": 243601,
+     "likes": 1826,
+     "comments": 1063,
+     "viewsPerDay": 42626,
+     "durationSec": 137,
+     "isShort": true,
+     "categoryId": "25"
+    },
+    {
+     "id": "K7DfVOqtUT0",
+     "title": "Jan Dhan Account Benefits 2026 | ₹2 Lakh Insurance Explained #jan_dhan_yojna",
+     "channel": "BBD Canection Sarkari",
+     "published": "2026-12-13T00:30:03Z",
+     "ageDays": 2.42,
+     "views": 101568,
+     "likes": 521,
+     "comments": 1,
+     "viewsPerDay": 42021,
+     "durationSec": 32,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "xbAIUt-kSg4",
+     "title": "$14.6 Billion in Fake Medicare Claims. How Fraud Rings Turned Your Health Insurance Into an ATM",
+     "channel": "Insufficient Funds",
+     "published": "2026-12-14T11:06:03Z",
+     "ageDays": 0.98,
+     "views": 36876,
+     "likes": 547,
+     "comments": 45,
+     "viewsPerDay": 37806,
+     "durationSec": 1634,
+     "isShort": false,
+     "categoryId": "22"
+    },
+    {
+     "id": "LDkuUdc85wA",
+     "title": "AOC Asks One Question About Medicare Brokers and Uncovers a $10 Billion Problem",
+     "channel": "Atlanta Black Star",
+     "published": "2026-12-10T20:30:34Z",
+     "ageDays": 4.58,
+     "views": 173272,
+     "likes": 2333,
+     "comments": 486,
+     "viewsPerDay": 37805,
+     "durationSec": 332,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "hcXrK2bfwN0",
+     "title": "BREAKING: Bernie Sanders And Ron Wyden Hold Press Briefing About Plans To Advance Medicare For All",
+     "channel": "Forbes Breaking News",
+     "published": "2026-12-09T17:05:43Z",
+     "ageDays": 5.73,
+     "views": 181863,
+     "likes": 2818,
+     "comments": 473,
+     "viewsPerDay": 31763,
+     "durationSec": 1809,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "yZeOES0E3ew",
+     "title": "Bernie Sanders and Ron Wyden Hold Joint Press Conference on How They Will Pass Medicare for All",
+     "channel": "Senator Bernie Sanders",
+     "published": "2026-12-09T16:36:59Z",
+     "ageDays": 5.75,
+     "views": 175829,
+     "likes": 6166,
+     "comments": 992,
+     "viewsPerDay": 30602,
+     "durationSec": 1831,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "rVT-0s1UQ9A",
+     "title": "India Post Insurance Scheme: Eligibility and Benefits Explained | Latest Updates | DAR FOCUS",
+     "channel": "DAR FOCUS Nellore",
+     "published": "2026-12-11T04:59:22Z",
+     "ageDays": 4.23,
+     "views": 115567,
+     "likes": 311,
+     "comments": 1,
+     "viewsPerDay": 27321,
+     "durationSec": 12,
+     "isShort": true,
+     "categoryId": "25"
+    },
+    {
+     "id": "GFi9xAOR8Gc",
+     "title": "Accident Insurance for Ages 18–65: Post Office Scheme Explained | Latest Updates | DAR FOCUS",
+     "channel": "DAR FOCUS NEWS",
+     "published": "2026-12-09T13:24:09Z",
+     "ageDays": 5.88,
+     "views": 91732,
+     "likes": 241,
+     "comments": 0,
+     "viewsPerDay": 15602,
+     "durationSec": 14,
+     "isShort": true,
+     "categoryId": "25"
+    },
+    {
+     "id": "phTvUpLQ9_o",
+     "title": "Best Health Insurance 2027 | Health Insurance Explained",
+     "channel": "XY- Axis Education",
+     "published": "2026-12-12T12:00:53Z",
+     "ageDays": 2.94,
+     "views": 43295,
+     "likes": 863,
+     "comments": 61,
+     "viewsPerDay": 14740,
+     "durationSec": 2165,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "sFq-AwdG4Ws",
+     "title": "Why people oppose Medicare for All",
+     "channel": "SliceofLifeMD",
+     "published": "2026-12-12T17:00:16Z",
+     "ageDays": 2.73,
+     "views": 36897,
+     "likes": 880,
+     "comments": 545,
+     "viewsPerDay": 13518,
+     "durationSec": 280,
+     "isShort": false,
+     "categoryId": "22"
+    },
+    {
+     "id": "RSOgT3qH_48",
+     "title": "Jan Dhan Account Benefits 2026 | ₹2 Lakh Insurance Explained 😱 #jandhan #yojna #short",
+     "channel": "BBD Canection Sarkari",
+     "published": "2026-12-14T00:30:03Z",
+     "ageDays": 1.42,
+     "views": 16901,
+     "likes": 137,
+     "comments": 0,
+     "viewsPerDay": 11927,
+     "durationSec": 39,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "WfQ8IJ5m3AE",
+     "title": "Insurance Fraud Explained in Minecraft💰",
+     "channel": "cleverchuck",
+     "published": "2026-12-13T14:39:37Z",
+     "ageDays": 1.83,
+     "views": 21590,
+     "likes": 1329,
+     "comments": 28,
+     "viewsPerDay": 11817,
+     "durationSec": 56,
+     "isShort": true,
+     "categoryId": "20"
+    },
+    {
+     "id": "G3GXzrC3Wbo",
+     "title": "కొత్త Car కొనేటప్పుడు ఈ 5 Insurance Add-ons Miss చేయొద్దు! 😱🚗 #shorts #telugushorts",
+     "channel": "Capital Verse Telugu",
+     "published": "2026-12-13T13:06:31Z",
+     "ageDays": 1.89,
+     "views": 21808,
+     "likes": 913,
+     "comments": 3,
+     "viewsPerDay": 11528,
+     "durationSec": 109,
+     "isShort": true,
+     "categoryId": "27"
+    }
+   ]
+  },
+  "legal": {
+   "at": "2026-12-15T10:30:36.848454+00:00",
+   "queries": [
+    "lawyer explains",
+    "legal rights explained"
+   ],
+   "videoCount": 50,
+   "totalViewsPerDay": 1666395,
+   "medianViewsPerDay": 6318,
+   "shortsShare": 0.76,
+   "keywords": [
+    {
+     "term": "explained",
+     "titles": 18,
+     "viewsPerDay": 558441
+    },
+    {
+     "term": "law",
+     "titles": 11,
+     "viewsPerDay": 547773
+    },
+    {
+     "term": "indian",
+     "titles": 7,
+     "viewsPerDay": 518010
+    },
+    {
+     "term": "shortsfeed",
+     "titles": 4,
+     "viewsPerDay": 516419
+    },
+    {
+     "term": "toh",
+     "titles": 4,
+     "viewsPerDay": 516419
+    },
+    {
+     "term": "wapas milenge",
+     "titles": 2,
+     "viewsPerDay": 267862
+    },
+    {
+     "term": "paise wapas",
+     "titles": 2,
+     "viewsPerDay": 267862
+    },
+    {
+     "term": "compensation",
+     "titles": 2,
+     "viewsPerDay": 248557
+    },
+    {
+     "term": "bank",
+     "titles": 2,
+     "viewsPerDay": 97004
+    },
+    {
+     "term": "explains",
+     "titles": 8,
+     "viewsPerDay": 72276
+    },
+    {
+     "term": "attorney",
+     "titles": 4,
+     "viewsPerDay": 44152
+    },
+    {
+     "term": "police",
+     "titles": 5,
+     "viewsPerDay": 43703
+    },
+    {
+     "term": "telugu",
+     "titles": 2,
+     "viewsPerDay": 41194
+    },
+    {
+     "term": "legal",
+     "titles": 5,
+     "viewsPerDay": 37281
+    },
+    {
+     "term": "court",
+     "titles": 3,
+     "viewsPerDay": 36753
+    }
+   ],
+   "videos": [
+    {
+     "id": "u2sCCP0drMU",
+     "title": "Why GLP-1s Affect Your Stomach",
+     "channel": "Dr. Joseph Salhab - Gut Health Secrets",
+     "published": "2026-12-09T18:18:31Z",
+     "ageDays": 5.68,
+     "views": 4127213,
+     "likes": 831,
+     "comments": 37,
+     "viewsPerDay": 727254,
+     "durationSec": 28,
+     "isShort": true,
+     "categoryId": "26"
+    },
+    {
+     "id": "DiGCsllLdCg",
+     "title": "Account Freeze Hua Toh Compensation Mil Sakta Hai? 😳 | Indian Law Explained #Shorts #ShortsFeed",
+     "channel": "Law Chronicle",
+     "published": "2026-12-11T15:43:17Z",
+     "ageDays": 3.78,
+     "views": 870077,
+     "likes": 28360,
+     "comments": 90,
+     "viewsPerDay": 230005,
+     "durationSec": 80,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "d-PxCoLWc1I",
+     "title": "Purana Bijli Bill Bhara Toh Paise Wapas Milenge? 😳 | Indian Law Explained #Shorts #ShortsFeed",
+     "channel": "Law Chronicle",
+     "published": "2026-12-12T14:30:06Z",
+     "ageDays": 2.83,
+     "views": 505965,
+     "likes": 12338,
+     "comments": 14,
+     "viewsPerDay": 178553,
+     "durationSec": 74,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "NcVzVPkTBjI",
+     "title": "Bank Ne Penalty Kaati Toh Paise Wapas Milenge? 😳 | Indian Law Explained #Shorts #ShortsFeed",
+     "channel": "Law Chronicle",
+     "published": "2026-12-14T13:33:12Z",
+     "ageDays": 0.87,
+     "views": 77985,
+     "likes": 2424,
+     "comments": 7,
+     "viewsPerDay": 89309,
+     "durationSec": 78,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "4kB-4I3QAaM",
+     "title": "How We Discovered What’s Missing From the Epstein Files",
+     "channel": "The New York Times",
+     "published": "2026-12-09T17:00:18Z",
+     "ageDays": 5.73,
+     "views": 377465,
+     "likes": 3404,
+     "comments": 245,
+     "viewsPerDay": 65882,
+     "durationSec": 153,
+     "isShort": true,
+     "categoryId": "25"
+    },
+    {
+     "id": "ZsI9Kf-SDV0",
+     "title": "¡GOBERNADORES SIN PRETEXTOS! Abogado explica el retiro militar en 2028",
+     "channel": "Noticias con Meme Yamel ",
+     "published": "2026-12-11T21:00:09Z",
+     "ageDays": 3.56,
+     "views": 175781,
+     "likes": 5274,
+     "comments": 153,
+     "viewsPerDay": 49338,
+     "durationSec": 1458,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "FvcbQFZgrdM",
+     "title": "పోలీస్ ఎన్‌కౌంటర్ ఇండియాలో చట్టబద్ధమేనా? 😱 Police Encounter Legal or Not | Telugu",
+     "channel": "Vishayora",
+     "published": "2026-12-12T03:39:05Z",
+     "ageDays": 3.29,
+     "views": 119479,
+     "likes": 1658,
+     "comments": 7,
+     "viewsPerDay": 36362,
+     "durationSec": 59,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "U-3Y6VQQ_UY",
+     "title": "Hindu-Muslim Marriage Not Valid? | Big Court Verdict Explained | Law & Constitution Explained | UPSC",
+     "channel": "SANSKRITI IAS",
+     "published": "2026-12-09T22:04:56Z",
+     "ageDays": 5.52,
+     "views": 155093,
+     "likes": 1082,
+     "comments": 157,
+     "viewsPerDay": 28108,
+     "durationSec": 1250,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "OCGGjeThSng",
+     "title": "Lawyer says the fact that you did it doesn't mean you're guilty #dating #men #debate #viral #shorts",
+     "channel": "BlaqPhynga",
+     "published": "2026-12-11T16:30:15Z",
+     "ageDays": 3.75,
+     "views": 80449,
+     "likes": 720,
+     "comments": 73,
+     "viewsPerDay": 21452,
+     "durationSec": 16,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "GhFdIk106wQ",
+     "title": "Neil Gorsuch Asks Attorney To Explain 'Consequences' Of Religious Exercise Case On First Amendment",
+     "channel": "Forbes Breaking News",
+     "published": "2026-12-11T09:00:36Z",
+     "ageDays": 4.06,
+     "views": 84601,
+     "likes": 39,
+     "comments": 17,
+     "viewsPerDay": 20825,
+     "durationSec": 160,
+     "isShort": true,
+     "categoryId": "25"
+    },
+    {
+     "id": "pyNZegYqvho",
+     "title": "Todd Blanche CONFIRMS Kash Patel’s trip to Russia",
+     "channel": "MS NOW",
+     "published": "2026-12-09T23:06:44Z",
+     "ageDays": 5.47,
+     "views": 103804,
+     "likes": 859,
+     "comments": 437,
+     "viewsPerDay": 18960,
+     "durationSec": 54,
+     "isShort": true,
+     "categoryId": "25"
+    },
+    {
+     "id": "hfey2Mikvlg",
+     "title": "Train Late, Flight Chhooti Toh Compensation Milega? 😳 | Indian Law Explained #Shorts #ShortsFeed",
+     "channel": "Law Chronicle",
+     "published": "2026-12-10T15:00:03Z",
+     "ageDays": 4.81,
+     "views": 89291,
+     "likes": 2012,
+     "comments": 13,
+     "viewsPerDay": 18552,
+     "durationSec": 74,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "-VMKk7FvF8o",
+     "title": "FEDERAL THC BAN: Are Your Gummies Illegal Now? (Defense Attorney Explains)",
+     "channel": "Houston Criminal Defense Attorney | Gary Tabakman",
+     "published": "2026-12-11T17:54:26Z",
+     "ageDays": 3.69,
+     "views": 65706,
+     "likes": 435,
+     "comments": 200,
+     "viewsPerDay": 17798,
+     "durationSec": 677,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "-elJ82zprNk",
+     "title": "Seus direitos numa blitz e se for multado! 🚓🛡️ #shorts #curiosidades #transito",
+     "channel": "Como É Que É?",
+     "published": "2026-12-13T13:00:36Z",
+     "ageDays": 1.9,
+     "views": 33020,
+     "likes": 1198,
+     "comments": 5,
+     "viewsPerDay": 17417,
+     "durationSec": 86,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "jlNDfPq8eZI",
+     "title": "Lawyer Maurice Ampaw explains why he married another woman immediately after his wife’s death",
+     "channel": "Gist Vybz",
+     "published": "2026-12-13T16:15:32Z",
+     "ageDays": 1.76,
+     "views": 25552,
+     "likes": 174,
+     "comments": 5,
+     "viewsPerDay": 14514,
+     "durationSec": 181,
+     "isShort": false,
+     "categoryId": "22"
+    }
+   ]
+  },
+  "realestate": {
+   "at": "2026-12-15T10:30:36.848454+00:00",
+   "queries": [
+    "housing market mortgage rates",
+    "real estate investing"
+   ],
+   "videoCount": 47,
+   "totalViewsPerDay": 1430508,
+   "medianViewsPerDay": 16081,
+   "shortsShare": 0.45,
+   "keywords": [
+    {
+     "term": "housing",
+     "titles": 13,
+     "viewsPerDay": 472688
+    },
+    {
+     "term": "market",
+     "titles": 12,
+     "viewsPerDay": 382782
+    },
+    {
+     "term": "rates",
+     "titles": 7,
+     "viewsPerDay": 364263
+    },
+    {
+     "term": "home",
+     "titles": 10,
+     "viewsPerDay": 319519
+    },
+    {
+     "term": "mortgage",
+     "titles": 4,
+     "viewsPerDay": 249077
+    },
+    {
+     "term": "sales",
+     "titles": 5,
+     "viewsPerDay": 243880
+    },
+    {
+     "term": "breaking",
+     "titles": 4,
+     "viewsPerDay": 180045
+    },
+    {
+     "term": "property",
+     "titles": 3,
+     "viewsPerDay": 168697
+    },
+    {
+     "term": "broke",
+     "titles": 2,
+     "viewsPerDay": 168262
+    },
+    {
+     "term": "since",
+     "titles": 3,
+     "viewsPerDay": 148713
+    },
+    {
+     "term": "2010",
+     "titles": 2,
+     "viewsPerDay": 133854
+    },
+    {
+     "term": "fed",
+     "titles": 2,
+     "viewsPerDay": 125435
+    },
+    {
+     "term": "real estate",
+     "titles": 6,
+     "viewsPerDay": 119343
+    },
+    {
+     "term": "loan",
+     "titles": 2,
+     "viewsPerDay": 103925
+    },
+    {
+     "term": "realestate",
+     "titles": 4,
+     "viewsPerDay": 102650
+    }
+   ],
+   "videos": [
+    {
+     "id": "jeeGd2RFn3g",
+     "title": "US housing slump deepens as mortgage rates top 7%, homes sales tumble",
+     "channel": "ABC News",
+     "published": "2026-12-14T22:05:26Z",
+     "ageDays": 0.52,
+     "views": 89478,
+     "likes": 201,
+     "comments": 178,
+     "viewsPerDay": 172909,
+     "durationSec": 210,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "hMJfxEyXGuQ",
+     "title": "BREAKING: The Federal Reserve Just Broke The Stock Market",
+     "channel": "Graham Stephan",
+     "published": "2026-12-09T20:39:49Z",
+     "ageDays": 5.58,
+     "views": 747166,
+     "likes": 9931,
+     "comments": 997,
+     "viewsPerDay": 133974,
+     "durationSec": 932,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "X7IMhgF0xXs",
+     "title": "Housing market hits worst month since 2010 as Fed votes unanimously to raise interest rates",
+     "channel": "NBC News",
+     "published": "2026-12-09T21:44:12Z",
+     "ageDays": 5.53,
+     "views": 649667,
+     "likes": 2414,
+     "comments": 937,
+     "viewsPerDay": 117433,
+     "durationSec": 934,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "jpAKOGa_-TE",
+     "title": "From ₹5.38 Crore Home to ₹23 Crore Commercial Property! #yashasvijaiswal #cricketnews #celebritynews",
+     "channel": "Simplease",
+     "published": "2026-12-12T05:30:03Z",
+     "ageDays": 3.21,
+     "views": 344059,
+     "likes": 10874,
+     "comments": 73,
+     "viewsPerDay": 107226,
+     "durationSec": 71,
+     "isShort": true,
+     "categoryId": "25"
+    },
+    {
+     "id": "1csilTvz4nU",
+     "title": "₹50 Lakh Home: Cash Payment or Home Loan? Which Is Smarter?",
+     "channel": "MoneyMinded.official",
+     "published": "2026-12-09T12:30:10Z",
+     "ageDays": 5.92,
+     "views": 583624,
+     "likes": 13380,
+     "comments": 66,
+     "viewsPerDay": 98635,
+     "durationSec": 65,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "ZlD6wcp8Qag",
+     "title": "Why Japan Has The WEIRDEST Housing Crisis #shorts",
+     "channel": "History of Everything Podcast",
+     "published": "2026-12-08T22:16:02Z",
+     "ageDays": 6.51,
+     "views": 345212,
+     "likes": 24671,
+     "comments": 693,
+     "viewsPerDay": 53027,
+     "durationSec": 162,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "R_0bBT-9Tfk",
+     "title": "#comedy #funny #standupcomedy #realestate #realestateinvesting",
+     "channel": "huazi-wudi",
+     "published": "2026-12-10T10:09:51Z",
+     "ageDays": 5.01,
+     "views": 239215,
+     "likes": 2166,
+     "comments": 3,
+     "viewsPerDay": 47705,
+     "durationSec": 31,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "QHNPgulU9v0",
+     "title": "Fundos imobiliários vão subir? Entenda o que está acontecendo",
+     "channel": "Cortes Investidor Sardinha [Oficial]",
+     "published": "2026-12-09T21:00:28Z",
+     "ageDays": 5.56,
+     "views": 255178,
+     "likes": 6827,
+     "comments": 328,
+     "viewsPerDay": 45874,
+     "durationSec": 1495,
+     "isShort": false,
+     "categoryId": "24"
+    },
+    {
+     "id": "EkZhIxj25s4",
+     "title": "Anvita Group Property Show in Nizamabad | Premium Flats & Villas | 20 December 2026 |  Swapna Gruha",
+     "channel": "SwapnaGruha",
+     "published": "2026-12-12T06:30:45Z",
+     "ageDays": 3.17,
+     "views": 131857,
+     "likes": 1,
+     "comments": 0,
+     "viewsPerDay": 41640,
+     "durationSec": 35,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "bD9WiPy6oZE",
+     "title": "$150K in. $250K out. Then he became the bank | follow @realestatenewsroomfor more#realestate#usa",
+     "channel": "Charles Noonan Reels",
+     "published": "2026-12-09T11:10:46Z",
+     "ageDays": 5.97,
+     "views": 209154,
+     "likes": 6795,
+     "comments": 417,
+     "viewsPerDay": 35022,
+     "durationSec": 47,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "8G7syp0Tkjk",
+     "title": "అమరావతిలో ఎందుకు Investment చేయాలి? ప్రతి Real Estate Investor తెలుసుకోవాల్సిన 7 ముఖ్యమైన కారణాలు! 🚀",
+     "channel": "Amaravati real estate - Amaravati ",
+     "published": "2026-12-12T03:24:47Z",
+     "ageDays": 3.3,
+     "views": 113086,
+     "likes": 1770,
+     "comments": 8,
+     "viewsPerDay": 34313,
+     "durationSec": 134,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "5tuP6x_CKuI",
+     "title": "The Housing Market Just Broke - Prices Falling at Fastest Rate in Years",
+     "channel": "Michael Bordenaro",
+     "published": "2026-12-09T21:32:23Z",
+     "ageDays": 5.54,
+     "views": 189971,
+     "likes": 6476,
+     "comments": 771,
+     "viewsPerDay": 34288,
+     "durationSec": 1180,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "CUWxmLWFqzg",
+     "title": "The Next Goa for Real Estate?",
+     "channel": "Amit Yadav | @amitrealtytalks",
+     "published": "2026-12-08T12:30:39Z",
+     "ageDays": 6.92,
+     "views": 236943,
+     "likes": 3049,
+     "comments": 99,
+     "viewsPerDay": 34257,
+     "durationSec": 70,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "0tNmKrQFq54",
+     "title": "US Existing Home Sales Plunge to Second Lowest on Record",
+     "channel": "Bloomberg Podcasts",
+     "published": "2026-12-09T16:49:38Z",
+     "ageDays": 5.74,
+     "views": 186302,
+     "likes": 936,
+     "comments": 430,
+     "viewsPerDay": 32475,
+     "durationSec": 302,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "OtvkxM-wbL0",
+     "title": "American Mortgage Rates Are Nuts",
+     "channel": "Angry Mortgage Podcast",
+     "published": "2026-12-14T12:00:25Z",
+     "ageDays": 0.94,
+     "views": 30296,
+     "likes": 476,
+     "comments": 99,
+     "viewsPerDay": 32311,
+     "durationSec": 449,
+     "isShort": false,
+     "categoryId": "27"
+    }
+   ]
+  },
+  "saas": {
+   "at": "2026-12-15T10:30:36.848454+00:00",
+   "queries": [
+    "software review business",
+    "best CRM software"
+   ],
+   "videoCount": 49,
+   "totalViewsPerDay": 22491,
+   "medianViewsPerDay": 125,
+   "shortsShare": 0.53,
+   "keywords": [
+    {
+     "term": "review",
+     "titles": 16,
+     "viewsPerDay": 15795
+    },
+    {
+     "term": "business",
+     "titles": 11,
+     "viewsPerDay": 7975
+    },
+    {
+     "term": "crm",
+     "titles": 19,
+     "viewsPerDay": 4191
+    },
+    {
+     "term": "software",
+     "titles": 24,
+     "viewsPerDay": 3649
+    },
+    {
+     "term": "customer",
+     "titles": 3,
+     "viewsPerDay": 3274
+    },
+    {
+     "term": "creatio",
+     "titles": 2,
+     "viewsPerDay": 2476
+    },
+    {
+     "term": "small",
+     "titles": 5,
+     "viewsPerDay": 1258
+    },
+    {
+     "term": "ranked",
+     "titles": 2,
+     "viewsPerDay": 795
+    },
+    {
+     "term": "management",
+     "titles": 2,
+     "viewsPerDay": 714
+    },
+    {
+     "term": "striven",
+     "titles": 2,
+     "viewsPerDay": 714
+    },
+    {
+     "term": "sales",
+     "titles": 5,
+     "viewsPerDay": 669
+    },
+    {
+     "term": "free",
+     "titles": 3,
+     "viewsPerDay": 631
+    },
+    {
+     "term": "ultimate",
+     "titles": 2,
+     "viewsPerDay": 593
+    },
+    {
+     "term": "teams",
+     "titles": 2,
+     "viewsPerDay": 359
+    },
+    {
+     "term": "google",
+     "titles": 4,
+     "viewsPerDay": 356
+    }
+   ],
+   "videos": [
+    {
+     "id": "qjKX130Azm0",
+     "title": "AI Nail Printer Review | Start Your Nail Business With No Painting Skill",
+     "channel": "AINailPrinterHub",
+     "published": "2026-12-15T05:17:33Z",
+     "ageDays": 0.25,
+     "views": 1159,
+     "likes": 2,
+     "comments": 0,
+     "viewsPerDay": 4636,
+     "durationSec": 9,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "yfTWf9tdrqI",
+     "title": "Customer Review: What Ms. Hema from The Plank Says About Dzylo",
+     "channel": "Dzylo AI -  Scale Interior Business Operations",
+     "published": "2026-12-09T12:46:30Z",
+     "ageDays": 5.91,
+     "views": 18689,
+     "likes": 1,
+     "comments": 0,
+     "viewsPerDay": 3165,
+     "durationSec": 71,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "G3BmWMVPa6M",
+     "title": "Creatio AI CRM Review | Empowering Your Team with AI Twin",
+     "channel": "Tool Talk",
+     "published": "2026-12-12T11:45:47Z",
+     "ageDays": 2.95,
+     "views": 7257,
+     "likes": 4,
+     "comments": 0,
+     "viewsPerDay": 2462,
+     "durationSec": 363,
+     "isShort": false,
+     "categoryId": "22"
+    },
+    {
+     "id": "o7a8AQSbpNQ",
+     "title": "Social Worth Technologies IPO Review 2026: Should You Apply or Avoid? | Full IPO Analysis #shorts",
+     "channel": "StockBox",
+     "published": "2026-12-08T13:38:29Z",
+     "ageDays": 6.87,
+     "views": 16490,
+     "likes": 343,
+     "comments": 6,
+     "viewsPerDay": 2400,
+     "durationSec": 125,
+     "isShort": true,
+     "categoryId": "25"
+    },
+    {
+     "id": "1ok2moCc4IQ",
+     "title": "Best SaaS Startup Ideas for 2027",
+     "channel": "TK Kader",
+     "published": "2026-12-13T17:00:17Z",
+     "ageDays": 1.73,
+     "views": 2333,
+     "likes": 49,
+     "comments": 3,
+     "viewsPerDay": 1349,
+     "durationSec": 1462,
+     "isShort": false,
+     "categoryId": "22"
+    },
+    {
+     "id": "Kf_xYxohyPo",
+     "title": "Did AI peak in 2026? 👀",
+     "channel": "Code With Arjun",
+     "published": "2026-12-14T04:00:34Z",
+     "ageDays": 1.27,
+     "views": 1282,
+     "likes": 8,
+     "comments": 0,
+     "viewsPerDay": 1009,
+     "durationSec": 121,
+     "isShort": true,
+     "categoryId": "1"
+    },
+    {
+     "id": "SaTbeIYV04I",
+     "title": "Your business tools, ranked: bad, good, great",
+     "channel": "ThinkMacro",
+     "published": "2026-12-14T03:07:24Z",
+     "ageDays": 1.31,
+     "views": 1018,
+     "likes": 13,
+     "comments": 0,
+     "viewsPerDay": 778,
+     "durationSec": 29,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "DvI5ky6LiSE",
+     "title": "AI Agent Platform (Review Security Findings)",
+     "channel": "The Review Radar",
+     "published": "2026-12-09T13:14:32Z",
+     "ageDays": 5.89,
+     "views": 3677,
+     "likes": 397,
+     "comments": 20,
+     "viewsPerDay": 625,
+     "durationSec": 47,
+     "isShort": true,
+     "categoryId": "28"
+    },
+    {
+     "id": "o6l2xlVXHpY",
+     "title": "Juyo Review: Hotel Business Intelligence & Data Analytics",
+     "channel": "Hotel Tech Report",
+     "published": "2026-12-14T22:18:23Z",
+     "ageDays": 0.51,
+     "views": 312,
+     "likes": 0,
+     "comments": 1,
+     "viewsPerDay": 614,
+     "durationSec": 657,
+     "isShort": false,
+     "categoryId": "22"
+    },
+    {
+     "id": "b1kAJpIJdA4",
+     "title": "Gamepad kelas atas software kelas atas - Leadjoy Xeno Plus",
+     "channel": "oohkeju",
+     "published": "2026-12-13T05:30:11Z",
+     "ageDays": 2.21,
+     "views": 1233,
+     "likes": 6,
+     "comments": 0,
+     "viewsPerDay": 558,
+     "durationSec": 106,
+     "isShort": true,
+     "categoryId": "26"
+    },
+    {
+     "id": "W1_ugMCX4bs",
+     "title": "Invoice Ninja Review: Best Free Invoicing Software for Small Business",
+     "channel": "FinStack",
+     "published": "2026-12-12T13:51:54Z",
+     "ageDays": 2.86,
+     "views": 1398,
+     "likes": 7,
+     "comments": 22,
+     "viewsPerDay": 489,
+     "durationSec": 362,
+     "isShort": false,
+     "categoryId": "28"
+    },
+    {
+     "id": "ypyUq3Co5fk",
+     "title": "Best Business Management Software for Small and Midsize Businesses [Spotlight on Striven]",
+     "channel": "SelectHub",
+     "published": "2026-12-09T13:58:15Z",
+     "ageDays": 5.86,
+     "views": 2231,
+     "likes": 3,
+     "comments": 0,
+     "viewsPerDay": 381,
+     "durationSec": 305,
+     "isShort": false,
+     "categoryId": "28"
+    },
+    {
+     "id": "uLm8wDz0qeU",
+     "title": "Ultimate Striven Review 2026: All-In-One ERP + Business Management Software",
+     "channel": "SelectHub",
+     "published": "2026-12-09T13:58:18Z",
+     "ageDays": 5.86,
+     "views": 1951,
+     "likes": 4,
+     "comments": 0,
+     "viewsPerDay": 333,
+     "durationSec": 320,
+     "isShort": false,
+     "categoryId": "28"
+    },
+    {
+     "id": "KYaSXsuIpNU",
+     "title": "ABC Glofox Year in Review 2026- Manage Your Business More Efficiently",
+     "channel": "ABC Fitness",
+     "published": "2026-12-11T13:48:56Z",
+     "ageDays": 3.86,
+     "views": 1237,
+     "likes": 0,
+     "comments": 0,
+     "viewsPerDay": 320,
+     "durationSec": 98,
+     "isShort": true,
+     "categoryId": "28"
+    },
+    {
+     "id": "-f4lhqIR5WU",
+     "title": "Почему лучшие сделки брокера не попадают в CRM?",
+     "channel": "TITOV BUSINESS",
+     "published": "2026-12-13T04:10:23Z",
+     "ageDays": 2.26,
+     "views": 706,
+     "likes": 1,
+     "comments": 1,
+     "viewsPerDay": 312,
+     "durationSec": 46,
+     "isShort": true,
+     "categoryId": "22"
+    }
+   ]
+  },
+  "ai": {
+   "at": "2026-12-15T10:30:36.848454+00:00",
+   "queries": [
+    "AI news",
+    "AI tools tutorial"
+   ],
+   "videoCount": 50,
+   "totalViewsPerDay": 9216183,
+   "medianViewsPerDay": 94248,
+   "shortsShare": 0.32,
+   "keywords": [
+    {
+     "term": "cyber",
+     "titles": 3,
+     "viewsPerDay": 2548870
+    },
+    {
+     "term": "microsoft",
+     "titles": 3,
+     "viewsPerDay": 2048398
+    },
+    {
+     "term": "news",
+     "titles": 3,
+     "viewsPerDay": 1975576
+    },
+    {
+     "term": "madad trending",
+     "titles": 2,
+     "viewsPerDay": 1607102
+    },
+    {
+     "term": "pak madad",
+     "titles": 2,
+     "viewsPerDay": 1607102
+    },
+    {
+     "term": "allah pak",
+     "titles": 2,
+     "viewsPerDay": 1607102
+    },
+    {
+     "term": "viralvideo",
+     "titles": 2,
+     "viewsPerDay": 1572367
+    },
+    {
+     "term": "understand",
+     "titles": 3,
+     "viewsPerDay": 924436
+    },
+    {
+     "term": "language",
+     "titles": 3,
+     "viewsPerDay": 924436
+    },
+    {
+     "term": "agents",
+     "titles": 3,
+     "viewsPerDay": 830333
+    },
+    {
+     "term": "show",
+     "titles": 3,
+     "viewsPerDay": 765418
+    },
+    {
+     "term": "daily",
+     "titles": 2,
+     "viewsPerDay": 549679
+    },
+    {
+     "term": "worse",
+     "titles": 2,
+     "viewsPerDay": 485319
+    },
+    {
+     "term": "run",
+     "titles": 2,
+     "viewsPerDay": 398327
+    },
+    {
+     "term": "government",
+     "titles": 2,
+     "viewsPerDay": 344946
+    }
+   ],
+   "videos": [
+    {
+     "id": "N5hEioUwgAI",
+     "title": "Allah pak ki madad #trending #prayer #ai #news #ytshorts #viralvideo #india",
+     "channel": "salman islam#07",
+     "published": "2026-12-15T00:59:04Z",
+     "ageDays": 0.4,
+     "views": 597169,
+     "likes": 5924,
+     "comments": 1,
+     "viewsPerDay": 1504553,
+     "durationSec": 30,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "SX5bS9kyXn0",
+     "title": "Water, food, or electrical cyber disruption possible in next 60 days: Microsoft",
+     "channel": "CNN",
+     "published": "2026-12-12T03:15:16Z",
+     "ageDays": 3.3,
+     "views": 3863981,
+     "likes": 19067,
+     "comments": 6305,
+     "viewsPerDay": 1170079,
+     "durationSec": 549,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "D1qHk3uhhrQ",
+     "title": "सभी Bank खतरे में | AI Cyber Attack ने हालत बिगाड़े | Mutual Fund तक safe नहीं | SAGAR SINHA",
+     "channel": "Sagar Sinha ",
+     "published": "2026-12-14T14:14:45Z",
+     "ageDays": 0.84,
+     "views": 930250,
+     "likes": 8326,
+     "comments": 874,
+     "viewsPerDay": 1101735,
+     "durationSec": 3764,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "Vt_CZ2Qus9I",
+     "title": "AI agents communicating in a language we don’t understand: Microsoft",
+     "channel": "CNN",
+     "published": "2026-12-09T03:15:03Z",
+     "ageDays": 6.3,
+     "views": 4871266,
+     "likes": 26364,
+     "comments": 9491,
+     "viewsPerDay": 772913,
+     "durationSec": 537,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "P-Ku8dZ9vpY",
+     "title": "Jon Stewart and The News Team on AOC's Senate Run, Lobster Salad-Gate & the AI Race | The Daily Show",
+     "channel": "The Daily Show",
+     "published": "2026-12-12T14:00:35Z",
+     "ageDays": 2.85,
+     "views": 1051695,
+     "likes": 14760,
+     "comments": 674,
+     "viewsPerDay": 368474,
+     "durationSec": 2618,
+     "isShort": false,
+     "categoryId": "23"
+    },
+    {
+     "id": "XuJfRprw1ak",
+     "title": "ai cyber war has begun, it's going to get worse before it gets better",
+     "channel": "Alex Kal",
+     "published": "2026-12-11T07:43:24Z",
+     "ageDays": 4.12,
+     "views": 1140398,
+     "likes": 14045,
+     "comments": 1395,
+     "viewsPerDay": 277056,
+     "durationSec": 1382,
+     "isShort": false,
+     "categoryId": "22"
+    },
+    {
+     "id": "AMhMZsPBm-g",
+     "title": "The full Bill Gates interview: the AI risks no government is ready for | The Economist",
+     "channel": "The Economist",
+     "published": "2026-12-10T21:11:29Z",
+     "ageDays": 4.55,
+     "views": 994175,
+     "likes": 8802,
+     "comments": 1675,
+     "viewsPerDay": 218262,
+     "durationSec": 4073,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "TAqFLDkMIgQ",
+     "title": "Why the AI Boom Is Facing a Reckoning | The Palki Sharma Show | IGR",
+     "channel": "India Global Review",
+     "published": "2026-12-11T17:20:10Z",
+     "ageDays": 3.72,
+     "views": 801596,
+     "likes": 3134,
+     "comments": 358,
+     "viewsPerDay": 215739,
+     "durationSec": 321,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "RK16wu6RoLk",
+     "title": "We are close to the point of no return: AI expert",
+     "channel": "CNN",
+     "published": "2026-12-11T23:00:28Z",
+     "ageDays": 3.48,
+     "views": 738080,
+     "likes": 3409,
+     "comments": 1581,
+     "viewsPerDay": 212137,
+     "durationSec": 544,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "MuaxuK4-hcQ",
+     "title": "¡Esta cámara de seguridad con IA convierte la noche en día! 😳",
+     "channel": "Diaz Tech",
+     "published": "2026-12-09T06:56:19Z",
+     "ageDays": 6.15,
+     "views": 1296638,
+     "likes": 42399,
+     "comments": 3089,
+     "viewsPerDay": 210876,
+     "durationSec": 134,
+     "isShort": true,
+     "categoryId": "20"
+    },
+    {
+     "id": "4g0JCADkCQk",
+     "title": "No, AI Won't Just Kill Us; It's Actually Much Worse | AI Scientist",
+     "channel": "Decoded Genius Clips",
+     "published": "2026-12-09T14:00:07Z",
+     "ageDays": 5.85,
+     "views": 1219277,
+     "likes": 17035,
+     "comments": 3375,
+     "viewsPerDay": 208263,
+     "durationSec": 1036,
+     "isShort": false,
+     "categoryId": "22"
+    },
+    {
+     "id": "AyHWZ7ML6Uc",
+     "title": "'Suspicious activity' shuts customers out from 401K accounts",
+     "channel": "CNN",
+     "published": "2026-12-11T16:30:39Z",
+     "ageDays": 3.75,
+     "views": 721100,
+     "likes": 4181,
+     "comments": 1504,
+     "viewsPerDay": 192295,
+     "durationSec": 1024,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "-txeHOqo4_Y",
+     "title": "The Michael Jordan of Math Terence Tao on AI, Encryption & Letting Kids Fail | The Daily Show",
+     "channel": "The Daily Show",
+     "published": "2026-12-10T04:29:46Z",
+     "ageDays": 5.25,
+     "views": 951431,
+     "likes": 12736,
+     "comments": 959,
+     "viewsPerDay": 181205,
+     "durationSec": 1437,
+     "isShort": false,
+     "categoryId": "23"
+    },
+    {
+     "id": "rXipBpQDQBM",
+     "title": "How China Is Trying to Catch Up on AI Chips",
+     "channel": "Bloomberg Originals",
+     "published": "2026-12-11T09:00:17Z",
+     "ageDays": 4.06,
+     "views": 659314,
+     "likes": 3831,
+     "comments": 387,
+     "viewsPerDay": 162284,
+     "durationSec": 703,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "57ZQOJLQh0I",
+     "title": "AI Just Invented A New Theory Humans Missed For Centuries.",
+     "channel": "In the Loop AI",
+     "published": "2026-12-09T13:00:26Z",
+     "ageDays": 5.9,
+     "views": 955246,
+     "likes": 11487,
+     "comments": 2259,
+     "viewsPerDay": 162017,
+     "durationSec": 1023,
+     "isShort": false,
+     "categoryId": "28"
+    }
+   ]
+  },
+  "mmo": {
+   "at": "2026-12-15T10:30:36.848454+00:00",
+   "queries": [
+    "make money online",
+    "side hustle"
+   ],
+   "videoCount": 49,
+   "totalViewsPerDay": 1960801,
+   "medianViewsPerDay": 17135,
+   "shortsShare": 0.57,
+   "keywords": [
+    {
+     "term": "side",
+     "titles": 10,
+     "viewsPerDay": 554144
+    },
+    {
+     "term": "hustle",
+     "titles": 7,
+     "viewsPerDay": 517444
+    },
+    {
+     "term": "money",
+     "titles": 15,
+     "viewsPerDay": 475241
+    },
+    {
+     "term": "secret",
+     "titles": 2,
+     "viewsPerDay": 392238
+    },
+    {
+     "term": "make",
+     "titles": 11,
+     "viewsPerDay": 347916
+    },
+    {
+     "term": "easiest",
+     "titles": 3,
+     "viewsPerDay": 293452
+    },
+    {
+     "term": "ways",
+     "titles": 2,
+     "viewsPerDay": 280050
+    },
+    {
+     "term": "business",
+     "titles": 6,
+     "viewsPerDay": 240203
+    },
+    {
+     "term": "started",
+     "titles": 4,
+     "viewsPerDay": 203375
+    },
+    {
+     "term": "online",
+     "titles": 10,
+     "viewsPerDay": 144471
+    },
+    {
+     "term": "using",
+     "titles": 4,
+     "viewsPerDay": 112013
+    },
+    {
+     "term": "earning",
+     "titles": 7,
+     "viewsPerDay": 111419
+    },
+    {
+     "term": "gta",
+     "titles": 5,
+     "viewsPerDay": 91203
+    },
+    {
+     "term": "000",
+     "titles": 4,
+     "viewsPerDay": 87542
+    },
+    {
+     "term": "work",
+     "titles": 2,
+     "viewsPerDay": 84700
+    }
+   ],
+   "videos": [
+    {
+     "id": "8XAN_LmliG0",
+     "title": "The EASIEST Ways to Make Money With AI in 2027",
+     "channel": "Mark Tilbury",
+     "published": "2026-12-12T10:40:26Z",
+     "ageDays": 2.99,
+     "views": 815129,
+     "likes": 15898,
+     "comments": 576,
+     "viewsPerDay": 272329,
+     "durationSec": 1447,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "E25P5XlNKR4",
+     "title": "Froot Loops Girl's Secret Side Hustle",
+     "channel": "Caleb Hammer",
+     "published": "2026-12-13T16:46:26Z",
+     "ageDays": 1.74,
+     "views": 417949,
+     "likes": 13612,
+     "comments": 352,
+     "viewsPerDay": 240337,
+     "durationSec": 28,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "UihGB8ReTGY",
+     "title": "The Smartest Milkmaids 2.0 💀🤌🤌🤦‍♀️ #lifehacks #sidehustle #fail #hololive",
+     "channel": "hololive English",
+     "published": "2026-12-12T02:00:35Z",
+     "ageDays": 3.35,
+     "views": 779155,
+     "likes": 37812,
+     "comments": 264,
+     "viewsPerDay": 232293,
+     "durationSec": 18,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "kB4hZ7z37sQ",
+     "title": "\"앞으로 돈 버는 방식이 바뀔 겁니다\" 2달 만에 Ai비서로 1억 찍는 30대 가정주부 미친 부업 추천",
+     "channel": "배움에 끝은없다",
+     "published": "2026-12-12T02:03:03Z",
+     "ageDays": 3.35,
+     "views": 633420,
+     "likes": 19739,
+     "comments": 5970,
+     "viewsPerDay": 188941,
+     "durationSec": 1935,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "Dxbb3N_Zhi4",
+     "title": "Husband Discovers Secret Side Hustle",
+     "channel": "Caleb Hammer",
+     "published": "2026-12-12T20:00:04Z",
+     "ageDays": 2.6,
+     "views": 395633,
+     "likes": 6943,
+     "comments": 311,
+     "viewsPerDay": 151901,
+     "durationSec": 26,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "QSQZYl4DtS0",
+     "title": "How You Started a Business Cleaning Oil Stains Off Driveways",
+     "channel": "Money Theory",
+     "published": "2026-12-12T07:07:53Z",
+     "ageDays": 3.14,
+     "views": 466464,
+     "likes": 11248,
+     "comments": 23,
+     "viewsPerDay": 148518,
+     "durationSec": 53,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "Te9IiZHzBZw",
+     "title": "Side hustle #skit #comedyskit #contentcreator #comedyshorts #comedy #kerja #work #memeshorts #fun",
+     "channel": "Andienholic",
+     "published": "2026-12-12T13:34:42Z",
+     "ageDays": 2.87,
+     "views": 136927,
+     "likes": 7595,
+     "comments": 76,
+     "viewsPerDay": 47674,
+     "durationSec": 74,
+     "isShort": true,
+     "categoryId": "23"
+    },
+    {
+     "id": "XFGGxO34Ka4",
+     "title": "14 Days AI Challenge: Can I Really Earn ₹50,000 Using AI?",
+     "channel": "Saumya Singh",
+     "published": "2026-12-13T07:30:31Z",
+     "ageDays": 2.13,
+     "views": 86534,
+     "likes": 2242,
+     "comments": 286,
+     "viewsPerDay": 40721,
+     "durationSec": 1165,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "WdO2GwiOB7M",
+     "title": "How You Started a Mowing Business With One Overgrown Yard",
+     "channel": "Money Theory",
+     "published": "2026-12-12T04:05:15Z",
+     "ageDays": 3.27,
+     "views": 125368,
+     "likes": 1576,
+     "comments": 1,
+     "viewsPerDay": 38367,
+     "durationSec": 52,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "CgZZUjlvlYc",
+     "title": "3 Genuine Work From Home for everyone Using Your Phone | Online Earning in $ ",
+     "channel": "ITEP DUDE!!💗",
+     "published": "2026-12-10T09:30:27Z",
+     "ageDays": 5.04,
+     "views": 186675,
+     "likes": 2951,
+     "comments": 141,
+     "viewsPerDay": 37026,
+     "durationSec": 571,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "VmMFjXy9fbk",
+     "title": "*NEW* GTA 6 UNLIMITED MONEY BAG GLITCH AFTER PATCH: $1,000,000 IN MINUTES!! (NEW METHOD)",
+     "channel": "MrDalekJD",
+     "published": "2026-12-09T21:34:04Z",
+     "ageDays": 5.54,
+     "views": 200534,
+     "likes": 3385,
+     "comments": 493,
+     "viewsPerDay": 36202,
+     "durationSec": 700,
+     "isShort": false,
+     "categoryId": "20"
+    },
+    {
+     "id": "yQm37MBK6h0",
+     "title": "*NEVER SEEN* NEW GTA 6 MONEY GLITCH! 1 MILLION PER MIN! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
+     "channel": "Mile High 28",
+     "published": "2026-12-09T18:00:04Z",
+     "ageDays": 5.69,
+     "views": 200976,
+     "likes": 7606,
+     "comments": 420,
+     "viewsPerDay": 35334,
+     "durationSec": 64,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "6afDTb-4Iy0",
+     "title": "Best Halal Side Hustle To Start As a Muslim BEGINNER (2027)",
+     "channel": "Thom J. Défilet – Halal Business",
+     "published": "2026-12-09T16:00:34Z",
+     "ageDays": 5.77,
+     "views": 160885,
+     "likes": 3567,
+     "comments": 133,
+     "viewsPerDay": 27879,
+     "durationSec": 1363,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "yRQdlbJPo44",
+     "title": "Paisa kamane wala app 2026 new | Online Paise Kaise Kamaye Bina Paise Lagaye | online earning app",
+     "channel": "Spreading Gyan",
+     "published": "2026-12-11T07:34:19Z",
+     "ageDays": 4.12,
+     "views": 106613,
+     "likes": 1087,
+     "comments": 105,
+     "viewsPerDay": 25862,
+     "durationSec": 563,
+     "isShort": false,
+     "categoryId": "28"
+    },
+    {
+     "id": "opK6NUrLeV0",
+     "title": "The $900 Wedding Side Hustle You Can Start From Your Kitchen Table #smallbusiness #businessideas",
+     "channel": "Nikko Montanez",
+     "published": "2026-12-10T21:08:27Z",
+     "ageDays": 4.56,
+     "views": 117374,
+     "likes": 4472,
+     "comments": 626,
+     "viewsPerDay": 25757,
+     "durationSec": 36,
+     "isShort": true,
+     "categoryId": "22"
+    }
+   ]
+  },
+  "crypto": {
+   "at": "2026-12-15T10:30:36.848454+00:00",
+   "queries": [
+    "crypto news",
+    "bitcoin price analysis"
+   ],
+   "videoCount": 46,
+   "totalViewsPerDay": 1752707,
+   "medianViewsPerDay": 20188,
+   "shortsShare": 0.24,
+   "keywords": [
+    {
+     "term": "bitcoin",
+     "titles": 26,
+     "viewsPerDay": 943124
+    },
+    {
+     "term": "crypto",
+     "titles": 17,
+     "viewsPerDay": 830682
+    },
+    {
+     "term": "gold",
+     "titles": 16,
+     "viewsPerDay": 503494
+    },
+    {
+     "term": "analysis",
+     "titles": 12,
+     "viewsPerDay": 455678
+    },
+    {
+     "term": "china",
+     "titles": 2,
+     "viewsPerDay": 253966
+    },
+    {
+     "term": "trading",
+     "titles": 8,
+     "viewsPerDay": 249254
+    },
+    {
+     "term": "trade",
+     "titles": 3,
+     "viewsPerDay": 243759
+    },
+    {
+     "term": "dec",
+     "titles": 5,
+     "viewsPerDay": 226402
+    },
+    {
+     "term": "market",
+     "titles": 7,
+     "viewsPerDay": 204909
+    },
+    {
+     "term": "fed",
+     "titles": 8,
+     "viewsPerDay": 181827
+    },
+    {
+     "term": "news",
+     "titles": 6,
+     "viewsPerDay": 141698
+    },
+    {
+     "term": "silver",
+     "titles": 5,
+     "viewsPerDay": 132061
+    },
+    {
+     "term": "session",
+     "titles": 4,
+     "viewsPerDay": 128318
+    },
+    {
+     "term": "rate hike",
+     "titles": 4,
+     "viewsPerDay": 110783
+    },
+    {
+     "term": "next",
+     "titles": 4,
+     "viewsPerDay": 104455
+    }
+   ],
+   "videos": [
+    {
+     "id": "RJyjJRVJUlI",
+     "title": "The Bitcoin Singularity Is Here",
+     "channel": "Andrei Jikh",
+     "published": "2026-12-08T17:44:23Z",
+     "ageDays": 6.7,
+     "views": 1629778,
+     "likes": 22596,
+     "comments": 2734,
+     "viewsPerDay": 243295,
+     "durationSec": 1474,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "54JwNS5QxcM",
+     "title": "MINEFIELD: The hidden China-tied crypto web, plugged into Oklahoma’s grid",
+     "channel": "KFOR Oklahoma's News 4",
+     "published": "2026-12-11T06:51:59Z",
+     "ageDays": 4.15,
+     "views": 971811,
+     "likes": 7471,
+     "comments": 1350,
+     "viewsPerDay": 234068,
+     "durationSec": 565,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "zp1g5GAXr7w",
+     "title": "Live Crypto & Gold Analysis || 11 Dec || The Trade Room - Mayank Raj",
+     "channel": "The Trade Room",
+     "published": "2026-12-11T15:31:49Z",
+     "ageDays": 3.79,
+     "views": 526569,
+     "likes": 28118,
+     "comments": 0,
+     "viewsPerDay": 138906,
+     "durationSec": 4772,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "kRp4QxpOafo",
+     "title": "Live Crypto Trading Today | Bitcoin & Altcoin Market Analysis | Live Trading Session",
+     "channel": "Stock Burner",
+     "published": "2026-12-09T19:30:04Z",
+     "ageDays": 5.63,
+     "views": 391202,
+     "likes": 4796,
+     "comments": 29,
+     "viewsPerDay": 69542,
+     "durationSec": 10349,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "Js4Y8vf_TRY",
+     "title": "\"We've Never Seen This Before in Crypto History\" | Bitwise Matt Hougan",
+     "channel": "Altcoin Daily",
+     "published": "2026-12-13T20:04:36Z",
+     "ageDays": 1.6,
+     "views": 108436,
+     "likes": 2018,
+     "comments": 120,
+     "viewsPerDay": 67713,
+     "durationSec": 1652,
+     "isShort": false,
+     "categoryId": "28"
+    },
+    {
+     "id": "vN50GxNzRYU",
+     "title": "Rs110 Million Profit in Nine Minutes || Waqar Zaka’s Bitcoin Trade Formula",
+     "channel": "Bakhabar Savera",
+     "published": "2026-12-09T05:32:03Z",
+     "ageDays": 6.21,
+     "views": 353354,
+     "likes": 2279,
+     "comments": 211,
+     "viewsPerDay": 56925,
+     "durationSec": 991,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "tooSowbbXHs",
+     "title": "Bitcoin’s Quantum Panic Is Setting the Stage for a Massive Reversal | Jordi Visser",
+     "channel": "Natalie Brunell",
+     "published": "2026-12-10T22:50:44Z",
+     "ageDays": 4.49,
+     "views": 242751,
+     "likes": 4190,
+     "comments": 467,
+     "viewsPerDay": 54113,
+     "durationSec": 3227,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "hE4v7MsN2TQ",
+     "title": "Dec 9 | Live Market Analysis for Gold and Crypto | FOMC LIVE",
+     "channel": "Traders Paradise Live",
+     "published": "2026-12-09T20:31:24Z",
+     "ageDays": 5.58,
+     "views": 286891,
+     "likes": 4193,
+     "comments": 17,
+     "viewsPerDay": 51388,
+     "durationSec": 8221,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "-H4mMaWiWxY",
+     "title": "Gold & Crypto Analysis - Live || 11 December || Trade Time with Pranjal - Pranjal Singh",
+     "channel": "Trade Time With Pranjal ",
+     "published": "2026-12-11T15:09:31Z",
+     "ageDays": 3.81,
+     "views": 182429,
+     "likes": 6204,
+     "comments": 11,
+     "viewsPerDay": 47928,
+     "durationSec": 12428,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "-0C2qjngZ0A",
+     "title": "CRYPTO CRASH: Bitcoin TANKS as Google raises major security question",
+     "channel": "Fox Business",
+     "published": "2026-12-11T15:15:28Z",
+     "ageDays": 3.8,
+     "views": 178419,
+     "likes": 1038,
+     "comments": 724,
+     "viewsPerDay": 46925,
+     "durationSec": 376,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "w0KHp-BueMc",
+     "title": "Bitcoin Low In? Charts Signal \"Capitulation\"...My Next Buy",
+     "channel": "Gareth Soloway",
+     "published": "2026-12-11T18:30:04Z",
+     "ageDays": 3.67,
+     "views": 161513,
+     "likes": 4446,
+     "comments": 308,
+     "viewsPerDay": 44044,
+     "durationSec": 923,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "jDqQFIKhzSY",
+     "title": "BIG NEWS : CPI DATA OUT & ITS IMPACT ON GOLD SILVER BITCOIN ? PPI DATA COMING ? FED RATE HIKE ?",
+     "channel": "Bitcoin Expert India",
+     "published": "2026-12-10T14:18:05Z",
+     "ageDays": 4.84,
+     "views": 186426,
+     "likes": 4040,
+     "comments": 17,
+     "viewsPerDay": 38502,
+     "durationSec": 179,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "YiumJhdkI9s",
+     "title": "BlackRock Splitting Bitcoin? 🚨Congress Tries To Stop Devastating Fork",
+     "channel": "Paul Barron Network",
+     "published": "2026-12-10T19:58:01Z",
+     "ageDays": 4.61,
+     "views": 171075,
+     "likes": 2584,
+     "comments": 339,
+     "viewsPerDay": 37142,
+     "durationSec": 882,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "cxdSnN0WkSM",
+     "title": "Waqar Zaka Bitcoin Trading: How He Claims to Make Millions in Minutes | ARY News",
+     "channel": "ARY News",
+     "published": "2026-12-09T19:07:58Z",
+     "ageDays": 5.64,
+     "views": 195967,
+     "likes": 1632,
+     "comments": 102,
+     "viewsPerDay": 34741,
+     "durationSec": 991,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "y5giX413R4Q",
+     "title": "The 1% Trading Strategy (Backtested Over 9 Years) | Trading For Beginners | Trading Strategies",
+     "channel": "Neeraj joshi",
+     "published": "2026-12-09T13:00:13Z",
+     "ageDays": 5.9,
+     "views": 203292,
+     "likes": 2692,
+     "comments": 199,
+     "viewsPerDay": 34479,
+     "durationSec": 1347,
+     "isShort": false,
+     "categoryId": "27"
+    }
+   ]
+  },
+  "education": {
+   "at": "2026-12-15T10:30:36.848454+00:00",
+   "queries": [
+    "science explained",
+    "how it works documentary"
+   ],
+   "videoCount": 50,
+   "totalViewsPerDay": 1616154,
+   "medianViewsPerDay": 7658,
+   "shortsShare": 0.58,
+   "keywords": [
+    {
+     "term": "science",
+     "titles": 23,
+     "viewsPerDay": 1359201
+    },
+    {
+     "term": "sir",
+     "titles": 3,
+     "viewsPerDay": 987340
+    },
+    {
+     "term": "explained",
+     "titles": 19,
+     "viewsPerDay": 844529
+    },
+    {
+     "term": "youtubeshorts",
+     "titles": 3,
+     "viewsPerDay": 617945
+    },
+    {
+     "term": "life",
+     "titles": 5,
+     "viewsPerDay": 580665
+    },
+    {
+     "term": "dharmendra",
+     "titles": 2,
+     "viewsPerDay": 428613
+    },
+    {
+     "term": "really",
+     "titles": 3,
+     "viewsPerDay": 318374
+    },
+    {
+     "term": "physics",
+     "titles": 2,
+     "viewsPerDay": 69631
+    },
+    {
+     "term": "3danimation",
+     "titles": 4,
+     "viewsPerDay": 68113
+    },
+    {
+     "term": "inside",
+     "titles": 3,
+     "viewsPerDay": 67107
+    },
+    {
+     "term": "bbc",
+     "titles": 2,
+     "viewsPerDay": 67051
+    },
+    {
+     "term": "didyouknow",
+     "titles": 2,
+     "viewsPerDay": 65092
+    },
+    {
+     "term": "works",
+     "titles": 19,
+     "viewsPerDay": 57888
+    },
+    {
+     "term": "space",
+     "titles": 2,
+     "viewsPerDay": 55327
+    },
+    {
+     "term": "computer",
+     "titles": 2,
+     "viewsPerDay": 50331
+    }
+   ],
+   "videos": [
+    {
+     "id": "RzYMNn9eakU",
+     "title": "How Airbags Saved Khan Sir’s Life? 😱 | Airbag & Seat Belt Science #Shorts  #youtubeshorts",
+     "channel": "Ananya Hemani",
+     "published": "2026-12-10T13:30:34Z",
+     "ageDays": 4.88,
+     "views": 2723812,
+     "likes": 78204,
+     "comments": 226,
+     "viewsPerDay": 558727,
+     "durationSec": 89,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "ZiN7DL_uqFA",
+     "title": "Why Do We Really Yawn? Science of Yawning Explained | Dharmendra Sir Gyrus Sulcus",
+     "channel": "GYRUS SULCUS",
+     "published": "2026-12-13T14:30:58Z",
+     "ageDays": 1.83,
+     "views": 563388,
+     "likes": 7185,
+     "comments": 562,
+     "viewsPerDay": 307344,
+     "durationSec": 991,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "yMSqFH3vU5o",
+     "title": "Blue Tomato, a Genetically Modified Tomato. | Health Benefits & Science Explained by Dharmendra Sir",
+     "channel": "GYRUS SULCUS",
+     "published": "2026-12-10T14:18:49Z",
+     "ageDays": 4.84,
+     "views": 587125,
+     "likes": 5229,
+     "comments": 292,
+     "viewsPerDay": 121269,
+     "durationSec": 762,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "uKOIR9rw3Qw",
+     "title": "1000 அடி ஆழத்தில் என்ன நடக்கிறது? 😱 | Borewell Drilling Explained #dreamnestframes",
+     "channel": "Dreamnest Frames",
+     "published": "2026-12-10T06:00:45Z",
+     "ageDays": 5.19,
+     "views": 593126,
+     "likes": 0,
+     "comments": 17,
+     "viewsPerDay": 114340,
+     "durationSec": 175,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "lYAVsUt427g",
+     "title": "Room Heater Chalane Se Bimar Kyun Padte Hain? Science Explained!",
+     "channel": "Infinity Tales ",
+     "published": "2026-12-13T04:15:38Z",
+     "ageDays": 2.26,
+     "views": 152536,
+     "likes": 2337,
+     "comments": 6,
+     "viewsPerDay": 67482,
+     "durationSec": 65,
+     "isShort": true,
+     "categoryId": "1"
+    },
+    {
+     "id": "WMlJAAD3iUU",
+     "title": "Undercover Inside China's Graduate Job Scam - BBC World Service Documentaries",
+     "channel": "BBC World Service",
+     "published": "2026-12-10T00:00:39Z",
+     "ageDays": 5.44,
+     "views": 364552,
+     "likes": 2379,
+     "comments": 359,
+     "viewsPerDay": 67044,
+     "durationSec": 4177,
+     "isShort": false,
+     "categoryId": "25"
+    },
+    {
+     "id": "T_EvNJpGtHs",
+     "title": "He Proposed With PEANUT BUTTER?! 💍🥜   #didyouknow #science #explained #youtubeshorts #3danimation",
+     "channel": "1MinMindFacts",
+     "published": "2026-12-15T00:02:29Z",
+     "ageDays": 0.44,
+     "views": 23645,
+     "likes": 388,
+     "comments": 14,
+     "viewsPerDay": 54207,
+     "durationSec": 26,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "XQYB0A-76x0",
+     "title": "2000 years old computer! #scienceexplained #science #space #cosmology #physics",
+     "channel": "Sufiyan Alam",
+     "published": "2026-12-12T15:30:19Z",
+     "ageDays": 2.79,
+     "views": 140475,
+     "likes": 8456,
+     "comments": 156,
+     "viewsPerDay": 50316,
+     "durationSec": 176,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "CNHL-cl6xZo",
+     "title": "పాము నాలుకను పదేపదే ఎందుకు బయటకు తీస్తుంది? 🐍 | Snake Tongue Science Explained Telugu #snake",
+     "channel": "StoryVerse Videos ",
+     "published": "2026-12-12T13:45:10Z",
+     "ageDays": 2.86,
+     "views": 93768,
+     "likes": 733,
+     "comments": 5,
+     "viewsPerDay": 32730,
+     "durationSec": 122,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "wmz1PDJAt8c",
+     "title": "Best Height Kitni Hoti Hai? Growth Plates Aur Genetics Ka Poora Sach #short #facts",
+     "channel": "Rishav Explain ",
+     "published": "2026-12-10T11:30:38Z",
+     "ageDays": 4.96,
+     "views": 120125,
+     "likes": 0,
+     "comments": 239,
+     "viewsPerDay": 24227,
+     "durationSec": 95,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "usEkFwdgVDM",
+     "title": "This Mosquito Trap Tricks Bugs Into Thinking You're Dinner (Science Explained)",
+     "channel": "Sak Sir",
+     "published": "2026-12-11T07:30:17Z",
+     "ageDays": 4.13,
+     "views": 94859,
+     "likes": 0,
+     "comments": 2,
+     "viewsPerDay": 22995,
+     "durationSec": 18,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "AtehIBNUm-s",
+     "title": "Does Cardio Build or Blunt Muscle? (Science Explained)",
+     "channel": "Solomon Nelson",
+     "published": "2026-12-08T14:00:13Z",
+     "ageDays": 6.85,
+     "views": 150799,
+     "likes": 2850,
+     "comments": 350,
+     "viewsPerDay": 22000,
+     "durationSec": 965,
+     "isShort": false,
+     "categoryId": "24"
+    },
+    {
+     "id": "xHHOEBrXdCo",
+     "title": "How Propellar Shaft, Universal Joint, and Bearing Works #physics #science #automobile #engineering",
+     "channel": "Innovation Begin",
+     "published": "2026-12-14T05:27:30Z",
+     "ageDays": 1.21,
+     "views": 23381,
+     "likes": 572,
+     "comments": 0,
+     "viewsPerDay": 19315,
+     "durationSec": 31,
+     "isShort": true,
+     "categoryId": "28"
+    },
+    {
+     "id": "rau4qLgt8j0",
+     "title": "Newborn Baby Feeding Guide for First-Time Mothers | Science of Breastfeeding Explained",
+     "channel": "5-Minute Medication",
+     "published": "2026-12-11T07:00:23Z",
+     "ageDays": 4.15,
+     "views": 66766,
+     "likes": 839,
+     "comments": 7,
+     "viewsPerDay": 16104,
+     "durationSec": 80,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "oQwH42c9jq8",
+     "title": "How Does Botox Actually Work? The Science Behind Younger-Looking Skin explained in 3D animation",
+     "channel": "AdyxLore",
+     "published": "2026-12-12T12:07:10Z",
+     "ageDays": 2.93,
+     "views": 36072,
+     "likes": 727,
+     "comments": 2,
+     "viewsPerDay": 12299,
+     "durationSec": 57,
+     "isShort": true,
+     "categoryId": "24"
+    }
+   ]
+  },
+  "history": {
+   "at": "2026-12-15T10:30:36.848454+00:00",
+   "queries": [
+    "history documentary",
+    "untold history"
+   ],
+   "videoCount": 50,
+   "totalViewsPerDay": 5657883,
+   "medianViewsPerDay": 42390,
+   "shortsShare": 0.52,
+   "keywords": [
+    {
+     "term": "story",
+     "titles": 20,
+     "viewsPerDay": 1455289
+    },
+    {
+     "term": "untold",
+     "titles": 23,
+     "viewsPerDay": 1355662
+    },
+    {
+     "term": "documentary",
+     "titles": 8,
+     "viewsPerDay": 998310
+    },
+    {
+     "term": "ever",
+     "titles": 2,
+     "viewsPerDay": 785134
+    },
+    {
+     "term": "facts",
+     "titles": 2,
+     "viewsPerDay": 597591
+    },
+    {
+     "term": "year",
+     "titles": 2,
+     "viewsPerDay": 246960
+    },
+    {
+     "term": "tiger",
+     "titles": 2,
+     "viewsPerDay": 186126
+    },
+    {
+     "term": "hindi",
+     "titles": 2,
+     "viewsPerDay": 177921
+    },
+    {
+     "term": "cinematic",
+     "titles": 2,
+     "viewsPerDay": 176632
+    },
+    {
+     "term": "indian",
+     "titles": 3,
+     "viewsPerDay": 172096
+    },
+    {
+     "term": "secret",
+     "titles": 2,
+     "viewsPerDay": 155204
+    },
+    {
+     "term": "ali",
+     "titles": 2,
+     "viewsPerDay": 155086
+    },
+    {
+     "term": "human",
+     "titles": 2,
+     "viewsPerDay": 149565
+    },
+    {
+     "term": "british",
+     "titles": 2,
+     "viewsPerDay": 126340
+    },
+    {
+     "term": "doku",
+     "titles": 2,
+     "viewsPerDay": 98566
+    }
+   ],
+   "videos": [
+    {
+     "id": "HWMCbNsEhBk",
+     "title": "How Hitler Became a DICTATOR? | Two-Thirds Majority in Parliament | Dhruv Rathee",
+     "channel": "Dhruv Rathee",
+     "published": "2026-12-09T11:10:30Z",
+     "ageDays": 5.97,
+     "views": 11379162,
+     "likes": 178934,
+     "comments": 11342,
+     "viewsPerDay": 1905323,
+     "durationSec": 1596,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "MCNkCrASmiU",
+     "title": "Shubman Gill's 1st EVER Podcast| Captaincy, Virat, Rohit & Untold Story | Unplugged ft. Gill| Tasva",
+     "channel": "Shubhankar Mishra ",
+     "published": "2026-12-11T17:07:17Z",
+     "ageDays": 3.72,
+     "views": 2280860,
+     "likes": 28729,
+     "comments": 1310,
+     "viewsPerDay": 612388,
+     "durationSec": 1160,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "zCwJXBVS4W0",
+     "title": "आदिमानव ने जंगली घास से चावल कैसे बनाया? | #Shorts #documentary  #history #facts",
+     "channel": "GS Perspective 360 ",
+     "published": "2026-12-11T12:30:27Z",
+     "ageDays": 3.92,
+     "views": 2207229,
+     "likes": 43040,
+     "comments": 99,
+     "viewsPerDay": 563531,
+     "durationSec": 130,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "gfNbM6M4xrc",
+     "title": "Most Shocking Archeological Discoveries of 2026 | Mysteries Unearthed with Danny Trejo | Part 1",
+     "channel": "HISTORY",
+     "published": "2026-12-10T20:00:30Z",
+     "ageDays": 4.6,
+     "views": 1380957,
+     "likes": 3460,
+     "comments": 89,
+     "viewsPerDay": 299931,
+     "durationSec": 1659,
+     "isShort": false,
+     "categoryId": "24"
+    },
+    {
+     "id": "Qj0RQ2EbVmw",
+     "title": "The Oldest Humans to Ever Live.     #200YearsOld #OldestPerson #HumanLongevity",
+     "channel": "Vaultlist",
+     "published": "2026-12-08T15:49:06Z",
+     "ageDays": 6.78,
+     "views": 1171019,
+     "likes": 15789,
+     "comments": 390,
+     "viewsPerDay": 172746,
+     "durationSec": 175,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "MAVG5Uv8fH8",
+     "title": "10 Fit Tiger Story 🐯😨 | Tiger Documentary video . #shorts",
+     "channel": "story rush",
+     "published": "2026-12-08T12:28:29Z",
+     "ageDays": 6.92,
+     "views": 973460,
+     "likes": 0,
+     "comments": 117,
+     "viewsPerDay": 140711,
+     "durationSec": 88,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "rV7gJGTbxmo",
+     "title": "Zulfiqar Ali Bhutto’s Secret Third Wife? | The Untold Story of Husna Sheikh | Uncovered History",
+     "channel": "Uncovered History Official ",
+     "published": "2026-12-09T11:10:24Z",
+     "ageDays": 5.97,
+     "views": 786263,
+     "likes": 11559,
+     "comments": 114,
+     "viewsPerDay": 131650,
+     "durationSec": 148,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "2GnXFLfUoUI",
+     "title": "10-Year-Old Indian Girl Making History in Racing! 🇮🇳🏎️ #shorts",
+     "channel": "Shayan Kazi ",
+     "published": "2026-12-12T04:14:19Z",
+     "ageDays": 3.26,
+     "views": 410981,
+     "likes": 0,
+     "comments": 80,
+     "viewsPerDay": 126017,
+     "durationSec": 37,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "j_BIvczFSBI",
+     "title": "536 AD: The Worst Year To Be Alive In Human History",
+     "channel": "Absolute History",
+     "published": "2026-12-11T18:00:36Z",
+     "ageDays": 3.69,
+     "views": 445977,
+     "likes": 2278,
+     "comments": 262,
+     "viewsPerDay": 120943,
+     "durationSec": 6016,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "plM7AmUcYrE",
+     "title": "अगर अंग्रेज भारत नहीं आते, तो आज कैसा होता भारत ?  Full Documentary| ",
+     "channel": "भारत का Itihaas",
+     "published": "2026-12-08T14:02:49Z",
+     "ageDays": 6.85,
+     "views": 801722,
+     "likes": 1997,
+     "comments": 253,
+     "viewsPerDay": 116995,
+     "durationSec": 1213,
+     "isShort": false,
+     "categoryId": "27"
+    },
+    {
+     "id": "UjJlibLcQ8g",
+     "title": "(Full Movie) Hazrat Isa (AS) – The Untold Story | Full Cinematic Movie In Hindi/urdu",
+     "channel": "Dastaan Vibes",
+     "published": "2026-12-11T04:30:11Z",
+     "ageDays": 4.25,
+     "views": 452659,
+     "likes": 2693,
+     "comments": 77,
+     "viewsPerDay": 106501,
+     "durationSec": 3623,
+     "isShort": false,
+     "categoryId": "22"
+    },
+    {
+     "id": "eC7Z3Wbe5mo",
+     "title": "The Most Depraved Predator in British History… The Case of John Worboys",
+     "channel": "Cold Trace - True Crime Stories",
+     "published": "2026-12-09T19:00:32Z",
+     "ageDays": 5.65,
+     "views": 506573,
+     "likes": 3317,
+     "comments": 780,
+     "viewsPerDay": 89724,
+     "durationSec": 2507,
+     "isShort": false,
+     "categoryId": "22"
+    },
+    {
+     "id": "oK_5pJnLZQs",
+     "title": "ரயிலில் வேர்க்கடலை விற்றவன்.. ₹32,000 கோடி திருடியது எப்படி? | The Untold Story of Telgi",
+     "channel": "Saravanan Decodes",
+     "published": "2026-12-09T05:57:06Z",
+     "ageDays": 6.19,
+     "views": 463211,
+     "likes": 15759,
+     "comments": 465,
+     "viewsPerDay": 74833,
+     "durationSec": 1610,
+     "isShort": false,
+     "categoryId": "24"
+    },
+    {
+     "id": "UM0XLx9Gk5U",
+     "title": "महाराजा छत्रसाल बुंदेला की वीरगाथा 🔥 औरंगज़ेब भी नहीं झुका पाया इस शेर को | इतिहास की गौरवगाथा 🚩",
+     "channel": "PastForward India",
+     "published": "2026-12-08T11:30:04Z",
+     "ageDays": 6.96,
+     "views": 506631,
+     "likes": 0,
+     "comments": 887,
+     "viewsPerDay": 72805,
+     "durationSec": 175,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "VHZYXIOsuio",
+     "title": "Salyut 6: जब Spacewalk के दौरान खुल गई Safety Tether | Hindi Space Documentary",
+     "channel": "AudioKitab",
+     "published": "2026-12-09T15:30:00Z",
+     "ageDays": 5.79,
+     "views": 413673,
+     "likes": 4087,
+     "comments": 9,
+     "viewsPerDay": 71420,
+     "durationSec": 161,
+     "isShort": true,
+     "categoryId": "28"
+    }
+   ]
+  },
+  "tech": {
+   "at": "2026-12-15T10:30:36.848454+00:00",
+   "queries": [
+    "tech review",
+    "smartphone review"
+   ],
+   "videoCount": 45,
+   "totalViewsPerDay": 6132805,
+   "medianViewsPerDay": 75868,
+   "shortsShare": 0.58,
+   "keywords": [
+    {
+     "term": "review",
+     "titles": 14,
+     "viewsPerDay": 2722662
+    },
+    {
+     "term": "signature",
+     "titles": 10,
+     "viewsPerDay": 1392510
+    },
+    {
+     "term": "motorola",
+     "titles": 10,
+     "viewsPerDay": 1271881
+    },
+    {
+     "term": "samsung",
+     "titles": 4,
+     "viewsPerDay": 1122116
+    },
+    {
+     "term": "ultra",
+     "titles": 4,
+     "viewsPerDay": 949448
+    },
+    {
+     "term": "apple",
+     "titles": 7,
+     "viewsPerDay": 941540
+    },
+    {
+     "term": "camera",
+     "titles": 3,
+     "viewsPerDay": 929000
+    },
+    {
+     "term": "gen",
+     "titles": 4,
+     "viewsPerDay": 764581
+    },
+    {
+     "term": "first",
+     "titles": 3,
+     "viewsPerDay": 707866
+    },
+    {
+     "term": "unboxing",
+     "titles": 3,
+     "viewsPerDay": 674801
+    },
+    {
+     "term": "tech",
+     "titles": 7,
+     "viewsPerDay": 641184
+    },
+    {
+     "term": "iphone",
+     "titles": 7,
+     "viewsPerDay": 596847
+    },
+    {
+     "term": "worth",
+     "titles": 3,
+     "viewsPerDay": 512363
+    },
+    {
+     "term": "elite extreme",
+     "titles": 2,
+     "viewsPerDay": 474008
+    },
+    {
+     "term": "200mp",
+     "titles": 2,
+     "viewsPerDay": 474008
+    }
+   ],
+   "videos": [
+    {
+     "id": "gu8r_OCUodM",
+     "title": "Review Samsung Galaxy S27 Ultra Camera Result 📲🗿#noads #tiktok #usa part3",
+     "channel": "Mrs Mia Yellow",
+     "published": "2026-12-12T22:02:18Z",
+     "ageDays": 2.52,
+     "views": 2044124,
+     "likes": 5165,
+     "comments": 9,
+     "viewsPerDay": 811269,
+     "durationSec": 6,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "OpQl_gLSxAY",
+     "title": "Smartwatch Kelas Atas yang Mewah, Canggih, dan Fiturnya Melimpah! Review HUAWEI WATCH 6",
+     "channel": "Jagat Review",
+     "published": "2026-12-11T03:00:36Z",
+     "ageDays": 4.31,
+     "views": 2793955,
+     "likes": 472,
+     "comments": 30,
+     "viewsPerDay": 647872,
+     "durationSec": 822,
+     "isShort": false,
+     "categoryId": "28"
+    },
+    {
+     "id": "2lP1Xusm7xQ",
+     "title": "motorola signature 27 Unboxing & First Look ⚡ Snapdragon 8 Elite Extreme Gen 6, 200MP Tele & More",
+     "channel": "Trakin Tech",
+     "published": "2026-12-09T06:42:11Z",
+     "ageDays": 6.16,
+     "views": 2221156,
+     "likes": 18985,
+     "comments": 660,
+     "viewsPerDay": 360657,
+     "durationSec": 1018,
+     "isShort": false,
+     "categoryId": "28"
+    },
+    {
+     "id": "1z5PL2Ohugc",
+     "title": "iPhone 14 Pro into iPhone 18 Pro in ₹5,000",
+     "channel": "Ansh Nakwal",
+     "published": "2026-12-09T08:15:32Z",
+     "ageDays": 6.09,
+     "views": 2030312,
+     "likes": 70178,
+     "comments": 163,
+     "viewsPerDay": 333176,
+     "durationSec": 104,
+     "isShort": true,
+     "categoryId": "28"
+    },
+    {
+     "id": "gbg5OpQGunY",
+     "title": "கோடிகளில் புரளும் Tech SuperStar 😂 #shorts #techsuperstar #apple #iphoneduo #iphoneduocase",
+     "channel": "Tech SuperStar",
+     "published": "2026-12-12T11:30:15Z",
+     "ageDays": 2.96,
+     "views": 852656,
+     "likes": 58326,
+     "comments": 145,
+     "viewsPerDay": 288197,
+     "durationSec": 108,
+     "isShort": true,
+     "categoryId": "28"
+    },
+    {
+     "id": "PzDvxtIA0Tg",
+     "title": "First Immersive Review of Avatr T09 🔥 🔥",
+     "channel": "CCH Automobile ",
+     "published": "2026-12-10T08:12:40Z",
+     "ageDays": 5.1,
+     "views": 1450941,
+     "likes": 29324,
+     "comments": 540,
+     "viewsPerDay": 284733,
+     "durationSec": 179,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "8J95Hro1l9M",
+     "title": "Is the Apple HomeView worth $300???",
+     "channel": "CarterPCs",
+     "published": "2026-12-09T03:43:37Z",
+     "ageDays": 6.28,
+     "views": 1540466,
+     "likes": 51383,
+     "comments": 1781,
+     "viewsPerDay": 245194,
+     "durationSec": 33,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "UdEP-KwLBtQ",
+     "title": "ROG PHONE 8 REVIEW♟️!",
+     "channel": "ff brooklyn yt",
+     "published": "2026-12-14T04:30:12Z",
+     "ageDays": 1.25,
+     "views": 293770,
+     "likes": 0,
+     "comments": 194,
+     "viewsPerDay": 234962,
+     "durationSec": 54,
+     "isShort": true,
+     "categoryId": "28"
+    },
+    {
+     "id": "Fk2XAVDEomk",
+     "title": "Apple & Samsung in Danger - Moto Signature 27 Reality! 🤯",
+     "channel": "Next Univerz",
+     "published": "2026-12-10T13:30:15Z",
+     "ageDays": 4.88,
+     "views": 1068056,
+     "likes": 10134,
+     "comments": 752,
+     "viewsPerDay": 219077,
+     "durationSec": 824,
+     "isShort": false,
+     "categoryId": "28"
+    },
+    {
+     "id": "XxVAuPvu3LE",
+     "title": "Motorola Signature 27 - A Big Surprise !",
+     "channel": "Gyan Therapy",
+     "published": "2026-12-09T07:04:24Z",
+     "ageDays": 6.14,
+     "views": 1283935,
+     "likes": 11929,
+     "comments": 1052,
+     "viewsPerDay": 209001,
+     "durationSec": 837,
+     "isShort": false,
+     "categoryId": "28"
+    },
+    {
+     "id": "-bZbp2E0eBM",
+     "title": "🔥 Motorola Signature 27 Unboxing & Initial Impressions 🤩| The Next-Gen Agent Smartphone Is HERE!🚀",
+     "channel": "Prasadtechintelugu",
+     "published": "2026-12-09T06:37:51Z",
+     "ageDays": 6.16,
+     "views": 1237215,
+     "likes": 16466,
+     "comments": 495,
+     "viewsPerDay": 200793,
+     "durationSec": 1215,
+     "isShort": false,
+     "categoryId": "28"
+    },
+    {
+     "id": "0yqazE4M7EE",
+     "title": "I Tested This ₹499 Cloud Gaming Console – Is It Worth It?",
+     "channel": "Venom's Tech",
+     "published": "2026-12-11T14:46:08Z",
+     "ageDays": 3.82,
+     "views": 758747,
+     "likes": 7279,
+     "comments": 487,
+     "viewsPerDay": 198492,
+     "durationSec": 851,
+     "isShort": false,
+     "categoryId": "28"
+    },
+    {
+     "id": "ZwfIQP033P0",
+     "title": "This Phone Proves A Point!",
+     "channel": "Beebom",
+     "published": "2026-12-12T11:15:05Z",
+     "ageDays": 2.97,
+     "views": 509074,
+     "likes": 3007,
+     "comments": 130,
+     "viewsPerDay": 171456,
+     "durationSec": 252,
+     "isShort": false,
+     "categoryId": "28"
+    },
+    {
+     "id": "P5wCVGZx0fo",
+     "title": "Teenage Engineering BC-01 CD Player REVIEW",
+     "channel": "Techmoan",
+     "published": "2026-12-12T10:22:08Z",
+     "ageDays": 3.01,
+     "views": 422376,
+     "likes": 11499,
+     "comments": 1527,
+     "viewsPerDay": 140516,
+     "durationSec": 1793,
+     "isShort": false,
+     "categoryId": "28"
+    },
+    {
+     "id": "ZgvcqydfjL8",
+     "title": "Whatsapp Secret Feature #tech #technology #shorts",
+     "channel": "MSquare Tech",
+     "published": "2026-12-13T12:50:28Z",
+     "ageDays": 1.9,
+     "views": 254333,
+     "likes": 0,
+     "comments": 58,
+     "viewsPerDay": 133657,
+     "durationSec": 22,
+     "isShort": true,
+     "categoryId": "28"
+    }
+   ]
+  },
+  "auto": {
+   "at": "2026-12-15T10:30:36.848454+00:00",
+   "queries": [
+    "car review",
+    "new car buying"
+   ],
+   "videoCount": 49,
+   "totalViewsPerDay": 7391210,
+   "medianViewsPerDay": 91136,
+   "shortsShare": 0.47,
+   "keywords": [
+    {
+     "term": "car",
+     "titles": 25,
+     "viewsPerDay": 3568363
+    },
+    {
+     "term": "review",
+     "titles": 12,
+     "viewsPerDay": 2608322
+    },
+    {
+     "term": "model",
+     "titles": 5,
+     "viewsPerDay": 1066429
+    },
+    {
+     "term": "satisfying",
+     "titles": 3,
+     "viewsPerDay": 995922
+    },
+    {
+     "term": "unboxing",
+     "titles": 3,
+     "viewsPerDay": 920306
+    },
+    {
+     "term": "luxury",
+     "titles": 4,
+     "viewsPerDay": 909830
+    },
+    {
+     "term": "buying",
+     "titles": 8,
+     "viewsPerDay": 891698
+    },
+    {
+     "term": "diecast",
+     "titles": 4,
+     "viewsPerDay": 836885
+    },
+    {
+     "term": "miniature",
+     "titles": 2,
+     "viewsPerDay": 527528
+    },
+    {
+     "term": "collection",
+     "titles": 2,
+     "viewsPerDay": 527528
+    },
+    {
+     "term": "auto",
+     "titles": 3,
+     "viewsPerDay": 498500
+    },
+    {
+     "term": "first",
+     "titles": 4,
+     "viewsPerDay": 473500
+    },
+    {
+     "term": "viral",
+     "titles": 2,
+     "viewsPerDay": 451225
+    },
+    {
+     "term": "agent",
+     "titles": 3,
+     "viewsPerDay": 433677
+    },
+    {
+     "term": "bought",
+     "titles": 2,
+     "viewsPerDay": 423149
+    }
+   ],
+   "videos": [
+    {
+     "id": "clYuSBHUByM",
+     "title": "Jessica is scared of buying a car.🫣 #movie #film #sitcom #tvshow #funny",
+     "channel": "ComedyBites-k9",
+     "published": "2026-12-11T07:38:24Z",
+     "ageDays": 4.12,
+     "views": 2764200,
+     "likes": 84162,
+     "comments": 110,
+     "viewsPerDay": 670989,
+     "durationSec": 167,
+     "isShort": true,
+     "categoryId": "1"
+    },
+    {
+     "id": "yKv3WzWscXc",
+     "title": "رجل يريد ان يشتري سيارة جديدة 😂",
+     "channel": "عيسى انيميشن",
+     "published": "2026-12-13T09:45:18Z",
+     "ageDays": 2.03,
+     "views": 1163614,
+     "likes": 6442,
+     "comments": 127,
+     "viewsPerDay": 572795,
+     "durationSec": 12,
+     "isShort": true,
+     "categoryId": "23"
+    },
+    {
+     "id": "LqvyvyTGx-o",
+     "title": "Satisfying Unboxing Review Lightning McQueen, Tow Mater, Dinoco Disney Pixar Cars #cars #mcqueen",
+     "channel": "DriveX Stunts ",
+     "published": "2026-12-08T11:00:16Z",
+     "ageDays": 6.98,
+     "views": 3269111,
+     "likes": 7183,
+     "comments": 0,
+     "viewsPerDay": 468394,
+     "durationSec": 7,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "OkrCl2vrLHQ",
+     "title": "I BOUGHT MY DREAM CAR AFTER 8 YEARS!",
+     "channel": "LoLzZz Gaming",
+     "published": "2026-12-12T07:04:53Z",
+     "ageDays": 3.14,
+     "views": 1179716,
+     "likes": 72972,
+     "comments": 4305,
+     "viewsPerDay": 375363,
+     "durationSec": 779,
+     "isShort": false,
+     "categoryId": "20"
+    },
+    {
+     "id": "0YktImiXAZI",
+     "title": "🔥 Unboxing BMW XM 1:24 Diecast Model Car | Powerful Luxury SUV Review #Shorts #ModelCars #ToyCars",
+     "channel": "Toy Car Collector",
+     "published": "2026-12-08T12:10:28Z",
+     "ageDays": 6.93,
+     "views": 2322513,
+     "likes": 7025,
+     "comments": 6,
+     "viewsPerDay": 335107,
+     "durationSec": 8,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "vBbMIxFjHnM",
+     "title": "Satisfying luxury Miniature Model Cars Review #car #review #collection",
+     "channel": "Jo Collecting Cars",
+     "published": "2026-12-12T15:00:29Z",
+     "ageDays": 2.81,
+     "views": 894631,
+     "likes": 3205,
+     "comments": 2,
+     "viewsPerDay": 318081,
+     "durationSec": 13,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "07hgrcD836Y",
+     "title": "My second new car delivery￼ Bengali mini blog #shorts ￼",
+     "channel": "BabonVlogs",
+     "published": "2026-12-12T02:15:09Z",
+     "ageDays": 3.34,
+     "views": 1042912,
+     "likes": 0,
+     "comments": 191,
+     "viewsPerDay": 311869,
+     "durationSec": 59,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "kcj5w2URGgs",
+     "title": "Agent Helps Rakai Buy A $170,000 Lamborghini Urus! 😮",
+     "channel": "Zylok",
+     "published": "2026-12-10T03:04:26Z",
+     "ageDays": 5.31,
+     "views": 1635634,
+     "likes": 42276,
+     "comments": 355,
+     "viewsPerDay": 308038,
+     "durationSec": 22,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "qg2FwV4hSzQ",
+     "title": "Chevrolet Diecast Metal Car🚨#chevrolet#corvette#viral #shortsfeed #diecast #viralvideos #viralposts",
+     "channel": "GYM",
+     "published": "2026-12-08T23:58:49Z",
+     "ageDays": 6.44,
+     "views": 1918642,
+     "likes": 5280,
+     "comments": 5,
+     "viewsPerDay": 297984,
+     "durationSec": 5,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "PzDvxtIA0Tg",
+     "title": "First Immersive Review of Avatr T09 🔥 🔥",
+     "channel": "CCH Automobile ",
+     "published": "2026-12-10T08:12:40Z",
+     "ageDays": 5.1,
+     "views": 1450941,
+     "likes": 29324,
+     "comments": 540,
+     "viewsPerDay": 284733,
+     "durationSec": 179,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "RGOE12cxf_U",
+     "title": "Why you shouldn’t ever buy a new car #mechanic #car",
+     "channel": "GarageGoblin",
+     "published": "2026-12-14T14:00:31Z",
+     "ageDays": 0.85,
+     "views": 208701,
+     "likes": 10787,
+     "comments": 476,
+     "viewsPerDay": 244314,
+     "durationSec": 121,
+     "isShort": true,
+     "categoryId": "2"
+    },
+    {
+     "id": "USI-Pi71sOE",
+     "title": "Chris Harris on Cars: Li Auto L9, the game changer",
+     "channel": "Chris Harris on Cars",
+     "published": "2026-12-10T09:00:20Z",
+     "ageDays": 5.06,
+     "views": 1111840,
+     "likes": 15526,
+     "comments": 2870,
+     "viewsPerDay": 219614,
+     "durationSec": 1939,
+     "isShort": false,
+     "categoryId": "2"
+    },
+    {
+     "id": "oUaGzQjMuGM",
+     "title": "Satisfying luxury Miniature Model Cars collection #collection #review",
+     "channel": "Jo Collecting Cars",
+     "published": "2026-12-11T16:00:01Z",
+     "ageDays": 3.77,
+     "views": 789877,
+     "likes": 2739,
+     "comments": 1,
+     "viewsPerDay": 209447,
+     "durationSec": 13,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "l8jAr4jqZso",
+     "title": "Ford Mustang Dark Horse SC Review",
+     "channel": "Throttle House",
+     "published": "2026-12-09T13:00:05Z",
+     "ageDays": 5.9,
+     "views": 1156483,
+     "likes": 26020,
+     "comments": 1715,
+     "viewsPerDay": 196140,
+     "durationSec": 1208,
+     "isShort": false,
+     "categoryId": "2"
+    },
+    {
+     "id": "-xCzo-8sPpE",
+     "title": "I honestly couldn't believe it myself. Is it really over now? Li Auto L8 Livis REVIEW",
+     "channel": "Autogefühl",
+     "published": "2026-12-09T08:20:13Z",
+     "ageDays": 6.09,
+     "views": 1143499,
+     "likes": 17535,
+     "comments": 4188,
+     "viewsPerDay": 187750,
+     "durationSec": 3580,
+     "isShort": false,
+     "categoryId": "2"
+    }
+   ]
+  },
+  "health": {
+   "at": "2026-12-15T10:30:36.848454+00:00",
+   "queries": [
+    "health explained doctor",
+    "weight loss nutrition"
+   ],
+   "videoCount": 50,
+   "totalViewsPerDay": 3652965,
+   "medianViewsPerDay": 36254,
+   "shortsShare": 0.94,
+   "keywords": [
+    {
+     "term": "fat",
+     "titles": 6,
+     "viewsPerDay": 1138310
+    },
+    {
+     "term": "weightloss",
+     "titles": 3,
+     "viewsPerDay": 840392
+    },
+    {
+     "term": "weightgain",
+     "titles": 2,
+     "viewsPerDay": 795429
+    },
+    {
+     "term": "lose",
+     "titles": 2,
+     "viewsPerDay": 744119
+    },
+    {
+     "term": "nutrition",
+     "titles": 3,
+     "viewsPerDay": 658215
+    },
+    {
+     "term": "health",
+     "titles": 9,
+     "viewsPerDay": 658110
+    },
+    {
+     "term": "food",
+     "titles": 7,
+     "viewsPerDay": 648998
+    },
+    {
+     "term": "smart",
+     "titles": 2,
+     "viewsPerDay": 395337
+    },
+    {
+     "term": "wellness",
+     "titles": 2,
+     "viewsPerDay": 348445
+    },
+    {
+     "term": "guide",
+     "titles": 2,
+     "viewsPerDay": 312680
+    },
+    {
+     "term": "complete",
+     "titles": 2,
+     "viewsPerDay": 310263
+    },
+    {
+     "term": "explained",
+     "titles": 17,
+     "viewsPerDay": 291313
+    },
+    {
+     "term": "diet",
+     "titles": 3,
+     "viewsPerDay": 266242
+    },
+    {
+     "term": "belly",
+     "titles": 2,
+     "viewsPerDay": 235214
+    },
+    {
+     "term": "trending",
+     "titles": 3,
+     "viewsPerDay": 178329
+    }
+   ],
+   "videos": [
+    {
+     "id": "nWg_nq2Hq0U",
+     "title": "Lose fat, build muscle, and become your best version.#shorts #weightloss #weightgain #breakfast",
+     "channel": "The daily plate",
+     "published": "2026-12-11T04:06:37Z",
+     "ageDays": 4.27,
+     "views": 2972449,
+     "likes": 15964,
+     "comments": 143,
+     "viewsPerDay": 696668,
+     "durationSec": 22,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "HhG_lBPxEOU",
+     "title": "Smart Nutrition Guide: How to Choose the Right Health & Fitness Products | Complete Wellness",
+     "channel": "Chiku Rout 91 Shorts",
+     "published": "2026-12-08T12:13:11Z",
+     "ageDays": 6.93,
+     "views": 2054909,
+     "likes": 25518,
+     "comments": 408,
+     "viewsPerDay": 296576,
+     "durationSec": 60,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "PS9R6Rnks_Y",
+     "title": "7 \"Healthy\" Eating Habits That Backfire After 70 #shorts #over70 #nutrition",
+     "channel": "Night Drive Thoughts",
+     "published": "2026-12-13T14:30:13Z",
+     "ageDays": 1.83,
+     "views": 454123,
+     "likes": 1425,
+     "comments": 37,
+     "viewsPerDay": 247666,
+     "durationSec": 11,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "9djcHR7Sttg",
+     "title": "అన్నం గురించి ఈ 10 నిజాలు మీకు తెలుసా? 🍚 #sensora #food #telugu",
+     "channel": "sensora toothpaste",
+     "published": "2026-12-14T13:30:09Z",
+     "ageDays": 0.88,
+     "views": 197938,
+     "likes": 2688,
+     "comments": 147,
+     "viewsPerDay": 226132,
+     "durationSec": 53,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "UVlkxuGE2lI",
+     "title": "​தொப்பை கொழுப்பை குறைக்க உதவும் டாப் 10 உணவுகள் | Belly Fat Loss Foods in Tamil",
+     "channel": "Tamil Health Library ",
+     "published": "2026-12-13T10:58:57Z",
+     "ageDays": 1.98,
+     "views": 404463,
+     "likes": 506,
+     "comments": 0,
+     "viewsPerDay": 204241,
+     "durationSec": 5,
+     "isShort": true,
+     "categoryId": "26"
+    },
+    {
+     "id": "zATeKaOKNs8",
+     "title": "Comment for link | PLIX ACV  #trending #shorts #viralvideo #kwedsb #diet #lifestyle",
+     "channel": "K Weds B",
+     "published": "2026-12-11T16:12:35Z",
+     "ageDays": 3.76,
+     "views": 512380,
+     "likes": 2646,
+     "comments": 34,
+     "viewsPerDay": 136180,
+     "durationSec": 39,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "D8bdaQ0gqMw",
+     "title": "Why GYM Is A Waste of Time? | #prakhargupta #drshubhamvatsya #gym #health",
+     "channel": "Prakhar Gupta",
+     "published": "2026-12-09T18:00:21Z",
+     "ageDays": 5.69,
+     "views": 771898,
+     "likes": 13838,
+     "comments": 81,
+     "viewsPerDay": 135714,
+     "durationSec": 19,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "pkDtVjHqmvA",
+     "title": "This fat loss meal will blow your mind",
+     "channel": "Madelaine Rascan",
+     "published": "2026-12-08T19:04:12Z",
+     "ageDays": 6.64,
+     "views": 833738,
+     "likes": 44789,
+     "comments": 1031,
+     "viewsPerDay": 125500,
+     "durationSec": 121,
+     "isShort": true,
+     "categoryId": "20"
+    },
+    {
+     "id": "5qGlaRncxwc",
+     "title": "Superfood Makhana vs Junk food Popcorn | Dr Jayesh Sharma",
+     "channel": "Dr Jayesh Sharma",
+     "published": "2026-12-10T12:34:58Z",
+     "ageDays": 4.91,
+     "views": 598662,
+     "likes": 20051,
+     "comments": 468,
+     "viewsPerDay": 121837,
+     "durationSec": 143,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "AdgqDC1O0Us",
+     "title": "ଭାତ ନା ରୁଟି, କଣ ଖାଇବା ଦରକାର ?Roti vs Rice Nutrition: Which Food Helps Control Weight ? Asala Katha",
+     "channel": "News18 Odia",
+     "published": "2026-12-09T16:33:01Z",
+     "ageDays": 5.75,
+     "views": 655155,
+     "likes": 7818,
+     "comments": 49,
+     "viewsPerDay": 113973,
+     "durationSec": 91,
+     "isShort": true,
+     "categoryId": "25"
+    },
+    {
+     "id": "cwy8kWnED1Y",
+     "title": "Lab grown chocolate ❌",
+     "channel": "gaugegirltraining",
+     "published": "2026-12-09T17:00:09Z",
+     "ageDays": 5.73,
+     "views": 648811,
+     "likes": 9811,
+     "comments": 1179,
+     "viewsPerDay": 113241,
+     "durationSec": 16,
+     "isShort": true,
+     "categoryId": "26"
+    },
+    {
+     "id": "Zm5su_SBiX0",
+     "title": "Eat smart, train hard, achieve your goals.#shorts #weightloss #weightgain #healthybreakfast #health",
+     "channel": "The daily plate",
+     "published": "2026-12-10T03:43:11Z",
+     "ageDays": 5.28,
+     "views": 521749,
+     "likes": 2038,
+     "comments": 10,
+     "viewsPerDay": 98761,
+     "durationSec": 19,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "fO41U3vILr0",
+     "title": "🍌 Lagi Diet, Buah Bikin Gemuk? Belum Tentu!",
+     "channel": "BloomLab Fiber",
+     "published": "2026-12-09T02:00:37Z",
+     "ageDays": 6.35,
+     "views": 524921,
+     "likes": 650,
+     "comments": 16,
+     "viewsPerDay": 82611,
+     "durationSec": 6,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "qYsacXNRnwI",
+     "title": "의사가 아이에게 마취 위험성을 설명해 준 이유",
+     "channel": "풀네임",
+     "published": "2026-12-14T08:53:42Z",
+     "ageDays": 1.07,
+     "views": 85851,
+     "likes": 1954,
+     "comments": 126,
+     "viewsPerDay": 80437,
+     "durationSec": 45,
+     "isShort": true,
+     "categoryId": "20"
+    },
+    {
+     "id": "8HXZsIyG6WE",
+     "title": "Как Быстрее Похудеть?  #факты #наука #фитнес",
+     "channel": "Ярослав Брин",
+     "published": "2026-12-11T06:35:28Z",
+     "ageDays": 4.16,
+     "views": 319336,
+     "likes": 14906,
+     "comments": 738,
+     "viewsPerDay": 76703,
+     "durationSec": 135,
+     "isShort": true,
+     "categoryId": "17"
+    }
+   ]
+  },
+  "parenting": {
+   "at": "2026-12-15T10:30:36.848454+00:00",
+   "queries": [
+    "parenting tips",
+    "baby essentials"
+   ],
+   "videoCount": 49,
+   "totalViewsPerDay": 10257728,
+   "medianViewsPerDay": 61142,
+   "shortsShare": 0.94,
+   "keywords": [
+    {
+     "term": "parenting",
+     "titles": 19,
+     "viewsPerDay": 8548651
+    },
+    {
+     "term": "babyhacks",
+     "titles": 4,
+     "viewsPerDay": 2339376
+    },
+    {
+     "term": "genius",
+     "titles": 3,
+     "viewsPerDay": 2171763
+    },
+    {
+     "term": "grandmahacks",
+     "titles": 2,
+     "viewsPerDay": 2100524
+    },
+    {
+     "term": "momhacks",
+     "titles": 2,
+     "viewsPerDay": 2100524
+    },
+    {
+     "term": "child",
+     "titles": 7,
+     "viewsPerDay": 1228803
+    },
+    {
+     "term": "babyessentials",
+     "titles": 13,
+     "viewsPerDay": 1183877
+    },
+    {
+     "term": "tips",
+     "titles": 10,
+     "viewsPerDay": 1009098
+    },
+    {
+     "term": "every",
+     "titles": 8,
+     "viewsPerDay": 785629
+    },
+    {
+     "term": "things",
+     "titles": 2,
+     "viewsPerDay": 575693
+    },
+    {
+     "term": "usa",
+     "titles": 2,
+     "viewsPerDay": 527871
+    },
+    {
+     "term": "parent needs",
+     "titles": 2,
+     "viewsPerDay": 523762
+    },
+    {
+     "term": "parents",
+     "titles": 4,
+     "viewsPerDay": 471545
+    },
+    {
+     "term": "one",
+     "titles": 3,
+     "viewsPerDay": 361545
+    },
+    {
+     "term": "motherhood",
+     "titles": 4,
+     "viewsPerDay": 345628
+    }
+   ],
+   "videos": [
+    {
+     "id": "Zl_c3de_hgo",
+     "title": "Gentle vs STRICT Parenting 💔 #parenting #parentingtips",
+     "channel": "Couple Cam",
+     "published": "2026-12-14T14:22:21Z",
+     "ageDays": 0.84,
+     "views": 3106194,
+     "likes": 0,
+     "comments": 7417,
+     "viewsPerDay": 3701938,
+     "durationSec": 57,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "QMswiVb7atI",
+     "title": "13 Genius Parenting Hacks From Grandma #GrandmaHacks #ParentingTips #BabyHacks #momhacks",
+     "channel": "Weird Life hacks",
+     "published": "2026-12-12T16:32:54Z",
+     "ageDays": 2.75,
+     "views": 5723831,
+     "likes": 90279,
+     "comments": 439,
+     "viewsPerDay": 2082595,
+     "durationSec": 166,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "Ltgb4W0gzGc",
+     "title": "Never Say These 5 Things to Your Child in Anger! | Positive Parenting Tips",
+     "channel": "Hello Tiny",
+     "published": "2026-12-14T09:54:05Z",
+     "ageDays": 1.03,
+     "views": 571178,
+     "likes": 11164,
+     "comments": 163,
+     "viewsPerDay": 557047,
+     "durationSec": 56,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "2iNFxiv5qEU",
+     "title": "A lesson beyond words. ❤️#parenting #parentingtips #food #fatherhood #shorts",
+     "channel": "Cute Sangwan Saanvi",
+     "published": "2026-12-08T16:00:36Z",
+     "ageDays": 6.77,
+     "views": 3651586,
+     "likes": 42086,
+     "comments": 137,
+     "viewsPerDay": 539310,
+     "durationSec": 37,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "70kcD4VlJ24",
+     "title": "Every parent needs this😂 #usa #newmom #babyessentials#parenting #shorts",
+     "channel": "LustraWhite ",
+     "published": "2026-12-14T09:41:28Z",
+     "ageDays": 1.03,
+     "views": 528690,
+     "likes": 2181,
+     "comments": 6,
+     "viewsPerDay": 511241,
+     "durationSec": 11,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "LG3lH1zfAqc",
+     "title": "Your Child Doesn't Need to Be Chubby to Be Healthy ❤️ | Toddler Health #shortsviral",
+     "channel": "My_journal__journey",
+     "published": "2026-12-09T11:33:40Z",
+     "ageDays": 5.96,
+     "views": 1513033,
+     "likes": 15800,
+     "comments": 135,
+     "viewsPerDay": 254026,
+     "durationSec": 19,
+     "isShort": true,
+     "categoryId": "23"
+    },
+    {
+     "id": "twcahbyS6B4",
+     "title": "Parents: ask your Geometry Dash kid this one question",
+     "channel": "DJ LeFave",
+     "published": "2026-12-10T22:22:28Z",
+     "ageDays": 4.51,
+     "views": 706867,
+     "likes": 18963,
+     "comments": 2182,
+     "viewsPerDay": 156884,
+     "durationSec": 34,
+     "isShort": true,
+     "categoryId": "20"
+    },
+    {
+     "id": "8cLN4sWGGz4",
+     "title": "💡 Powerful Advice on Parenting and Child Education",
+     "channel": "Nanku Singh",
+     "published": "2026-12-10T08:12:12Z",
+     "ageDays": 5.1,
+     "views": 790461,
+     "likes": 7951,
+     "comments": 36,
+     "viewsPerDay": 155110,
+     "durationSec": 16,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "W7xDZ3YD3ag",
+     "title": "Comment “SEAT” if you need this 👶 #FirstTimeMom #MomLife #BabyEssentials #BabyMustHaves #Motherhood",
+     "channel": "Crawlie_tm",
+     "published": "2026-12-11T05:09:59Z",
+     "ageDays": 4.22,
+     "views": 639138,
+     "likes": 2790,
+     "comments": 7,
+     "viewsPerDay": 151359,
+     "durationSec": 14,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "qBve7qj2B48",
+     "title": "😳👶 5 Creative Baby Play Ideas Every Parent Should See! 🤯 #shorts #babyhacks #parenting",
+     "channel": "GadgetFlix",
+     "published": "2026-12-08T13:45:35Z",
+     "ageDays": 6.86,
+     "views": 953517,
+     "likes": 6891,
+     "comments": 5,
+     "viewsPerDay": 138903,
+     "durationSec": 32,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "qciOOaPT4hg",
+     "title": "For new parents #babyshorts #newparents #parenting #parents #parentingtips #parentslove #funny",
+     "channel": "gaurvi ",
+     "published": "2026-12-09T17:05:55Z",
+     "ageDays": 5.73,
+     "views": 736053,
+     "likes": 2982,
+     "comments": 263,
+     "viewsPerDay": 128557,
+     "durationSec": 11,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "54r8pwU3luU",
+     "title": "5 Parenting Mistakes That Can Damage Your Child’s Future! 💔 | Child Psychology #motivation #shorts",
+     "channel": "MIND HACK IDEAZ",
+     "published": "2026-12-10T12:09:20Z",
+     "ageDays": 4.93,
+     "views": 595297,
+     "likes": 12304,
+     "comments": 384,
+     "viewsPerDay": 120715,
+     "durationSec": 59,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "KH8HZ94JRe4",
+     "title": "For new parents #babyshorts #parents #parentingtips #motherhood #funny #parenting #newparents",
+     "channel": "gaurvi ",
+     "published": "2026-12-10T17:13:34Z",
+     "ageDays": 4.72,
+     "views": 565223,
+     "likes": 878,
+     "comments": 4,
+     "viewsPerDay": 119746,
+     "durationSec": 8,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "0qWYW4cZEq8",
+     "title": "What's the one thing you always forget when you leave the house with your baby? 🍼",
+     "channel": "TaviGo",
+     "published": "2026-12-08T21:46:45Z",
+     "ageDays": 6.53,
+     "views": 745475,
+     "likes": 4493,
+     "comments": 6,
+     "viewsPerDay": 114153,
+     "durationSec": 13,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "rktyva2MjnU",
+     "title": "#denticion #bebe #babyessentials #madreprimeriza",
+     "channel": "Zeluvia",
+     "published": "2026-12-11T13:13:13Z",
+     "ageDays": 3.89,
+     "views": 434727,
+     "likes": 1809,
+     "comments": 6,
+     "viewsPerDay": 111839,
+     "durationSec": 13,
+     "isShort": true,
+     "categoryId": "22"
+    }
+   ]
+  },
+  "travel": {
+   "at": "2026-12-15T10:30:36.848454+00:00",
+   "queries": [
+    "travel guide usa",
+    "travel vlog"
+   ],
+   "videoCount": 50,
+   "totalViewsPerDay": 14936276,
+   "medianViewsPerDay": 168955,
+   "shortsShare": 0.62,
+   "keywords": [
+    {
+     "term": "vlog",
+     "titles": 3,
+     "viewsPerDay": 3570617
+    },
+    {
+     "term": "family",
+     "titles": 2,
+     "viewsPerDay": 3331948
+    },
+    {
+     "term": "series",
+     "titles": 4,
+     "viewsPerDay": 2803099
+    },
+    {
+     "term": "aagye",
+     "titles": 2,
+     "viewsPerDay": 2253534
+    },
+    {
+     "term": "harssh limbachiyaa",
+     "titles": 3,
+     "viewsPerDay": 2222371
+    },
+    {
+     "term": "bharti singh",
+     "titles": 3,
+     "viewsPerDay": 2222371
+    },
+    {
+     "term": "singh harssh",
+     "titles": 3,
+     "viewsPerDay": 2222371
+    },
+    {
+     "term": "europe",
+     "titles": 3,
+     "viewsPerDay": 2222371
+    },
+    {
+     "term": "trip",
+     "titles": 5,
+     "viewsPerDay": 1444707
+    },
+    {
+     "term": "travel",
+     "titles": 13,
+     "viewsPerDay": 1233675
+    },
+    {
+     "term": "mrfaisu",
+     "titles": 2,
+     "viewsPerDay": 1145632
+    },
+    {
+     "term": "switzerland",
+     "titles": 2,
+     "viewsPerDay": 1145632
+    },
+    {
+     "term": "tanya",
+     "titles": 2,
+     "viewsPerDay": 1145632
+    },
+    {
+     "term": "mein",
+     "titles": 2,
+     "viewsPerDay": 1112444
+    },
+    {
+     "term": "first",
+     "titles": 3,
+     "viewsPerDay": 892801
+    }
+   ],
+   "videos": [
+    {
+     "id": "zBvzv5fu-_8",
+     "title": "PAY OR PLAY | Ep 933 | Mummy ki Monopoly | Comedy Family Vlog | Aayu and Pihu Show",
+     "channel": "Aayu and Pihu Show",
+     "published": "2026-12-14T08:30:10Z",
+     "ageDays": 1.08,
+     "views": 3239863,
+     "likes": 36866,
+     "comments": 4118,
+     "viewsPerDay": 2989785,
+     "durationSec": 1112,
+     "isShort": false,
+     "categoryId": "22"
+    },
+    {
+     "id": "O-84_hfOqdM",
+     "title": "DEFENDER  Leke Kha Aagye 😍",
+     "channel": "Sourav Joshi Vlogs",
+     "published": "2026-12-10T02:30:30Z",
+     "ageDays": 5.33,
+     "views": 6570184,
+     "likes": 127012,
+     "comments": 3761,
+     "viewsPerDay": 1231891,
+     "durationSec": 937,
+     "isShort": false,
+     "categoryId": "22"
+    },
+    {
+     "id": "NxjAmzbFBG0",
+     "title": "Shadi Ki Location Pe Aagye 😍 ",
+     "channel": "Sourav Joshi Vlogs",
+     "published": "2026-12-09T02:30:10Z",
+     "ageDays": 6.33,
+     "views": 6470724,
+     "likes": 135491,
+     "comments": 4204,
+     "viewsPerDay": 1021643,
+     "durationSec": 1060,
+     "isShort": false,
+     "categoryId": "22"
+    },
+    {
+     "id": "14A8WAIqXWU",
+     "title": "Socha Nahi Tha Itna Thand Hai Yaha 🥶 | Europe Series Ep4 | Bharti Singh | Harssh Limbachiyaa",
+     "channel": "LOL (Life of Limbachiyaa’s)",
+     "published": "2026-12-11T13:30:00Z",
+     "ageDays": 3.88,
+     "views": 3750087,
+     "likes": 35759,
+     "comments": 522,
+     "viewsPerDay": 967658,
+     "durationSec": 797,
+     "isShort": false,
+     "categoryId": "24"
+    },
+    {
+     "id": "cM8P6zGPvSU",
+     "title": "5 Ghanton Mein Europe Kaise Jayenge? 🤨 | Europe Series Ep1| Bharti Singh | Harssh Limbachiyaa |",
+     "channel": "LOL (Life of Limbachiyaa’s)",
+     "published": "2026-12-10T04:30:32Z",
+     "ageDays": 5.25,
+     "views": 3746699,
+     "likes": 43696,
+     "comments": 709,
+     "viewsPerDay": 713649,
+     "durationSec": 1258,
+     "isShort": false,
+     "categoryId": "24"
+    },
+    {
+     "id": "TMNrp70HL5A",
+     "title": "Tanya Ke Saath Mera Dream Honeymoon Shuru.. Switzerland Aa Gaye! @MrFaisu",
+     "channel": "Mr. Faisu",
+     "published": "2026-12-08T16:15:50Z",
+     "ageDays": 6.76,
+     "views": 4813663,
+     "likes": 60977,
+     "comments": 1743,
+     "viewsPerDay": 712052,
+     "durationSec": 1511,
+     "isShort": false,
+     "categoryId": "24"
+    },
+    {
+     "id": "IO0Ud1YvOtM",
+     "title": "I spent 24 hours in the most expensive hotel of India  #ytshorts #minivlog",
+     "channel": "wittySpace",
+     "published": "2026-12-08T17:09:19Z",
+     "ageDays": 6.72,
+     "views": 4716178,
+     "likes": 118467,
+     "comments": 475,
+     "viewsPerDay": 701486,
+     "durationSec": 111,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "3w8WfLqmf24",
+     "title": "#bts",
+     "channel": "KD_FACT'S _NATURE",
+     "published": "2026-12-12T07:31:49Z",
+     "ageDays": 3.12,
+     "views": 2081822,
+     "likes": 25391,
+     "comments": 34,
+     "viewsPerDay": 666361,
+     "durationSec": 21,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "C5snR8j6bM4",
+     "title": "Arabic ஆண்டவரைப் பார்க்கப் போறோம்🧘‍♂️😍🙏| Jordan Series | Ep 5 | Vj Siddhu Vlogs",
+     "channel": "Vj Siddhu Vlogs",
+     "published": "2026-12-11T09:30:06Z",
+     "ageDays": 4.04,
+     "views": 2347318,
+     "likes": 72796,
+     "comments": 414,
+     "viewsPerDay": 580728,
+     "durationSec": 1243,
+     "isShort": false,
+     "categoryId": "22"
+    },
+    {
+     "id": "rOss8rI5sro",
+     "title": "Kaju Aur Samiksha Tai Ki 1st Europe Trip 😍| Europe Series Ep3 | Bharti Singh | Harssh Limbachiyaa",
+     "channel": "LOL (Life of Limbachiyaa’s)",
+     "published": "2026-12-11T04:30:16Z",
+     "ageDays": 4.25,
+     "views": 2299653,
+     "likes": 35632,
+     "comments": 507,
+     "viewsPerDay": 541064,
+     "durationSec": 1226,
+     "isShort": false,
+     "categoryId": "24"
+    },
+    {
+     "id": "b1yAkeFK31k",
+     "title": "Innocent Boy Goes To Korea First Time! ",
+     "channel": "Sarthak Sachdeva",
+     "published": "2026-12-09T13:46:31Z",
+     "ageDays": 5.86,
+     "views": 2894703,
+     "likes": 23149,
+     "comments": 1988,
+     "viewsPerDay": 493643,
+     "durationSec": 1073,
+     "isShort": false,
+     "categoryId": "24"
+    },
+    {
+     "id": "eQNcAXgrBwo",
+     "title": "Inside Movie vs REAL Ramayana Places 😮",
+     "channel": "Wanderers Hub",
+     "published": "2026-12-10T06:29:06Z",
+     "ageDays": 5.17,
+     "views": 2421796,
+     "likes": 13160,
+     "comments": 411,
+     "viewsPerDay": 468639,
+     "durationSec": 1082,
+     "isShort": false,
+     "categoryId": "22"
+    },
+    {
+     "id": "pUC3jv6WkBo",
+     "title": "⁠Tanya Ko Switzerland Ki Sabse Khoobsurat Jagah Dikhane Le Gaya! | @MrFaisu",
+     "channel": "Mr. Faisu",
+     "published": "2026-12-09T15:15:19Z",
+     "ageDays": 5.8,
+     "views": 2515759,
+     "likes": 40973,
+     "comments": 1064,
+     "viewsPerDay": 433580,
+     "durationSec": 1124,
+     "isShort": false,
+     "categoryId": "24"
+    },
+    {
+     "id": "4p7MjB8_NG8",
+     "title": "FIRST GANG TRIP TOGETHER🏔️| RAWAT KA BIRTHDAY GIFT🤣| LONAVALA MEIN KYA HUA😱| ROASTING UNLIMITED🤣",
+     "channel": "Shubhangi Jaiswal",
+     "published": "2026-12-11T10:30:28Z",
+     "ageDays": 4.0,
+     "views": 1595220,
+     "likes": 33833,
+     "comments": 867,
+     "viewsPerDay": 398795,
+     "durationSec": 1744,
+     "isShort": false,
+     "categoryId": "22"
+    },
+    {
+     "id": "6M9EmUSe6tA",
+     "title": "Dost Ke Bharose Pool Me Gir Gaya #vlog #dailyvlog #travel #entertainment #funny",
+     "channel": "X Vlogging Vishal",
+     "published": "2026-12-11T12:15:20Z",
+     "ageDays": 3.93,
+     "views": 1429748,
+     "likes": 0,
+     "comments": 10,
+     "viewsPerDay": 364056,
+     "durationSec": 25,
+     "isShort": true,
+     "categoryId": "22"
+    }
+   ]
+  },
+  "diy": {
+   "at": "2026-12-15T10:30:36.848454+00:00",
+   "queries": [
+    "diy home improvement",
+    "product review"
+   ],
+   "videoCount": 50,
+   "totalViewsPerDay": 14411927,
+   "medianViewsPerDay": 171310,
+   "shortsShare": 0.96,
+   "keywords": [
+    {
+     "term": "diy",
+     "titles": 20,
+     "viewsPerDay": 9938719
+    },
+    {
+     "term": "old",
+     "titles": 2,
+     "viewsPerDay": 2441765
+    },
+    {
+     "term": "viral",
+     "titles": 3,
+     "viewsPerDay": 2296602
+    },
+    {
+     "term": "flower",
+     "titles": 2,
+     "viewsPerDay": 2195153
+    },
+    {
+     "term": "garden",
+     "titles": 2,
+     "viewsPerDay": 2184543
+    },
+    {
+     "term": "idea",
+     "titles": 2,
+     "viewsPerDay": 2177293
+    },
+    {
+     "term": "project",
+     "titles": 4,
+     "viewsPerDay": 1973589
+    },
+    {
+     "term": "wooden",
+     "titles": 4,
+     "viewsPerDay": 1924793
+    },
+    {
+     "term": "creative woodworking",
+     "titles": 3,
+     "viewsPerDay": 1791729
+    },
+    {
+     "term": "building unique",
+     "titles": 3,
+     "viewsPerDay": 1791729
+    },
+    {
+     "term": "chair creative",
+     "titles": 3,
+     "viewsPerDay": 1791729
+    },
+    {
+     "term": "unique modern",
+     "titles": 3,
+     "viewsPerDay": 1791729
+    },
+    {
+     "term": "hack",
+     "titles": 4,
+     "viewsPerDay": 1553030
+    },
+    {
+     "term": "make",
+     "titles": 3,
+     "viewsPerDay": 1552842
+    },
+    {
+     "term": "using",
+     "titles": 4,
+     "viewsPerDay": 1480561
+    }
+   ],
+   "videos": [
+    {
+     "id": "hUltad8V174",
+     "title": "Old Under Wear Reused idea Garden Flower Pot DIY #shorts #cementcrafts #hacks #viral",
+     "channel": "Deeps craft- King",
+     "published": "2026-12-09T14:44:23Z",
+     "ageDays": 5.82,
+     "views": 11486955,
+     "likes": 31251,
+     "comments": 1075,
+     "viewsPerDay": 1972425,
+     "durationSec": 24,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "iE_30GY9D7o",
+     "title": "Building a Unique Modern Wooden Chair | Creative Woodworking DIY Project (33)",
+     "channel": "Reazul Craft ",
+     "published": "2026-12-09T01:30:47Z",
+     "ageDays": 6.37,
+     "views": 7802397,
+     "likes": 27236,
+     "comments": 27,
+     "viewsPerDay": 1223928,
+     "durationSec": 17,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "T43YJ_zFCAo",
+     "title": "The Most Satisfying Stair Rebuild You’ll See Today #satisfying  #diy",
+     "channel": "Vorna Craft",
+     "published": "2026-12-08T15:36:18Z",
+     "ageDays": 6.79,
+     "views": 7747825,
+     "likes": 52130,
+     "comments": 37,
+     "viewsPerDay": 1141448,
+     "durationSec": 24,
+     "isShort": true,
+     "categoryId": "26"
+    },
+    {
+     "id": "uuqJVdaXH3w",
+     "title": "Why didn't I build this sooner? 🤯 #diy #tools #organization",
+     "channel": "ToolerHacks",
+     "published": "2026-12-12T15:00:27Z",
+     "ageDays": 2.81,
+     "views": 2693094,
+     "likes": 8631,
+     "comments": 54,
+     "viewsPerDay": 957506,
+     "durationSec": 28,
+     "isShort": true,
+     "categoryId": "26"
+    },
+    {
+     "id": "AnbGjTkHZ3U",
+     "title": "Smart chicken nesting box hack using water jugs! #Homestead #DIY",
+     "channel": "Carmen in her Lovely Garden",
+     "published": "2026-12-11T13:00:16Z",
+     "ageDays": 3.9,
+     "views": 3584003,
+     "likes": 26688,
+     "comments": 142,
+     "viewsPerDay": 919901,
+     "durationSec": 26,
+     "isShort": true,
+     "categoryId": "26"
+    },
+    {
+     "id": "5EJbemHWazs",
+     "title": "How to Make a Faux Marble Concrete Planter From a Plastic Bottle! 🛠️🪴 #shorts #upcycle",
+     "channel": "Voile Steps",
+     "published": "2026-12-11T10:00:12Z",
+     "ageDays": 4.02,
+     "views": 3245176,
+     "likes": 23185,
+     "comments": 15,
+     "viewsPerDay": 807033,
+     "durationSec": 14,
+     "isShort": true,
+     "categoryId": "26"
+    },
+    {
+     "id": "CwDEKprvddY",
+     "title": "Bonsai tree with pine cone",
+     "channel": "zRexx",
+     "published": "2026-12-10T05:20:39Z",
+     "ageDays": 5.22,
+     "views": 2793443,
+     "likes": 16354,
+     "comments": 6,
+     "viewsPerDay": 535629,
+     "durationSec": 35,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "mlsMNuXA5fU",
+     "title": "Simple DIY Ideas That Will Make Your Home Look Amazing! #diyhomedecor  #homedecoration #easydiy",
+     "channel": "Start Over",
+     "published": "2026-12-13T10:00:19Z",
+     "ageDays": 2.02,
+     "views": 1057168,
+     "likes": 36369,
+     "comments": 342,
+     "viewsPerDay": 523081,
+     "durationSec": 178,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "CeIEoNyAuTc",
+     "title": "DIY Kitchen Storage Cart from Old Plastic Crates! #DIY #Recycling #HomeOrganization #shorts",
+     "channel": "Ly Ha Today",
+     "published": "2026-12-11T16:14:25Z",
+     "ageDays": 3.76,
+     "views": 1765306,
+     "likes": 28894,
+     "comments": 112,
+     "viewsPerDay": 469340,
+     "durationSec": 60,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "dY5CFYsrlM8",
+     "title": "Amazing DIY Water Sprinkler Hack! 💦😱 Simple & Clever Invention #Shorts",
+     "channel": "WonderCraft Lab",
+     "published": "2026-12-09T04:08:30Z",
+     "ageDays": 6.27,
+     "views": 2694450,
+     "likes": 5215,
+     "comments": 5,
+     "viewsPerDay": 430055,
+     "durationSec": 16,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "NfrwKHCp9Nk",
+     "title": "Building a Unique Modern Wooden Chair | Creative Woodworking DIY Project (38)",
+     "channel": "Reazul Craft ",
+     "published": "2026-12-11T12:50:08Z",
+     "ageDays": 3.9,
+     "views": 1347729,
+     "likes": 4545,
+     "comments": 3,
+     "viewsPerDay": 345296,
+     "durationSec": 15,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "B3pie-QaVtg",
+     "title": "A Printer That Prints MONEY 🤑 | Honest Review Ep. 79",
+     "channel": "Modern Insaan",
+     "published": "2026-12-11T13:50:07Z",
+     "ageDays": 3.86,
+     "views": 1186586,
+     "likes": 0,
+     "comments": 38,
+     "viewsPerDay": 307290,
+     "durationSec": 59,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "zxdmDAQ5egQ",
+     "title": "مراجعة المنتج! هذا الصابون الصغير عملي للغاية!",
+     "channel": "Laugh Bites Studio Arabic",
+     "published": "2026-12-14T07:00:38Z",
+     "ageDays": 1.15,
+     "views": 321167,
+     "likes": 1999,
+     "comments": 8,
+     "viewsPerDay": 280294,
+     "durationSec": 23,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "MVrgaO4LsvU",
+     "title": "DIY Front Porch Column Christmas Tree & Giant Wrapped Gift Stack",
+     "channel": "Inna Frame",
+     "published": "2026-12-10T19:22:33Z",
+     "ageDays": 4.63,
+     "views": 1157997,
+     "likes": 15791,
+     "comments": 113,
+     "viewsPerDay": 250075,
+     "durationSec": 16,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "LnttTOyenSo",
+     "title": "🥺🤧🙆🏻பஞ்ச பாட்டு பாடுறது வேலையா போச்சு🙋🏻😁#minivlog #productreview #mylifestyle #hairstyles #viral",
+     "channel": "Priya Ulakam",
+     "published": "2026-12-11T06:02:41Z",
+     "ageDays": 4.19,
+     "views": 969665,
+     "likes": 15360,
+     "comments": 122,
+     "viewsPerDay": 231641,
+     "durationSec": 72,
+     "isShort": true,
+     "categoryId": "22"
+    }
+   ]
+  },
+  "beauty": {
+   "at": "2026-12-15T10:30:36.848454+00:00",
+   "queries": [
+    "skincare routine",
+    "fashion haul"
+   ],
+   "videoCount": 50,
+   "totalViewsPerDay": 4535569,
+   "medianViewsPerDay": 46745,
+   "shortsShare": 0.82,
+   "keywords": [
+    {
+     "term": "skincare",
+     "titles": 17,
+     "viewsPerDay": 2501373
+    },
+    {
+     "term": "routine",
+     "titles": 11,
+     "viewsPerDay": 2117364
+    },
+    {
+     "term": "viral",
+     "titles": 6,
+     "viewsPerDay": 929884
+    },
+    {
+     "term": "haul",
+     "titles": 17,
+     "viewsPerDay": 815676
+    },
+    {
+     "term": "beauty",
+     "titles": 5,
+     "viewsPerDay": 785506
+    },
+    {
+     "term": "morning",
+     "titles": 2,
+     "viewsPerDay": 637405
+    },
+    {
+     "term": "youtubeshorts",
+     "titles": 2,
+     "viewsPerDay": 628548
+    },
+    {
+     "term": "fashion",
+     "titles": 9,
+     "viewsPerDay": 603625
+    },
+    {
+     "term": "makeup",
+     "titles": 3,
+     "viewsPerDay": 396998
+    },
+    {
+     "term": "fyp",
+     "titles": 3,
+     "viewsPerDay": 369686
+    },
+    {
+     "term": "outfit",
+     "titles": 3,
+     "viewsPerDay": 336368
+    },
+    {
+     "term": "mumbai",
+     "titles": 2,
+     "viewsPerDay": 310928
+    },
+    {
+     "term": "street",
+     "titles": 2,
+     "viewsPerDay": 310928
+    },
+    {
+     "term": "got",
+     "titles": 2,
+     "viewsPerDay": 267514
+    },
+    {
+     "term": "shopping",
+     "titles": 4,
+     "viewsPerDay": 250256
+    }
+   ],
+   "videos": [
+    {
+     "id": "vCzYdY2T3rs",
+     "title": "Purav Jha's Skincare Routine💯✨ #moisturizer #skincare #shorts #healthtips #skincareroutine #puravjha",
+     "channel": "Visionary Podcast",
+     "published": "2026-12-12T12:00:13Z",
+     "ageDays": 2.94,
+     "views": 1772420,
+     "likes": 30999,
+     "comments": 205,
+     "viewsPerDay": 603320,
+     "durationSec": 27,
+     "isShort": true,
+     "categoryId": "27"
+    },
+    {
+     "id": "2fiSNFer4hs",
+     "title": "Morning skincare routine for boys 👦 #shorts #viral #youtubeshorts",
+     "channel": "only Piyush ",
+     "published": "2026-12-12T09:47:31Z",
+     "ageDays": 3.03,
+     "views": 1789657,
+     "likes": 45432,
+     "comments": 255,
+     "viewsPerDay": 590660,
+     "durationSec": 36,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "gcx18U1QmSE",
+     "title": "k-beauty is on another level 🏅(no ad)",
+     "channel": "diana lee",
+     "published": "2026-12-11T08:19:17Z",
+     "ageDays": 4.09,
+     "views": 1490292,
+     "likes": 17946,
+     "comments": 115,
+     "viewsPerDay": 364268,
+     "durationSec": 17,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "6xAafsaRBHI",
+     "title": "Can I Create a Whole Outfit from Mumbai Fashion Street Under ₹700? 😍🛍️ #shorts #fyp #mumbaimarket",
+     "channel": "Nitya Narang | Fashion | Lifestyle l GRWM l outfit",
+     "published": "2026-12-11T13:25:36Z",
+     "ageDays": 3.88,
+     "views": 1111112,
+     "likes": 19904,
+     "comments": 172,
+     "viewsPerDay": 286481,
+     "durationSec": 169,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "6Ulql3KvPEA",
+     "title": "Your skincare routine is boring…",
+     "channel": "Amal Salu",
+     "published": "2026-12-13T03:15:32Z",
+     "ageDays": 2.3,
+     "views": 529365,
+     "likes": 0,
+     "comments": 16,
+     "viewsPerDay": 229945,
+     "durationSec": 17,
+     "isShort": true,
+     "categoryId": "26"
+    },
+    {
+     "id": "w1GPoAZgJOc",
+     "title": "POV: You Got Hungry During Your Skincare Routine 😂🍽️ #funny #makeup #viral #hungry #food #dessert",
+     "channel": "Just Mike",
+     "published": "2026-12-11T14:38:17Z",
+     "ageDays": 3.83,
+     "views": 717843,
+     "likes": 2152,
+     "comments": 4,
+     "viewsPerDay": 187524,
+     "durationSec": 10,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "J_8tUk95ryc",
+     "title": "jadi mama dan papa sehari #morlab #skincare #skincareroutine #beauty #beautytips #makeup",
+     "channel": "MORLAB OFFICIAL ",
+     "published": "2026-12-11T05:00:39Z",
+     "ageDays": 4.23,
+     "views": 669835,
+     "likes": 11230,
+     "comments": 39,
+     "viewsPerDay": 158386,
+     "durationSec": 117,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "LOHqsc8UQuc",
+     "title": "Which ingredient for which skin concern? 🧴 #skincare #skintips #glowingskin #beauty #routine",
+     "channel": "Quiz nova ",
+     "published": "2026-12-13T18:00:30Z",
+     "ageDays": 1.69,
+     "views": 261807,
+     "likes": 3227,
+     "comments": 10,
+     "viewsPerDay": 155138,
+     "durationSec": 31,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "rf2O0wznRMc",
+     "title": "Haul-Majnu Ka Tila😱 #crafreraditi #majnukatila #haulvideo #shorts #sipper #shopping #unboxing #haul",
+     "channel": "Crafter Aditi",
+     "published": "2026-12-11T12:22:27Z",
+     "ageDays": 3.92,
+     "views": 567648,
+     "likes": 20089,
+     "comments": 1148,
+     "viewsPerDay": 144722,
+     "durationSec": 78,
+     "isShort": true,
+     "categoryId": "26"
+    },
+    {
+     "id": "0H7UqdJENe4",
+     "title": "𝙍𝙚𝙡𝙖𝙭𝙞𝙣𝙜 𝙎𝙠𝙞𝙣𝙘𝙖𝙧𝙚 𝙍𝙤𝙪𝙩𝙞𝙣𝙚 𝘾𝙡𝙚𝙖𝙣𝙨𝙞𝙣𝙜 𝙛𝙤𝙧 𝙖 𝙋𝙚𝙖𝙘𝙚𝙛𝙪𝙡 𝙈𝙞𝙣𝙙 #2033",
+     "channel": "Loan Nguyen Acne Treatment Official",
+     "published": "2026-12-10T00:41:28Z",
+     "ageDays": 5.41,
+     "views": 695567,
+     "likes": 2817,
+     "comments": 31,
+     "viewsPerDay": 128591,
+     "durationSec": 1435,
+     "isShort": false,
+     "categoryId": "22"
+    },
+    {
+     "id": "sWgqiYfF5_g",
+     "title": "MARGASHIRSHA cha upwaas 🙏✨🍛 ani couple skincare routine 🧴♥️🤣",
+     "channel": "Vibe with YASHI",
+     "published": "2026-12-11T07:00:02Z",
+     "ageDays": 4.15,
+     "views": 437496,
+     "likes": 6106,
+     "comments": 231,
+     "viewsPerDay": 105516,
+     "durationSec": 1381,
+     "isShort": false,
+     "categoryId": "24"
+    },
+    {
+     "id": "HL0WYtRCJa8",
+     "title": "What I Ordered Vs What I Got From Flipkart  ❤️ Flipkart Dress Haul 😍 #shorts",
+     "channel": "Meena",
+     "published": "2026-12-10T13:42:30Z",
+     "ageDays": 4.87,
+     "views": 389291,
+     "likes": 9912,
+     "comments": 16,
+     "viewsPerDay": 79990,
+     "durationSec": 59,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "NLWGszffqfM",
+     "title": "A Day In. A Life Of Cabin Crew | Skincare Routine 💕 #cabincrew #aviation #flight #minivlog #yt",
+     "channel": "Shivani Gupta",
+     "published": "2026-12-11T13:23:07Z",
+     "ageDays": 3.88,
+     "views": 299424,
+     "likes": 12140,
+     "comments": 90,
+     "viewsPerDay": 77167,
+     "durationSec": 56,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "aF3ieizjtQo",
+     "title": "#Shorts This Simple Facial Technique Deserves a Place in Your Routine 👀 | Daily Face Reset",
+     "channel": "Abhishek Rai | Face Yoga & Wellness",
+     "published": "2026-12-10T14:42:18Z",
+     "ageDays": 4.83,
+     "views": 364195,
+     "likes": 3636,
+     "comments": 8,
+     "viewsPerDay": 75477,
+     "durationSec": 21,
+     "isShort": true,
+     "categoryId": "26"
+    },
+    {
+     "id": "2ZXC1dT0qrA",
+     "title": "Glow up tips ❤️‍🔥 #glowup #glowingskin #glow #skincare #skincareroutine #skin #shorts #shortsfeed",
+     "channel": "Astoria's Secret",
+     "published": "2026-12-09T23:30:38Z",
+     "ageDays": 5.46,
+     "views": 389549,
+     "likes": 6890,
+     "comments": 11,
+     "viewsPerDay": 71368,
+     "durationSec": 20,
+     "isShort": true,
+     "categoryId": "22"
+    }
+   ]
+  },
+  "gaming": {
+   "at": "2026-12-15T10:30:36.848454+00:00",
+   "queries": [
+    "gaming news",
+    "gameplay walkthrough"
+   ],
+   "videoCount": 50,
+   "totalViewsPerDay": 10231975,
+   "medianViewsPerDay": 104294,
+   "shortsShare": 0.62,
+   "keywords": [
+    {
+     "term": "gaming",
+     "titles": 16,
+     "viewsPerDay": 5629199
+    },
+    {
+     "term": "news",
+     "titles": 14,
+     "viewsPerDay": 4826043
+    },
+    {
+     "term": "game",
+     "titles": 13,
+     "viewsPerDay": 3323435
+    },
+    {
+     "term": "gta",
+     "titles": 11,
+     "viewsPerDay": 3026001
+    },
+    {
+     "term": "awards",
+     "titles": 6,
+     "viewsPerDay": 2140506
+    },
+    {
+     "term": "walkthrough",
+     "titles": 17,
+     "viewsPerDay": 1055656
+    },
+    {
+     "term": "shortvideo",
+     "titles": 2,
+     "viewsPerDay": 777420
+    },
+    {
+     "term": "update",
+     "titles": 4,
+     "viewsPerDay": 400178
+    },
+    {
+     "term": "grand theft",
+     "titles": 5,
+     "viewsPerDay": 340302
+    },
+    {
+     "term": "theft auto",
+     "titles": 5,
+     "viewsPerDay": 340302
+    },
+    {
+     "term": "drunken goddess",
+     "titles": 3,
+     "viewsPerDay": 315615
+    },
+    {
+     "term": "goddess reflux",
+     "titles": 3,
+     "viewsPerDay": 315615
+    },
+    {
+     "term": "cyberpunk 2077",
+     "titles": 2,
+     "viewsPerDay": 313316
+    },
+    {
+     "term": "players",
+     "titles": 2,
+     "viewsPerDay": 278828
+    },
+    {
+     "term": "commentary",
+     "titles": 6,
+     "viewsPerDay": 265715
+    }
+   ],
+   "videos": [
+    {
+     "id": "QKkfQpigWHc",
+     "title": "GTA 6 PC mods before GTA 6 on PC #gaming #news",
+     "channel": "JtheSlopFrog",
+     "published": "2026-12-15T02:25:43Z",
+     "ageDays": 0.34,
+     "views": 485490,
+     "likes": 41046,
+     "comments": 600,
+     "viewsPerDay": 1441760,
+     "durationSec": 128,
+     "isShort": true,
+     "categoryId": "20"
+    },
+    {
+     "id": "KcpcEN735S4",
+     "title": "Coolest ending in gta 6!❤️‍🩹😭|#shorts #gta5 #gta #gta6",
+     "channel": "W Razexss",
+     "published": "2026-12-11T11:01:10Z",
+     "ageDays": 3.98,
+     "views": 3652268,
+     "likes": 0,
+     "comments": 369,
+     "viewsPerDay": 917936,
+     "durationSec": 31,
+     "isShort": true,
+     "categoryId": "20"
+    },
+    {
+     "id": "jy9zFKhW7as",
+     "title": "Gukesh vs Sindarov | Game 13 | Salesforce FIDE World Championship 2026",
+     "channel": "ChessBase India",
+     "published": "2026-12-10T21:00:16Z",
+     "ageDays": 4.56,
+     "views": 3915383,
+     "likes": 30548,
+     "comments": 195,
+     "viewsPerDay": 858121,
+     "durationSec": 26304,
+     "isShort": false,
+     "categoryId": "17"
+    },
+    {
+     "id": "-orz5gQCin8",
+     "title": "immortality announced at the game awards #gaming #news",
+     "channel": "JtheSlopFrog",
+     "published": "2026-12-11T19:14:39Z",
+     "ageDays": 3.64,
+     "views": 2224731,
+     "likes": 151608,
+     "comments": 3291,
+     "viewsPerDay": 611848,
+     "durationSec": 170,
+     "isShort": true,
+     "categoryId": "20"
+    },
+    {
+     "id": "80aSDKaDtOA",
+     "title": "PS6 Gaming 🤯 Future of Gaming! #shorts #shortvideo #viral #trending #ytshorts #fyp #ps6 #games #yt",
+     "channel": "Classy Dash",
+     "published": "2026-12-14T04:30:25Z",
+     "ageDays": 1.25,
+     "views": 760756,
+     "likes": 0,
+     "comments": 283,
+     "viewsPerDay": 608538,
+     "durationSec": 15,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "1PaldmzDrdk",
+     "title": "game of the year awards 2026 #gaming #news",
+     "channel": "JtheSlopFrog",
+     "published": "2026-12-11T05:53:09Z",
+     "ageDays": 4.19,
+     "views": 2471328,
+     "likes": 173050,
+     "comments": 6534,
+     "viewsPerDay": 589438,
+     "durationSec": 166,
+     "isShort": true,
+     "categoryId": "20"
+    },
+    {
+     "id": "JMcxxPMwuPQ",
+     "title": "how to ruin your own reputation #gaming #news",
+     "channel": "JtheSlopFrog",
+     "published": "2026-12-11T01:51:10Z",
+     "ageDays": 4.36,
+     "views": 2348443,
+     "likes": 172469,
+     "comments": 3360,
+     "viewsPerDay": 538544,
+     "durationSec": 175,
+     "isShort": true,
+     "categoryId": "20"
+    },
+    {
+     "id": "OtEpPJTBTVQ",
+     "title": "The Best Game Awards 2026 Trailers",
+     "channel": "GameSpot",
+     "published": "2026-12-11T04:52:22Z",
+     "ageDays": 4.23,
+     "views": 1910581,
+     "likes": 16216,
+     "comments": 1017,
+     "viewsPerDay": 451152,
+     "durationSec": 3046,
+     "isShort": false,
+     "categoryId": "20"
+    },
+    {
+     "id": "2kF3FJiULVk",
+     "title": "yo epic games, we’re good #gaming #news",
+     "channel": "JtheSlopFrog",
+     "published": "2026-12-10T17:43:04Z",
+     "ageDays": 4.7,
+     "views": 1873975,
+     "likes": 121819,
+     "comments": 2784,
+     "viewsPerDay": 398745,
+     "durationSec": 57,
+     "isShort": true,
+     "categoryId": "20"
+    },
+    {
+     "id": "m9bt43hA6nc",
+     "title": "CYBERPUNK 2077 HUGE UPDATE!🚨🔥 #Cyberpunk2077 #Cyberpunk #Gaming",
+     "channel": "WesNemoTV",
+     "published": "2026-12-09T00:28:26Z",
+     "ageDays": 6.42,
+     "views": 1615016,
+     "likes": 45037,
+     "comments": 961,
+     "viewsPerDay": 251631,
+     "durationSec": 66,
+     "isShort": true,
+     "categoryId": "20"
+    },
+    {
+     "id": "YdZ7IYKUNcw",
+     "title": "🥹SUBSCRIBE 100K🥺2027👍Target",
+     "channel": "Nilkul gamer official",
+     "published": "2026-12-08T11:27:27Z",
+     "ageDays": 6.96,
+     "views": 1725743,
+     "likes": 0,
+     "comments": 478,
+     "viewsPerDay": 247933,
+     "durationSec": 36,
+     "isShort": true,
+     "categoryId": "20"
+    },
+    {
+     "id": "rGOuYHCQVQY",
+     "title": "The Judas News Had The Game Awards Scared #shorts #meme",
+     "channel": "ClassicMan D",
+     "published": "2026-12-13T00:47:12Z",
+     "ageDays": 2.41,
+     "views": 454041,
+     "likes": 39785,
+     "comments": 565,
+     "viewsPerDay": 188779,
+     "durationSec": 60,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "WUDXjUUDgOs",
+     "title": "None of this “it’s rigged” PLAYERS CHOICE #gaming #news",
+     "channel": "JtheSlopFrog",
+     "published": "2026-12-11T07:01:23Z",
+     "ageDays": 4.15,
+     "views": 754183,
+     "likes": 49150,
+     "comments": 4358,
+     "viewsPerDay": 181937,
+     "durationSec": 78,
+     "isShort": true,
+     "categoryId": "20"
+    },
+    {
+     "id": "SvwlAEINs0E",
+     "title": "This isn’t really nice to do #gaming #news",
+     "channel": "JtheSlopFrog",
+     "published": "2026-12-09T17:10:36Z",
+     "ageDays": 5.72,
+     "views": 1028105,
+     "likes": 99215,
+     "comments": 1281,
+     "viewsPerDay": 179669,
+     "durationSec": 177,
+     "isShort": true,
+     "categoryId": "20"
+    },
+    {
+     "id": "-sXV8HJSn_w",
+     "title": "count master gameplay walkthrough💯🔥☠️#gaming #gameplay #🌹💯🔥☠️#games #2026 #shortvideo",
+     "channel": "RAMI GAMER",
+     "published": "2026-12-13T10:15:33Z",
+     "ageDays": 2.01,
+     "views": 339531,
+     "likes": 1000,
+     "comments": 5,
+     "viewsPerDay": 168882,
+     "durationSec": 33,
+     "isShort": true,
+     "categoryId": "20"
+    }
+   ]
+  },
+  "entertainment": {
+   "at": "2026-12-15T10:30:36.848454+00:00",
+   "queries": [
+    "movie trailer breakdown",
+    "celebrity news"
+   ],
+   "videoCount": 50,
+   "totalViewsPerDay": 28770490,
+   "medianViewsPerDay": 161649,
+   "shortsShare": 0.7,
+   "keywords": [
+    {
+     "term": "trailer",
+     "titles": 22,
+     "viewsPerDay": 23479072
+    },
+    {
+     "term": "teaser",
+     "titles": 8,
+     "viewsPerDay": 14120761
+    },
+    {
+     "term": "godzilla kong",
+     "titles": 11,
+     "viewsPerDay": 10649931
+    },
+    {
+     "term": "kong supernova",
+     "titles": 11,
+     "viewsPerDay": 10649931
+    },
+    {
+     "term": "hbo",
+     "titles": 3,
+     "viewsPerDay": 5877030
+    },
+    {
+     "term": "max",
+     "titles": 2,
+     "viewsPerDay": 5641275
+    },
+    {
+     "term": "philosopher stone",
+     "titles": 2,
+     "viewsPerDay": 4047371
+    },
+    {
+     "term": "potter philosopher",
+     "titles": 2,
+     "viewsPerDay": 4047371
+    },
+    {
+     "term": "harry potter",
+     "titles": 2,
+     "viewsPerDay": 4047371
+    },
+    {
+     "term": "movie",
+     "titles": 3,
+     "viewsPerDay": 3776638
+    },
+    {
+     "term": "sonic",
+     "titles": 3,
+     "viewsPerDay": 3743022
+    },
+    {
+     "term": "hindi",
+     "titles": 2,
+     "viewsPerDay": 1636812
+    },
+    {
+     "term": "avengersdoomsday",
+     "titles": 4,
+     "viewsPerDay": 1603965
+    },
+    {
+     "term": "man beyond",
+     "titles": 2,
+     "viewsPerDay": 956847
+    },
+    {
+     "term": "spider verse",
+     "titles": 2,
+     "viewsPerDay": 956847
+    }
+   ],
+   "videos": [
+    {
+     "id": "7-H5jiGZeTM",
+     "title": "Godzilla x Kong: Supernova | Official Teaser Trailer",
+     "channel": "Warner Bros.",
+     "published": "2026-12-08T16:59:10Z",
+     "ageDays": 6.73,
+     "views": 35802033,
+     "likes": 281758,
+     "comments": 22874,
+     "viewsPerDay": 5319631,
+     "durationSec": 176,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "5wUzpKCAD6k",
+     "title": "Harry Potter and the Philosopher’s Stone | Official Final Trailer | HBO Max",
+     "channel": "HBO Max",
+     "published": "2026-12-08T16:00:05Z",
+     "ageDays": 6.77,
+     "views": 25809219,
+     "likes": 107452,
+     "comments": 11816,
+     "viewsPerDay": 3811616,
+     "durationSec": 175,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "ykEF7XkoZUY",
+     "title": "Spaceballs: The New One | Teaser Trailer",
+     "channel": "Amazon MGM Studios",
+     "published": "2026-12-09T17:45:28Z",
+     "ageDays": 5.7,
+     "views": 20250706,
+     "likes": 88732,
+     "comments": 5670,
+     "viewsPerDay": 3553991,
+     "durationSec": 108,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "lbnbHkpQRPw",
+     "title": "Sonic the Hedgehog 4 | Official Trailer (2027 movie)",
+     "channel": "Paramount Pictures",
+     "published": "2026-12-09T14:00:04Z",
+     "ageDays": 5.85,
+     "views": 19178546,
+     "likes": 504343,
+     "comments": 56084,
+     "viewsPerDay": 3275838,
+     "durationSec": 192,
+     "isShort": false,
+     "categoryId": "1"
+    },
+    {
+     "id": "Dnlp5dXDzF8",
+     "title": "Godzilla x Kong: Supernova | Official Teaser Trailer",
+     "channel": "Warner Bros. India",
+     "published": "2026-12-08T17:00:11Z",
+     "ageDays": 6.73,
+     "views": 12608607,
+     "likes": 14788,
+     "comments": 862,
+     "viewsPerDay": 1873642,
+     "durationSec": 184,
+     "isShort": false,
+     "categoryId": "1"
+    },
+    {
+     "id": "FO7n-DOtRaQ",
+     "title": "A Knight of the Seven Kingdoms Season 2 | Official Teaser | HBO Max",
+     "channel": "HBO Max",
+     "published": "2026-12-10T16:00:10Z",
+     "ageDays": 4.77,
+     "views": 8729565,
+     "likes": 133323,
+     "comments": 5131,
+     "viewsPerDay": 1829659,
+     "durationSec": 87,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "cGJqrZwJ-cQ",
+     "title": "Spider-Man: Beyond the Spider-Verse - Official Hindi Trailer | Exclusively In Cinemas June 18, 2027",
+     "channel": "Sony Pictures India",
+     "published": "2026-12-08T12:32:43Z",
+     "ageDays": 6.92,
+     "views": 6019888,
+     "likes": 25605,
+     "comments": 808,
+     "viewsPerDay": 870529,
+     "durationSec": 165,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "nwFU73IkvBo",
+     "title": "गॉडज़िला और कौंग: सुपरनोवा (Godzilla x Kong: Supernova) | Official Hindi Teaser Trailer",
+     "channel": "Warner Bros. India",
+     "published": "2026-12-08T17:00:10Z",
+     "ageDays": 6.73,
+     "views": 5156687,
+     "likes": 56501,
+     "comments": 2038,
+     "viewsPerDay": 766283,
+     "durationSec": 184,
+     "isShort": false,
+     "categoryId": "1"
+    },
+    {
+     "id": "V7mCeRlPYOg",
+     "title": "Godzilla Getting Nerfed! Godzilla x Kong: Supernova Trailer!! #godzilla #avengersdoomsday",
+     "channel": "HSN Explains ",
+     "published": "2026-12-09T09:48:43Z",
+     "ageDays": 6.03,
+     "views": 4490192,
+     "likes": 56016,
+     "comments": 1537,
+     "viewsPerDay": 744754,
+     "durationSec": 16,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "ePrQS7dywBg",
+     "title": "Godzilla is Smaller now? Godzilla x Kong: Supernova Trailer!! #godzilla #avengersdoomsday",
+     "channel": "HSN Explains ",
+     "published": "2026-12-09T11:15:03Z",
+     "ageDays": 5.97,
+     "views": 2606584,
+     "likes": 32704,
+     "comments": 2315,
+     "viewsPerDay": 436677,
+     "durationSec": 13,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "wGgr33H_okU",
+     "title": "2 घंटे Janhvi Kapoor के बंगले में रहा संदिग्ध, बाथरूम में नहाया, डिज़ञाइनर कपड़े पहने बैठा रहा!",
+     "channel": "ABP NEWS",
+     "published": "2026-12-11T01:40:19Z",
+     "ageDays": 4.37,
+     "views": 1744405,
+     "likes": 2225,
+     "comments": 15,
+     "viewsPerDay": 399336,
+     "durationSec": 6,
+     "isShort": true,
+     "categoryId": "25"
+    },
+    {
+     "id": "UXVK4zsQVQU",
+     "title": "Sonic Movie 4 Trailer Teased Something Big",
+     "channel": "Tyrecordslol",
+     "published": "2026-12-09T23:57:34Z",
+     "ageDays": 5.44,
+     "views": 1957558,
+     "likes": 79313,
+     "comments": 3251,
+     "viewsPerDay": 359871,
+     "durationSec": 68,
+     "isShort": true,
+     "categoryId": "20"
+    },
+    {
+     "id": "ScGNNysvFME",
+     "title": "காட்ஸில்லா அண்ட் காங்: சூப்பர்நோவா (Godzilla x Kong: Supernova) | Official Tamil Teaser Trailer",
+     "channel": "Warner Bros. India",
+     "published": "2026-12-08T17:00:25Z",
+     "ageDays": 6.73,
+     "views": 2231003,
+     "likes": 32412,
+     "comments": 1073,
+     "viewsPerDay": 331535,
+     "durationSec": 184,
+     "isShort": false,
+     "categoryId": "1"
+    },
+    {
+     "id": "muDeIFkAT70",
+     "title": "Godzilla VS Kingkong done right! Godzilla x Kong: Supernova Trailer!! #godzilla #avengersdoomsday",
+     "channel": "HSN Explains ",
+     "published": "2026-12-08T18:11:17Z",
+     "ageDays": 6.68,
+     "views": 2105705,
+     "likes": 33492,
+     "comments": 1445,
+     "viewsPerDay": 315221,
+     "durationSec": 11,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "3go_N289Uek",
+     "title": "గాడ్జిల్లా అండ్ కాంగ్: సూపర్‌నోవా (Godzilla x Kong: Supernova) | Official Telugu Teaser Trailer",
+     "channel": "Warner Bros. India",
+     "published": "2026-12-08T17:00:14Z",
+     "ageDays": 6.73,
+     "views": 1960103,
+     "likes": 14755,
+     "comments": 329,
+     "viewsPerDay": 291273,
+     "durationSec": 184,
+     "isShort": false,
+     "categoryId": "1"
+    }
+   ]
+  },
+  "music": {
+   "at": "2026-12-15T10:30:36.848454+00:00",
+   "queries": [
+    "new music",
+    "official music video"
+   ],
+   "videoCount": 43,
+   "totalViewsPerDay": 32222575,
+   "medianViewsPerDay": 517082,
+   "shortsShare": 0.56,
+   "keywords": [
+    {
+     "term": "music",
+     "titles": 24,
+     "viewsPerDay": 17479844
+    },
+    {
+     "term": "song",
+     "titles": 16,
+     "viewsPerDay": 14228040
+    },
+    {
+     "term": "trending",
+     "titles": 3,
+     "viewsPerDay": 4170600
+    },
+    {
+     "term": "viral",
+     "titles": 4,
+     "viewsPerDay": 3336831
+    },
+    {
+     "term": "sandhu",
+     "titles": 2,
+     "viewsPerDay": 3205957
+    },
+    {
+     "term": "haryanvi",
+     "titles": 3,
+     "viewsPerDay": 3199226
+    },
+    {
+     "term": "love",
+     "titles": 3,
+     "viewsPerDay": 2559835
+    },
+    {
+     "term": "one",
+     "titles": 2,
+     "viewsPerDay": 2223975
+    },
+    {
+     "term": "have",
+     "titles": 2,
+     "viewsPerDay": 2159639
+    },
+    {
+     "term": "punjabi",
+     "titles": 2,
+     "viewsPerDay": 2098840
+    },
+    {
+     "term": "jack hit",
+     "titles": 2,
+     "viewsPerDay": 1582069
+    },
+    {
+     "term": "side forever",
+     "titles": 2,
+     "viewsPerDay": 1582069
+    },
+    {
+     "term": "passenger side",
+     "titles": 2,
+     "viewsPerDay": 1582069
+    },
+    {
+     "term": "hit passenger",
+     "titles": 2,
+     "viewsPerDay": 1582069
+    },
+    {
+     "term": "baby",
+     "titles": 2,
+     "viewsPerDay": 840523
+    }
+   ],
+   "videos": [
+    {
+     "id": "4ZZ5oRgF5qw",
+     "title": "STT- Navaan Sandhu | Bajwa | Rxtro ( Official Music Video )",
+     "channel": "Navaan Sandhu",
+     "published": "2026-12-11T05:41:26Z",
+     "ageDays": 4.2,
+     "views": 11660222,
+     "likes": 158556,
+     "comments": 3661,
+     "viewsPerDay": 2775701,
+     "durationSec": 250,
+     "isShort": false,
+     "categoryId": "10"
+    },
+    {
+     "id": "Nus1RMg7Bk4",
+     "title": "#radhakrishna #new #song #radheradhe #trending #viral",
+     "channel": "Radhe Kritika Shorts ",
+     "published": "2026-12-11T02:30:07Z",
+     "ageDays": 4.33,
+     "views": 8386568,
+     "likes": 52508,
+     "comments": 88,
+     "viewsPerDay": 1935208,
+     "durationSec": 11,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "io0Zbx5uH3E",
+     "title": "Wait for end👻😂#vaibhu #tappuparmar #trending #sad #love #new #song #shorts #viralshorts #kavithalu",
+     "channel": "Vaibhu  Doshi",
+     "published": "2026-12-11T08:50:57Z",
+     "ageDays": 4.07,
+     "views": 7568637,
+     "likes": 27047,
+     "comments": 18,
+     "viewsPerDay": 1859976,
+     "durationSec": 11,
+     "isShort": true,
+     "categoryId": "22"
+    },
+    {
+     "id": "NGIt3asVAXk",
+     "title": "Mark Lee - “What’s your dream?”, “Don’t have one” (Official Music Video)",
+     "channel": "Mark Lee",
+     "published": "2026-12-11T15:00:10Z",
+     "ageDays": 3.81,
+     "views": 6559601,
+     "likes": 13042,
+     "comments": 1697,
+     "viewsPerDay": 1720411,
+     "durationSec": 230,
+     "isShort": false,
+     "categoryId": "10"
+    },
+    {
+     "id": "XpRnW_ROAFQ",
+     "title": "Jack Hit - Passenger Side Forever (Official Music Video",
+     "channel": "Jack Hit",
+     "published": "2026-12-09T15:44:04Z",
+     "ageDays": 5.78,
+     "views": 8210106,
+     "likes": 16916,
+     "comments": 226,
+     "viewsPerDay": 1419863,
+     "durationSec": 155,
+     "isShort": true,
+     "categoryId": "10"
+    },
+    {
+     "id": "yU4rV7mDBu4",
+     "title": "Parichay (Official Video) Amanraj Gill | Gauhar Dhillon | New Haryanvi Song 2026 | Nav Haryanvi",
+     "channel": "Nav Haryanvi",
+     "published": "2026-12-09T09:28:16Z",
+     "ageDays": 6.04,
+     "views": 8515121,
+     "likes": 71129,
+     "comments": 1200,
+     "viewsPerDay": 1409019,
+     "durationSec": 193,
+     "isShort": false,
+     "categoryId": "10"
+    },
+    {
+     "id": "4KLFF1Vz2yg",
+     "title": "Lootere (Official Video) Bintu Pabra ft. Shiva Choudhary | New Haryanvi Song 2026 | Dollar Music",
+     "channel": "Dollar Music",
+     "published": "2026-12-10T05:05:59Z",
+     "ageDays": 5.23,
+     "views": 6922909,
+     "likes": 46609,
+     "comments": 1907,
+     "viewsPerDay": 1324848,
+     "durationSec": 231,
+     "isShort": false,
+     "categoryId": "10"
+    },
+    {
+     "id": "XInb4JKH_no",
+     "title": "Beretta (Official Music Video) | Kulwinder Sohi | Nagii | Syphr | New Punjabi Song 2026",
+     "channel": "DropBeats Studio",
+     "published": "2026-12-09T06:42:37Z",
+     "ageDays": 6.16,
+     "views": 8094610,
+     "likes": 64722,
+     "comments": 2002,
+     "viewsPerDay": 1314416,
+     "durationSec": 127,
+     "isShort": true,
+     "categoryId": "10"
+    },
+    {
+     "id": "VbWp0ydPAX8",
+     "title": "Pria Ini Tak Sadar Dirinya Masuk Video Klip! 😳",
+     "channel": "Fantasi Film 21",
+     "published": "2026-12-09T09:38:12Z",
+     "ageDays": 6.04,
+     "views": 6908143,
+     "likes": 0,
+     "comments": 205,
+     "viewsPerDay": 1144415,
+     "durationSec": 16,
+     "isShort": true,
+     "categoryId": "24"
+    },
+    {
+     "id": "Yx0pwVWAoG0",
+     "title": "Adíos VEVO... 🥀🎵 #mrrelevante #culturapop #momentosépicos",
+     "channel": "MrRelevante",
+     "published": "2026-12-10T22:44:39Z",
+     "ageDays": 4.49,
+     "views": 5001767,
+     "likes": 127563,
+     "comments": 7403,
+     "viewsPerDay": 1113917,
+     "durationSec": 23,
+     "isShort": true,
+     "categoryId": "1"
+    },
+    {
+     "id": "CTwabe3wudk",
+     "title": "Vigad Gayi - Official Music Video | Yo Yo Honey Singh ft. Elnaaz Norouzi",
+     "channel": "Zee Music Company",
+     "published": "2026-12-09T05:30:03Z",
+     "ageDays": 6.21,
+     "views": 6067204,
+     "likes": 44845,
+     "comments": 4153,
+     "viewsPerDay": 977206,
+     "durationSec": 195,
+     "isShort": false,
+     "categoryId": "10"
+    },
+    {
+     "id": "qfGkQODA1Ic",
+     "title": "LikeNastya - TICK TOCK Christmas song (Official Music Video)",
+     "channel": "Like Nastya",
+     "published": "2026-12-12T15:04:36Z",
+     "ageDays": 2.81,
+     "views": 2491501,
+     "likes": 1743,
+     "comments": 0,
+     "viewsPerDay": 886740,
+     "durationSec": 141,
+     "isShort": true,
+     "categoryId": "10"
+    },
+    {
+     "id": "tkFKh3s6Q0M",
+     "title": "Beparwah (Official Music Video) | Ghayas Haider & Hadiqa Kiani | Soulful Punjabi Song | Sufiscore",
+     "channel": "SUFISCORE",
+     "published": "2026-12-09T11:30:05Z",
+     "ageDays": 5.96,
+     "views": 4674151,
+     "likes": 35583,
+     "comments": 612,
+     "viewsPerDay": 784424,
+     "durationSec": 309,
+     "isShort": false,
+     "categoryId": "10"
+    },
+    {
+     "id": "m-w-Dj8ebvk",
+     "title": "Flavour - Igwe (Official Video)",
+     "channel": "Official Flavour",
+     "published": "2026-12-10T23:00:08Z",
+     "ageDays": 4.48,
+     "views": 3407040,
+     "likes": 16939,
+     "comments": 1712,
+     "viewsPerDay": 760585,
+     "durationSec": 155,
+     "isShort": true,
+     "categoryId": "10"
+    },
+    {
+     "id": "pkP8YkRGNIo",
+     "title": "O.M - Senjudare Video Song | Sreeleela | Dhanush | Sai Pallavi| Mammootty |Rajkumar | Sai Abhyankkar",
+     "channel": "Divo Music",
+     "published": "2026-12-09T12:30:22Z",
+     "ageDays": 5.92,
+     "views": 4346031,
+     "likes": 27109,
+     "comments": 344,
+     "viewsPerDay": 734519,
+     "durationSec": 150,
+     "isShort": true,
+     "categoryId": "10"
+    }
+   ]
+  }
+ },
+ "usTrending": [
+  {
+   "id": "mSeXTKI8Dzs",
+   "title": "YoungBoy Never Broke Again - Exit [Official Video]",
+   "channel": "YoungBoy Never Broke Again",
+   "published": "2026-12-14T22:33:34Z",
+   "ageDays": 0.5,
+   "views": 1180094,
+   "likes": 118521,
+   "comments": 12787,
+   "viewsPerDay": 2369906,
+   "durationSec": 216,
+   "isShort": false,
+   "categoryId": "10"
+  },
+  {
+   "id": "xzusELQ8lJU",
+   "title": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
+   "channel": "Warner Bros.",
+   "published": "2026-12-14T17:00:32Z",
+   "ageDays": 0.73,
+   "views": 10032280,
+   "likes": 260279,
+   "comments": 19393,
+   "viewsPerDay": 13757497,
+   "durationSec": 90,
+   "isShort": true,
+   "categoryId": "1"
+  },
+  {
+   "id": "b3DKeTvPNro",
+   "title": "🔴LIVE | MONDAY Party Games! | Among Us | w/ Cloakzy x John x Winnie x Kona + MORE | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "published": "2026-12-15T07:31:26Z",
+   "ageDays": 0.25,
+   "views": 1294466,
+   "likes": 10463,
+   "comments": 32,
+   "viewsPerDay": 5177864,
+   "durationSec": 25893,
+   "isShort": false,
+   "categoryId": "20"
+  },
+  {
+   "id": "Z1jtavBTw7U",
+   "title": "Sean Rii - Meme Tonight (Official Music Video)",
+   "channel": "Sean Rii",
+   "published": "2026-12-11T07:00:11Z",
+   "ageDays": 4.15,
+   "views": 148080,
+   "likes": 5014,
+   "comments": 222,
+   "viewsPerDay": 35715,
+   "durationSec": 157,
+   "isShort": true,
+   "categoryId": "10"
+  },
+  {
+   "id": "v09xsw2LVCg",
+   "title": "The Lord of the Rings: The Hunt for Gollum - Teaser Trailer - Warner Bros. UK & Ireland",
+   "channel": "Warner Bros. UK & Ireland",
+   "published": "2026-12-14T17:00:01Z",
+   "ageDays": 0.73,
+   "views": 262932,
+   "likes": 5097,
+   "comments": 712,
+   "viewsPerDay": 360387,
+   "durationSec": 103,
+   "isShort": true,
+   "categoryId": "1"
+  },
+  {
+   "id": "-QWacGg1TQ4",
+   "title": "That’s Not My Dad… (FULL GAME)",
+   "channel": "CaseOh",
+   "published": "2026-12-14T23:00:06Z",
+   "ageDays": 0.48,
+   "views": 540166,
+   "likes": 10243,
+   "comments": 1004,
+   "viewsPerDay": 1126464,
+   "durationSec": 4155,
+   "isShort": false,
+   "categoryId": "20"
+  },
+  {
+   "id": "pLSl81fH4ZU",
+   "title": "Top 50 Christmas Songs of All Time 🎄 Best Christmas Songs Playlist 2027",
+   "channel": "Christmas Songs and Carols - Love to Sing",
+   "published": "2026-12-12T14:15:38Z",
+   "ageDays": 2.84,
+   "views": 495869,
+   "likes": 1246,
+   "comments": 56,
+   "viewsPerDay": 174372,
+   "durationSec": 8553,
+   "isShort": false,
+   "categoryId": "10"
+  },
+  {
+   "id": "vRq5f75XuyU",
+   "title": "Marvel Animation's Your Friendly Neighborhood Spider-Man Season 2 | Official Trailer",
+   "channel": "Marvel Entertainment",
+   "published": "2026-12-14T15:00:17Z",
+   "ageDays": 0.81,
+   "views": 3463027,
+   "likes": 86524,
+   "comments": 5801,
+   "viewsPerDay": 4260982,
+   "durationSec": 120,
+   "isShort": true,
+   "categoryId": "24"
+  },
+  {
+   "id": "OMRwo4zW4bc",
+   "title": "WITTYALIEN vs GOTHAM CHESS BATTLE",
+   "channel": "GothamChess",
+   "published": "2026-12-14T17:40:08Z",
+   "ageDays": 0.7,
+   "views": 2223169,
+   "likes": 52917,
+   "comments": 3776,
+   "viewsPerDay": 3168159,
+   "durationSec": 1797,
+   "isShort": false,
+   "categoryId": "24"
+  },
+  {
+   "id": "Fje0qPA2duQ",
+   "title": "Loe Shimmy - \"OFF THE GROUND\" (OFFICIAL MUSIC VIDEO)",
+   "channel": "Loe Shimmy",
+   "published": "2026-12-14T21:59:56Z",
+   "ageDays": 0.52,
+   "views": 81571,
+   "likes": 3842,
+   "comments": 184,
+   "viewsPerDay": 156474,
+   "durationSec": 137,
+   "isShort": true,
+   "categoryId": "10"
+  },
+  {
+   "id": "ICA0FzFn1eE",
+   "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
+   "channel": "Red Chillies Entertainment",
+   "published": "2026-12-15T06:45:15Z",
+   "ageDays": 0.25,
+   "views": 9383833,
+   "likes": 333440,
+   "comments": 47127,
+   "viewsPerDay": 37535332,
+   "durationSec": 225,
+   "isShort": false,
+   "categoryId": "24"
+  },
+  {
+   "id": "cPkygXzRCGM",
+   "title": "🔴Robbing BANK and GANGS in GTA 6",
+   "channel": "Lucky Chamu",
+   "published": "2026-12-15T08:42:58Z",
+   "ageDays": 0.25,
+   "views": 274720,
+   "likes": 1194,
+   "comments": 1,
+   "viewsPerDay": 1098880,
+   "durationSec": 28211,
+   "isShort": false,
+   "categoryId": "20"
+  },
+  {
+   "id": "kSWGPxFDCuk",
+   "title": "Fly Away Pt. 2",
+   "channel": "Wale - Topic",
+   "published": "2026-12-10T10:04:53Z",
+   "ageDays": 5.02,
+   "views": 93087,
+   "likes": 3463,
+   "comments": 0,
+   "viewsPerDay": 18551,
+   "durationSec": 224,
+   "isShort": false,
+   "categoryId": "10"
+  },
+  {
+   "id": "V-r3dF9LlhU",
+   "title": "Avengers: Doomsday – Thor and Steve vs Doom Fight Scene | Doomsday Trailer",
+   "channel": "timeory",
+   "published": "2026-12-14T20:18:25Z",
+   "ageDays": 0.59,
+   "views": 1980757,
+   "likes": 21910,
+   "comments": 1069,
+   "viewsPerDay": 3346983,
+   "durationSec": 162,
+   "isShort": true,
+   "categoryId": "1"
+  },
+  {
+   "id": "MultE6Yiybg",
+   "title": "THE TREES ARE CHASING ME [Trees Hate You]",
+   "channel": "Joe Bart Games",
+   "published": "2026-12-14T15:07:42Z",
+   "ageDays": 0.81,
+   "views": 569750,
+   "likes": 8541,
+   "comments": 447,
+   "viewsPerDay": 705504,
+   "durationSec": 4213,
+   "isShort": false,
+   "categoryId": "20"
+  },
+  {
+   "id": "A5m6naJdDWU",
+   "title": "did you miss me (HER)",
+   "channel": "Release - Topic",
+   "published": "2026-12-14T05:38:59Z",
+   "ageDays": 1.2,
+   "views": 47472,
+   "likes": 2513,
+   "comments": 0,
+   "viewsPerDay": 39477,
+   "durationSec": 167,
+   "isShort": true,
+   "categoryId": "10"
+  },
+  {
+   "id": "3W4r9k3NP6k",
+   "title": "Doomsday x Fortnite Reload | Trailer",
+   "channel": "Fortnite",
+   "published": "2026-12-14T14:05:50Z",
+   "ageDays": 0.85,
+   "views": 949500,
+   "likes": 20940,
+   "comments": 944,
+   "viewsPerDay": 1116347,
+   "durationSec": 40,
+   "isShort": true,
+   "categoryId": "20"
+  },
+  {
+   "id": "1VzGG4jsQhc",
+   "title": "SOLO QUEUE TO DIAMOND",
+   "channel": "Jynxzi",
+   "published": "2026-12-15T03:21:35Z",
+   "ageDays": 0.3,
+   "views": 913188,
+   "likes": 7342,
+   "comments": 45,
+   "viewsPerDay": 3065026,
+   "durationSec": 26171,
+   "isShort": false,
+   "categoryId": "24"
+  },
+  {
+   "id": "XHpCq6bL0GU",
+   "title": "Wake Up!",
+   "channel": "Weeping Grease - Topic",
+   "published": "2026-12-10T10:03:58Z",
+   "ageDays": 5.02,
+   "views": 187178,
+   "likes": 3984,
+   "comments": 0,
+   "viewsPerDay": 37298,
+   "durationSec": 171,
+   "isShort": true,
+   "categoryId": "10"
+  },
+  {
+   "id": "xI98mi04tFs",
+   "title": "LOTR: The Hunt For Gollum Teaser BREAKDOWN",
+   "channel": "Nerd of the Rings",
+   "published": "2026-12-14T23:06:42Z",
+   "ageDays": 0.47,
+   "views": 167001,
+   "likes": 4318,
+   "comments": 483,
+   "viewsPerDay": 351625,
+   "durationSec": 981,
+   "isShort": false,
+   "categoryId": "24"
+  },
+  {
+   "id": "xB5AlprMEok",
+   "title": "I played 7 Souls-Like games you've never heard of",
+   "channel": "Iron Pineapple",
+   "published": "2026-12-14T20:11:00Z",
+   "ageDays": 0.6,
+   "views": 619626,
+   "likes": 18600,
+   "comments": 1871,
+   "viewsPerDay": 1037979,
+   "durationSec": 7520,
+   "isShort": false,
+   "categoryId": "20"
+  },
+  {
+   "id": "TbO9lZgHm6I",
+   "title": "Kamel Lewa (feat. Kronos & CMB)",
+   "channel": "Niugini Fresh Takers - Topic",
+   "published": "2026-11-30T12:42:00Z",
+   "ageDays": 14.91,
+   "views": 71013,
+   "likes": 1695,
+   "comments": 16,
+   "viewsPerDay": 4763,
+   "durationSec": 274,
+   "isShort": false,
+   "categoryId": "10"
+  },
+  {
+   "id": "FKS98trxNgM",
+   "title": "Character Trailer - \"Danica: Whirling Anchorblade\" | Genshin Impact  #Danica #TeyvatVSPhanes",
+   "channel": "Genshin Impact",
+   "published": "2026-12-15T04:00:12Z",
+   "ageDays": 0.27,
+   "views": 284504,
+   "likes": 24992,
+   "comments": 2191,
+   "viewsPerDay": 1049362,
+   "durationSec": 162,
+   "isShort": true,
+   "categoryId": "20"
+  },
+  {
+   "id": "SBy92myYJMg",
+   "title": "This Game WILL Destroy Friendships",
+   "channel": "SMii7Y",
+   "published": "2026-12-13T20:13:38Z",
+   "ageDays": 1.6,
+   "views": 3575360,
+   "likes": 93670,
+   "comments": 1686,
+   "viewsPerDay": 2241429,
+   "durationSec": 1999,
+   "isShort": false,
+   "categoryId": "20"
+  },
+  {
+   "id": "aXaxQKDbyRM",
+   "title": "AL MILLÓN - Código FN, El Rabbanito (Video Oficial)",
+   "channel": "CÓDIGO FN",
+   "published": "2026-12-11T05:00:08Z",
+   "ageDays": 4.23,
+   "views": 323072,
+   "likes": 3600,
+   "comments": 47,
+   "viewsPerDay": 76385,
+   "durationSec": 176,
+   "isShort": true,
+   "categoryId": "10"
+  },
+  {
+   "id": "64AM11ktRDc",
+   "title": "THE LORD OF THE RINGS: The Hunt for Gollum Official Teaser Trailer (2027)",
+   "channel": "KinoCheck.com",
+   "published": "2026-12-14T17:08:02Z",
+   "ageDays": 0.72,
+   "views": 184131,
+   "likes": 1866,
+   "comments": 259,
+   "viewsPerDay": 254320,
+   "durationSec": 102,
+   "isShort": true,
+   "categoryId": "24"
+  },
+  {
+   "id": "VRWRn76LjUk",
+   "title": "THE ROAD TO 16K STARTS HERE W/ SFAM & JOJO",
+   "channel": "Ludwig",
+   "published": "2026-12-15T08:32:37Z",
+   "ageDays": 0.25,
+   "views": 458288,
+   "likes": 2020,
+   "comments": 14,
+   "viewsPerDay": 1833152,
+   "durationSec": 24926,
+   "isShort": false,
+   "categoryId": "20"
+  },
+  {
+   "id": "p5luYwNiuNI",
+   "title": "Pangar Siassi",
+   "channel": "Jarahn - Topic",
+   "published": "2026-12-02T11:39:21Z",
+   "ageDays": 12.95,
+   "views": 44081,
+   "likes": 1607,
+   "comments": 25,
+   "viewsPerDay": 3403,
+   "durationSec": 266,
+   "isShort": false,
+   "categoryId": "10"
+  },
+  {
+   "id": "ew2zsarGJ8I",
+   "title": "IT'S SHAKESPEARE COMPARED TO RINGS OF POWER – LOTR: The Hunt for Gollum Teaser Trailer REACTION",
+   "channel": "Nerdrotic Daily",
+   "published": "2026-12-14T20:20:12Z",
+   "ageDays": 0.59,
+   "views": 225264,
+   "likes": 5699,
+   "comments": 1254,
+   "viewsPerDay": 381438,
+   "durationSec": 1188,
+   "isShort": false,
+   "categoryId": "10"
+  },
+  {
+   "id": "IlrImD_apoE",
+   "title": "I SAVED a TRANSFORMER GIRL in Minecraft!",
+   "channel": "Cash",
+   "published": "2026-12-14T15:00:14Z",
+   "ageDays": 0.81,
+   "views": 667564,
+   "likes": 4703,
+   "comments": 601,
+   "viewsPerDay": 821350,
+   "durationSec": 1077,
+   "isShort": false,
+   "categoryId": "24"
+  },
+  {
+   "id": "jvjHlnKgNGQ",
+   "title": "Lil Tjay - Public Figure (Official Video)",
+   "channel": "Lil Tjay",
+   "published": "2026-12-15T00:56:22Z",
+   "ageDays": 0.4,
+   "views": 45500,
+   "likes": 2744,
+   "comments": 1292,
+   "viewsPerDay": 114097,
+   "durationSec": 237,
+   "isShort": false,
+   "categoryId": "10"
+  },
+  {
+   "id": "CiPqZMt7PvU",
+   "title": "The HUNT for Gollum BREAKDOWN - Lord of the Rings Easter Eggs You Missed!",
+   "channel": "ScreenCrush",
+   "published": "2026-12-14T21:35:59Z",
+   "ageDays": 0.54,
+   "views": 92002,
+   "likes": 1687,
+   "comments": 215,
+   "viewsPerDay": 171027,
+   "durationSec": 816,
+   "isShort": false,
+   "categoryId": "1"
+  },
+  {
+   "id": "ei_FC5G78k8",
+   "title": "i needed to see why this simple Japanese game was going viral",
+   "channel": "Kubz Scouts",
+   "published": "2026-12-14T20:26:28Z",
+   "ageDays": 0.59,
+   "views": 226329,
+   "likes": 11078,
+   "comments": 747,
+   "viewsPerDay": 386086,
+   "durationSec": 2304,
+   "isShort": false,
+   "categoryId": "20"
+  },
+  {
+   "id": "GmHDQBUt_J8",
+   "title": "Bruno Mars - Just the Way You Are (Lyrics)",
+   "channel": "Musica Milagrosa",
+   "published": "2026-12-13T14:00:09Z",
+   "ageDays": 1.85,
+   "views": 795808,
+   "likes": 2268,
+   "comments": 11,
+   "viewsPerDay": 429125,
+   "durationSec": 221,
+   "isShort": false,
+   "categoryId": "22"
+  },
+  {
+   "id": "NSNG_grESmc",
+   "title": "ASTARTES II Final Trailer (2026) Sci-Fi Thriller | Warhammer 40,000 New Cinematic 4K",
+   "channel": "MovieGasm‍․com",
+   "published": "2026-12-14T20:10:30Z",
+   "ageDays": 0.6,
+   "views": 484290,
+   "likes": 7073,
+   "comments": 358,
+   "viewsPerDay": 810797,
+   "durationSec": 140,
+   "isShort": true,
+   "categoryId": "1"
+  },
+  {
+   "id": "EN2TED9Wzrw",
+   "title": "GTA 6 is a very relaxing game",
+   "channel": "JEV",
+   "published": "2026-12-14T22:51:11Z",
+   "ageDays": 0.49,
+   "views": 289338,
+   "likes": 6772,
+   "comments": 413,
+   "viewsPerDay": 595694,
+   "durationSec": 497,
+   "isShort": false,
+   "categoryId": "20"
+  },
+  {
+   "id": "OwUrH6J1_N0",
+   "title": "Love & Hate - (Visualizer)",
+   "channel": "Saii Kay",
+   "published": "2026-11-23T13:44:02Z",
+   "ageDays": 21.87,
+   "views": 169753,
+   "likes": 2062,
+   "comments": 114,
+   "viewsPerDay": 7763,
+   "durationSec": 256,
+   "isShort": false,
+   "categoryId": "10"
+  },
+  {
+   "id": "lcEBm74g4Sc",
+   "title": "Doctor Doom Destroys The Marvel Universe | Avengers Doomsday",
+   "channel": "Emergency Awesome",
+   "published": "2026-12-13T22:35:54Z",
+   "ageDays": 1.5,
+   "views": 768410,
+   "likes": 8860,
+   "comments": 1245,
+   "viewsPerDay": 513530,
+   "durationSec": 829,
+   "isShort": false,
+   "categoryId": "24"
+  },
+  {
+   "id": "gnyHs1QGJio",
+   "title": "ROBLOX MAKE THE LOGO...",
+   "channel": "Techys",
+   "published": "2026-12-14T16:00:14Z",
+   "ageDays": 0.77,
+   "views": 370277,
+   "likes": 3682,
+   "comments": 470,
+   "viewsPerDay": 480195,
+   "durationSec": 927,
+   "isShort": false,
+   "categoryId": "20"
+  },
+  {
+   "id": "uaTnGrXzdm4",
+   "title": "Overthink",
+   "channel": "Wale - Topic",
+   "published": "2026-12-10T10:01:33Z",
+   "ageDays": 5.02,
+   "views": 81947,
+   "likes": 2567,
+   "comments": 12,
+   "viewsPerDay": 16324,
+   "durationSec": 208,
+   "isShort": false,
+   "categoryId": "10"
+  },
+  {
+   "id": "AgfkK5vccRA",
+   "title": "Palworld: Side by Side - Update Launch Trailer - Pocketpair",
+   "channel": "Pocketpair Palworld",
+   "published": "2026-12-15T03:05:19Z",
+   "ageDays": 0.31,
+   "views": 201541,
+   "likes": 6199,
+   "comments": 409,
+   "viewsPerDay": 651742,
+   "durationSec": 38,
+   "isShort": true,
+   "categoryId": "20"
+  },
+  {
+   "id": "aZlNDF6fjvY",
+   "title": "I Caught My FIRST BODY in GTA 5 RP..",
+   "channel": "Jefe",
+   "published": "2026-12-15T00:25:22Z",
+   "ageDays": 0.42,
+   "views": 157987,
+   "likes": 3080,
+   "comments": 569,
+   "viewsPerDay": 375881,
+   "durationSec": 1677,
+   "isShort": false,
+   "categoryId": "20"
+  },
+  {
+   "id": "76eGxi_zyqY",
+   "title": "Oscar Maydon & Fuerza Regida - Tu Boda (Letra)",
+   "channel": "Echo Lyrics",
+   "published": "2026-12-13T13:00:37Z",
+   "ageDays": 1.9,
+   "views": 619340,
+   "likes": 1410,
+   "comments": 23,
+   "viewsPerDay": 326685,
+   "durationSec": 226,
+   "isShort": false,
+   "categoryId": "10"
+  },
+  {
+   "id": "oqIGXu-Ws4Y",
+   "title": "The Lord Of The Rings: The Hunt For Gollum's First Trailer Has Everyone Saying The Same Thing",
+   "channel": "Looper",
+   "published": "2026-12-14T22:30:32Z",
+   "ageDays": 0.5,
+   "views": 169266,
+   "likes": 1301,
+   "comments": 310,
+   "viewsPerDay": 338494,
+   "durationSec": 219,
+   "isShort": false,
+   "categoryId": "24"
+  },
+  {
+   "id": "jURwC-OPHgk",
+   "title": "Top 20 NEW Games of 2027 (First Half)",
+   "channel": "gameranx",
+   "published": "2026-12-14T18:15:44Z",
+   "ageDays": 0.68,
+   "views": 398531,
+   "likes": 5644,
+   "comments": 512,
+   "viewsPerDay": 588672,
+   "durationSec": 1866,
+   "isShort": false,
+   "categoryId": "20"
+  },
+  {
+   "id": "CJsNx-kVrKE",
+   "title": "Fuerza Regida - caperuza (Letra)",
+   "channel": "sweetblue.",
+   "published": "2026-12-13T19:18:08Z",
+   "ageDays": 1.63,
+   "views": 388779,
+   "likes": 733,
+   "comments": 13,
+   "viewsPerDay": 237979,
+   "durationSec": 180,
+   "isShort": false,
+   "categoryId": "10"
+  },
+  {
+   "id": "7abrfoXjTK4",
+   "title": "Doomsday And Dune Record Shattering Weekend,  Hunt For Gollum Trailer - The John Campea Show",
+   "channel": "John Campea",
+   "published": "2026-12-14T22:19:29Z",
+   "ageDays": 0.51,
+   "views": 58230,
+   "likes": 1157,
+   "comments": 28,
+   "viewsPerDay": 114687,
+   "durationSec": 7969,
+   "isShort": false,
+   "categoryId": "24"
+  },
+  {
+   "id": "auLNxjs8-ME",
+   "title": "Divinity - Community Update #1",
+   "channel": "Larian Studios",
+   "published": "2026-12-14T14:00:22Z",
+   "ageDays": 0.85,
+   "views": 1781912,
+   "likes": 84344,
+   "comments": 6152,
+   "viewsPerDay": 2085721,
+   "durationSec": 1170,
+   "isShort": false,
+   "categoryId": "20"
+  },
+  {
+   "id": "CZH-phdMXRU",
+   "title": "Pina Laun Dari",
+   "channel": "Tyron Scott - Topic",
+   "published": "2026-12-03T10:02:15Z",
+   "ageDays": 12.02,
+   "views": 33599,
+   "likes": 1171,
+   "comments": 34,
+   "viewsPerDay": 2795,
+   "durationSec": 274,
+   "isShort": false,
+   "categoryId": "10"
+  },
+  {
+   "id": "1OnPDEvr_pY",
+   "title": "The War of the Worlds: Siberia - Official 'They Arrived' Story Trailer",
+   "channel": "IGN",
+   "published": "2026-12-15T03:00:01Z",
+   "ageDays": 0.31,
+   "views": 110821,
+   "likes": 1533,
+   "comments": 157,
+   "viewsPerDay": 354157,
+   "durationSec": 122,
+   "isShort": true,
+   "categoryId": "20"
+  }
+ ],
+ "usAt": "2026-12-15T10:30:36.848454+00:00"
+}
