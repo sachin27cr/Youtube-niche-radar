@@ -1,63 +1,61 @@
 # Niche RPM Radar
 
 Ranks 20 YouTube niches by what a US view pays (CPM / RPM), shows what's trending in each,
-estimates earnings, and pulls live trending videos and keywords from the YouTube Data API v3.
+estimates earnings, and shows live trending videos and keywords per niche.
 
-Live site: `https://sachin27cr.github.io/niche-radar/` (after setup)
+Live site: https://sachin27cr.github.io/niche-radar/
 
-## 1. Put the site on GitHub Pages
+## How it works (no API key in the code)
 
-1. Go to github.com → **New repository** → name it `niche-radar` → **Public** → Create.
-   (GitHub Pages is free only on public repos. Your API key is NOT in the code, so public is safe.)
-2. **Add file → Upload files** → drag in `index.html` and `README.md` → **Commit changes**.
-3. Repo **Settings → Pages** → Source: **Deploy from a branch** → Branch: **main**, folder **/ (root)** → Save.
-4. Wait 1–2 minutes. The page shows your address: `https://sachin27cr.github.io/niche-radar/`.
+- `scan.py` calls the YouTube Data API v3 and writes `scan.json`.
+- `.github/workflows/scan.yml` runs `scan.py` at 6:47 AM and 6:47 PM IST and commits `scan.json`.
+- The API key lives only in the repository secret `YT_API_KEY`. GitHub never shows it publicly.
+- `index.html` just reads `scan.json` from the same site. It has no key and makes no API calls.
 
-## 2. Create the YouTube API key
+## Repo layout
 
-1. Open https://console.cloud.google.com/ and sign in.
-2. Top bar → project picker → **New project** → name `niche-radar` → Create → select it.
-3. **APIs & Services → Library** → search **YouTube Data API v3** → **Enable**.
-4. **APIs & Services → Credentials → Create credentials → API key**. Copy the key (starts with `AIza`).
-5. Click the new key to **edit** it, then lock it down:
-   - **Application restrictions → Websites**, add:
-     - `https://sachin27cr.github.io/*`
-   - **API restrictions → Restrict key** → tick **YouTube Data API v3** only.
-   - **Save**. Restrictions take up to 5 minutes to apply.
+```
+niche-radar/
+├── index.html
+├── scan.py
+├── README.md
+├── .nojekyll
+├── scan.json                 (created by the workflow)
+└── .github/workflows/scan.yml
+```
 
-With these restrictions, the key only works when called from your GitHub Pages site and only for
-YouTube, so it's useless to anyone who copies it. No billing account is needed.
+## Setup
 
-## 3. Link the key in the site
-
-1. Open your site, scroll to **Live trend scan**.
-2. Paste the key → **Save key** (stored only in that browser's localStorage).
-3. Press **Scan all niches** (≈4,000 units, about 1 minute), or open a niche and press **Scan** (≈200 units).
-4. Repeat steps 2–3 once on each browser/phone you use.
+1. **Replace the leaked key.** Google Cloud → APIs & Services → Credentials → delete the old key →
+   Create credentials → API key → Public data. Restrict it: API restrictions → YouTube Data API v3 only.
+   Application restrictions: **None** (the request now comes from GitHub's servers, not your website).
+2. **Add the secret.** Repo → Settings → Secrets and variables → Actions → New repository secret →
+   Name `YT_API_KEY`, value = the new key → Add secret.
+3. **Upload the files.** Replace `index.html`, add `scan.py`, `README.md`.
+   For the workflow: Add file → Create new file → name it `.github/workflows/scan.yml` → paste its content → Commit.
+4. **Allow the workflow to commit.** Settings → Actions → General → Workflow permissions →
+   **Read and write permissions** → Save.
+5. **First run.** Actions tab → "YouTube niche scan" → Run workflow. Takes about 1–2 minutes,
+   then Pages redeploys in about 1 minute. Open the site and press Reload data.
 
 ## Quota
 
-- Free quota: **10,000 units/day**, resets at midnight Pacific = **1:30 PM IST**.
-- `search` = 100 units, `videos` = 1 unit. One niche = 2 searches + 1 details call ≈ 201 units.
-- Full scan of 20 niches + US chart ≈ 4,021 units → about 2 full scans a day.
-- Results are cached for 3 hours, so reopening the page doesn't spend quota.
-- The counter on the page tracks only that browser. Exact usage: Cloud Console → APIs & Services →
-  YouTube Data API v3 → **Quotas**.
+One run ≈ 4,021 of the 10,000 free daily units. Two scheduled runs ≈ 8,042, leaving room for
+one or two extra manual runs before the reset at 1:30 PM IST. Remove `,13` from the cron line
+for one run a day.
 
-## Updating
+## Changing things
 
-Edit `index.html` in the repo (pencil icon) or upload a new version. Pages redeploys in ~1 minute.
-To change search keywords for a niche, edit the `const Q={...}` line in `index.html`.
+- Niche search terms: the `NICHES` dictionary in `scan.py`.
+- Schedule: the `cron` line in `scan.yml` (UTC; IST = UTC + 5:30).
 
 ## Troubleshooting
 
-| Message on the page | Fix |
+| Problem | Fix |
 |---|---|
-| Key blocked for this site | The website restriction doesn't match. It must be `https://sachin27cr.github.io/*` (your username, https, trailing `/*`). Wait 5 min after saving. |
-| API key not valid | Re-copy the whole key from Credentials. |
-| YouTube Data API v3 is not enabled | Library → YouTube Data API v3 → Enable, in the same project as the key. |
-| Daily quota used up | Wait until 1:30 PM IST, or scan single niches. |
-| Page 404 | Settings → Pages must show branch `main` / root, and the file must be named exactly `index.html`. |
-
-Testing locally (opening the file from your disk) won't work with a website-restricted key.
-Use the GitHub Pages address.
+| Workflow fails "Set YT_API_KEY" | Secret missing or misnamed. It must be exactly `YT_API_KEY`. |
+| "API error 403 … referer" | The key still has a Websites restriction. Set Application restrictions to None. |
+| "API error 400 … API key not valid" | Re-create the secret with the full key. |
+| Push fails with 403 | Step 4: set Workflow permissions to Read and write. |
+| Page says "No scan yet" | Run the workflow once, wait for the Pages deploy, press Reload data. |
+| Quota exceeded | Wait until 1:30 PM IST. |

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Niche RPM Radar</title>
-<meta name="claude:search" content="A tool ranking YouTube niches by how much a US view pays: advertiser CPM, creator RPM, real median RPM, Q4 swing and faceless fit. Pick a niche to see what is trending in it and estimate monthly ad earnings. Paste a YouTube Data API key to scan the fastest-growing US videos and rising keywords per niche. Dark plum dashboard with range bars, like a niche finder or RPM calculator.">
+<meta name="claude:search" content="A tool ranking YouTube niches by how much a US view pays: advertiser CPM, creator RPM, real median RPM, Q4 swing and faceless fit. Pick a niche to see what is trending in it and estimate monthly ad earnings. Live data from a twice-daily scan shows the fastest-growing US videos and rising keywords per niche. Dark plum dashboard with range bars, like a niche finder or RPM calculator.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -156,17 +156,15 @@ td.n{text-align:right;white-space:nowrap}
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <section id="live" class="wrap">
   <h2>Live trend scan</h2>
-  <p class="mut" style="max-width:70ch;margin:0">Pulls the fastest-growing US videos from the last 7 days in every niche straight from the YouTube Data API, with rising title keywords and an estimated payout per video. Results are cached in this browser for 3 hours so reopening the page costs no quota.</p>
+  <p class="mut" style="max-width:70ch;margin:0">The fastest-growing US videos from the last 7 days in every niche, with rising title keywords and an estimated payout per video. A GitHub Action scans YouTube twice a day (about 6:45 AM and 6:45 PM IST) using a key kept in GitHub Secrets, so no key is in this page.</p>
   <div class="drop" style="margin-top:16px">
-    <div id="keyRow" style="flex:1 1 260px"><label for="key" class="small mut">YouTube Data API key</label><br>
-      <input id="key" type="password" autocomplete="off" placeholder="Paste your key (AIza…)" style="width:100%"></div>
+    <div><strong id="scanInfo">Loading latest scan…</strong><br><span class="mut small" id="scanAge"></span></div>
     <div style="display:flex;gap:8px;flex-wrap:wrap">
-      <button id="saveKey" class="keyBtn">Save key</button>
-      <button id="scanAll" style="background:var(--rose);color:#1a0f1f;border-color:var(--rose);font-weight:600">Scan all niches</button>
+      <button id="reload">Reload data</button>
+      <a id="runNow" href="https://github.com/sachin27cr/niche-radar/actions/workflows/scan.yml" style="display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:8px;background:var(--rose);color:#1a0f1f;font-weight:600;text-decoration:none">Run a fresh scan on GitHub</a>
     </div>
   </div>
-  <p class="small" id="scanInfo" style="margin:10px 0 0">No scan yet.</p>
-  <p class="mut small" id="quota" style="margin:2px 0 0"></p>
+  <p class="mut small" style="margin:8px 0 0">Fresh scan: open the link, press <b>Run workflow</b>, wait about 2 minutes, then press Reload data.</p>
   <div id="usChart"></div>
 </section>
 
@@ -322,13 +320,12 @@ function vidRows(list,x){
 }
 function drawLive(x){
   const d=scan&&scan.niches&&scan.niches[x.id];
-  const btn=`<button class="scanOne" data-id="${x.id}" style="margin-top:14px">${d?'Rescan':'Scan'} ${esc(x.n)} now (≈200 units)</button>`;
-  if(!d){$('dLive').innerHTML=`<p class="mut small" style="margin-top:14px">No live data yet for ${esc(x.n)}.</p>${btn}`;return}
+  if(!d){$('dLive').innerHTML=`<p class="mut small" style="margin-top:14px">No live data yet for ${esc(x.n)}. It appears after the next scheduled scan.</p>`;return}
   $('dLive').innerHTML=`<h3 style="font-size:20px;font-weight:500;margin-top:22px">Live: rising keywords (last ${DAYS} days)</h3>
   <p class="mut small" style="margin:2px 0 0">Scanned ${esc(new Date(d.at).toLocaleString())}</p>
   <div class="chips">${(d.keywords||[]).map(k=>`<span>${esc(k.term)}<b>${num(k.viewsPerDay)}/day</b></span>`).join('')||'<span>No repeated keywords</span>'}</div>
   <p class="mut small">${num(d.videoCount)} new videos · ${num(d.totalViewsPerDay)} views/day combined · median ${num(d.medianViewsPerDay)}/day · ${Math.round((d.shortsShare||0)*100)}% Shorts</p>
-  ${vidRows((d.videos||[]).slice(0,8),x)}${btn}`;
+  ${vidRows((d.videos||[]).slice(0,8),x)}`;
 }
 function drawUS(){
   if(!scan||!scan.usTrending||!scan.usTrending.length){$('usChart').innerHTML='';return}
@@ -336,107 +333,25 @@ function drawUS(){
   const ent=N.find(y=>y.id==='entertainment');
   $('usChart').innerHTML=`<h3 style="font-size:20px;font-weight:500;margin:24px 0 8px">YouTube US trending chart, sorted by views per day</h3><p class="mut small" style="margin:0 0 8px">Payout estimated at the entertainment midpoint ($${ent.mid.toFixed(1)}), since most chart videos are entertainment, music or gaming.</p>${vidRows(L,ent)}`;
 }
-// ---------- Live YouTube Data API scanning ----------
-const API='https://www.googleapis.com/youtube/v3/',DAYS=7,PER=25,CACHE_H=3;
-const Q={finance:['personal finance','investing stocks retirement'],insurance:['insurance explained','medicare health insurance'],legal:['lawyer explains','legal rights explained'],realestate:['housing market mortgage rates','real estate investing'],saas:['software review business','best CRM software'],ai:['AI news','AI tools tutorial'],mmo:['make money online','side hustle'],crypto:['crypto news','bitcoin price analysis'],education:['science explained','how it works documentary'],history:['history documentary','untold history'],tech:['tech review','smartphone review'],auto:['car review','new car buying'],health:['health explained doctor','weight loss nutrition'],parenting:['parenting tips','baby essentials'],travel:['travel guide usa','travel vlog'],diy:['diy home improvement','product review'],beauty:['skincare routine','fashion haul'],gaming:['gaming news','gameplay walkthrough'],entertainment:['movie trailer breakdown','celebrity news'],music:['new music','official music video']};
-const STOP=new Set("a an the and or but of to in on for with at by from is are was were be been being this that these those it its i you he she we they me my your our their his her them us vs v how what why who when where which will can do does did not no yes new best top just more most than then so if as all any up out about into over after before it's i'm you're don't can't won't official video full episode ep part live 2025 2026 2027 shorts short ft feat".split(' '));
-let KEY='',busy=false;
-const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-// ===== YOUR API KEY: paste it between the quotes below =====
-const EMBED_KEY='AIzaSyDTzGWnPe0dIeUs4fXAv8iiakZFQdtyF6I';
-// ============================================================
-const EMBEDDED=/^AIza/.test(EMBED_KEY);
-KEY=EMBEDDED?EMBED_KEY:store.get('nr-key','');
-if(EMBEDDED){$('keyRow').hidden=true;$('saveKey').hidden=true}else if(KEY)$('key').value=KEY;
-scan=store.get('nr-scan2',null)||{niches:{},usTrending:[]};
-// quota counter, resets at midnight Pacific (YouTube's quota day)
-const pDay=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles'}).format(new Date());
-let q=store.get('nr-quota',{day:pDay(),used:0});if(q.day!==pDay())q={day:pDay(),used:0};
-function showQuota(){$('quota').textContent=`Quota used today in this browser: ≈${num(q.used)} of 10,000 units (resets at midnight Pacific, 1:30 PM IST).`}
-function spend(u){if(q.day!==pDay())q={day:pDay(),used:0};q.used+=u;store.set('nr-quota',q);showQuota()}
-async function yt(ep,params,cost){
-  params.key=KEY;
-  const r=await fetch(API+ep+'?'+new URLSearchParams(params));
-  spend(cost);
-  const j=await r.json().catch(()=>({}));
-  if(!r.ok){
-    const reason=(j.error&&j.error.errors&&j.error.errors[0]&&j.error.errors[0].reason)||'';
-    const msg=(j.error&&j.error.message)||('HTTP '+r.status);
-    if(reason==='quotaExceeded')throw new Error('Daily quota used up. It resets at midnight Pacific (1:30 PM IST).');
-    if(/API key not valid|keyInvalid/i.test(msg+reason))throw new Error('API key not valid. Check you copied the whole key.');
-    if(/referer|referrer/i.test(msg))throw new Error('Key blocked for this site. Add this page\'s address to the key\'s website restrictions in Google Cloud.');
-    if(/has not been used|disabled/i.test(msg))throw new Error('YouTube Data API v3 is not enabled for this key\'s project.');
-    throw new Error(msg);
-  }
-  return j;
-}
-function isoDur(s){const m=/P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/.exec(s||'');if(!m)return 0;const [d,h,mi,se]=m.slice(1).map(x=>+(x||0));return d*86400+h*3600+mi*60+se}
-function shape(v,now){
-  const sn=v.snippet,st=v.statistics||{},secs=isoDur(v.contentDetails&&v.contentDetails.duration);
-  const age=Math.max((now-new Date(sn.publishedAt))/864e5,.25),views=+(st.viewCount||0);
-  return {id:v.id,title:sn.title,channel:sn.channelTitle,published:sn.publishedAt,ageDays:+age.toFixed(2),views,viewsPerDay:Math.round(views/age),isShort:secs<180}
-}
-async function details(ids){
-  const out={};
-  for(let i=0;i<ids.length;i+=50){const j=await yt('videos',{part:'snippet,statistics,contentDetails',id:ids.slice(i,i+50).join(','),maxResults:50},1);for(const v of j.items||[])out[v.id]=v}
-  return out;
-}
-function keywords(vids,top=15){
-  const score={},count={};
-  for(const v of vids){
-    const w=(v.title.toLowerCase().match(/[a-z0-9$']+/g)||[]).filter(x=>!STOP.has(x)&&x.length>2);
-    const g=new Set(w);for(let i=0;i<w.length-1;i++)g.add(w[i]+' '+w[i+1]);
-    for(const t of g){score[t]=(score[t]||0)+v.viewsPerDay;count[t]=(count[t]||0)+1}
-  }
-  const ranked=Object.keys(score).filter(t=>count[t]>=2).sort((a,b)=>score[b]-score[a]||b.split(' ').length-a.split(' ').length);
-  const pick=[];
-  for(const t of ranked){if(pick.some(p=>p.includes(t)||t.includes(p)))continue;pick.push(t);if(pick.length===top)break}
-  return pick.map(t=>({term:t,titles:count[t],viewsPerDay:Math.round(score[t])}));
-}
-async function scanNiche(id){
-  const now=new Date(),after=new Date(now-DAYS*864e5).toISOString().replace(/\.\d+Z$/,'Z');
-  let ids=[];
-  for(const qq of Q[id]){
-    const j=await yt('search',{part:'id',q:qq,type:'video',order:'viewCount',regionCode:'US',relevanceLanguage:'en',publishedAfter:after,maxResults:PER},100);
-    ids.push(...(j.items||[]).map(i=>i.id&&i.id.videoId).filter(Boolean));
-  }
-  ids=[...new Set(ids)];
-  const det=await details(ids);
-  const vids=ids.filter(i=>det[i]).map(i=>shape(det[i],now)).sort((a,b)=>b.viewsPerDay-a.viewsPerDay);
-  const vpd=vids.map(v=>v.viewsPerDay).sort((a,b)=>a-b);
-  scan.niches[id]={at:now.toISOString(),videoCount:vids.length,totalViewsPerDay:vpd.reduce((a,b)=>a+b,0),medianViewsPerDay:vpd.length?vpd[vpd.length>>1]:0,shortsShare:vids.length?+(vids.filter(v=>v.isShort).length/vids.length).toFixed(2):0,keywords:keywords(vids),videos:vids.slice(0,15)};
-  store.set('nr-scan2',scan);
-}
-async function scanUS(){
-  const j=await yt('videos',{part:'snippet,statistics,contentDetails',chart:'mostPopular',regionCode:'US',maxResults:50},1);
-  const now=new Date();scan.usTrending=(j.items||[]).map(v=>shape(v,now));scan.usAt=now.toISOString();store.set('nr-scan2',scan);
-}
-const fresh=id=>{const d=scan.niches[id];return d&&(Date.now()-new Date(d.at))<CACHE_H*36e5};
-function info(t){$('scanInfo').textContent=t}
-function needKey(){if(KEY)return false;info('Paste your API key above and press Save key first.');$('key').focus();return true}
-async function run(list,force){
-  if(busy||needKey())return;busy=true;$('scanAll').disabled=true;
-  const todo=list.filter(id=>force||!fresh(id));
+// ---------- Live data: scan.json written by the GitHub Action ----------
+const DAYS=7;
+scan={niches:{},usTrending:[]};
+function ago(iso){const m=Math.round((Date.now()-new Date(iso))/6e4);return m<60?m+' min ago':m<2880?Math.round(m/60)+' h ago':Math.round(m/1440)+' days ago'}
+async function loadScan(){
+  $('scanInfo').textContent='Loading latest scan…';
   try{
-    for(let i=0;i<todo.length;i++){
-      const x=N.find(y=>y.id===todo[i]);info(`Scanning ${x.n} (${i+1} of ${todo.length})…`);
-      await scanNiche(todo[i]);drawRows();if(todo[i]===sel)drawDetail(false);
-    }
-    if(list.length>1){info('Fetching the US trending chart…');await scanUS();drawUS()}
-    info(todo.length?`Done. Scanned ${todo.length} niche${todo.length>1?'s':''}${list.length-todo.length?`; ${list.length-todo.length} were still fresh (under ${CACHE_H} h old) and reused.`:'.'}`:`All niches were scanned under ${CACHE_H} h ago, so cached results are shown. Use Rescan on a niche to force it.`);
-  }catch(e){info('Stopped: '+e.message)}
-  busy=false;$('scanAll').disabled=false;drawRows();drawDetail(false);
+    const r=await fetch('scan.json?t='+Date.now(),{cache:'no-store'});
+    if(!r.ok)throw new Error(r.status===404?'No scan yet. Press "Run a fresh scan on GitHub" once to create it.':'Could not load scan.json (HTTP '+r.status+').');
+    const j=await r.json();
+    if(!j||!j.niches)throw new Error('scan.json is not in the expected format.');
+    scan=j;
+    $('scanInfo').textContent='Latest scan: '+new Date(j.generated).toLocaleString()+' · '+Object.keys(j.niches).length+' niches';
+    $('scanAge').textContent='Updated '+ago(j.generated)+'. Runs automatically twice a day.';
+  }catch(e){scan={niches:{},usTrending:[]};$('scanInfo').textContent=e.message;$('scanAge').textContent=''}
+  drawRows();drawDetail(false);drawUS();
 }
-$('saveKey').addEventListener('click',()=>{KEY=$('key').value.trim();store.set('nr-key',KEY);info(KEY?'Key saved in this browser. Press Scan all niches, or Scan on any niche.':'Key cleared.')});
-$('scanAll').addEventListener('click',()=>{
-  const n=N.filter(x=>!fresh(x.id)).length;
-  if(n*201+1+q.used>10000){info(`A full scan needs about ${num(n*201)} units but only about ${num(Math.max(0,10000-q.used))} are left today. Scan single niches instead.`);return}
-  run(N.map(x=>x.id),false);
-});
-$('detail').addEventListener('click',e=>{const b=e.target.closest('.scanOne');if(b)run([b.dataset.id],true)});
-showQuota();
-{const ages=Object.values(scan.niches).map(d=>new Date(d.at));if(ages.length)info(`Showing cached results for ${ages.length} niche${ages.length>1?'s':''}, newest from ${new Date(Math.max(...ages)).toLocaleString()}.`);else if(!KEY)info('Paste your API key above to start.');else if(EMBEDDED)info('API key built in. Press Scan all niches, or Scan on any niche.')}
-
+$('reload').addEventListener('click',loadScan);
+loadScan();
 drawRows();drawDetail(true);drawUS();
 }
 </script>
