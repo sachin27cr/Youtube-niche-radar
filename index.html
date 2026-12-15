@@ -158,10 +158,10 @@ td.n{text-align:right;white-space:nowrap}
   <h2>Live trend scan</h2>
   <p class="mut" style="max-width:70ch;margin:0">Pulls the fastest-growing US videos from the last 7 days in every niche straight from the YouTube Data API, with rising title keywords and an estimated payout per video. Results are cached in this browser for 3 hours so reopening the page costs no quota.</p>
   <div class="drop" style="margin-top:16px">
-    <div style="flex:1 1 260px"><label for="key" class="small mut">YouTube Data API key</label><br>
+    <div id="keyRow" style="flex:1 1 260px"><label for="key" class="small mut">YouTube Data API key</label><br>
       <input id="key" type="password" autocomplete="off" placeholder="Paste your key (AIza…)" style="width:100%"></div>
     <div style="display:flex;gap:8px;flex-wrap:wrap">
-      <button id="saveKey">Save key</button>
+      <button id="saveKey" class="keyBtn">Save key</button>
       <button id="scanAll" style="background:var(--rose);color:#1a0f1f;border-color:var(--rose);font-weight:600">Scan all niches</button>
     </div>
   </div>
@@ -342,7 +342,12 @@ const Q={finance:['personal finance','investing stocks retirement'],insurance:['
 const STOP=new Set("a an the and or but of to in on for with at by from is are was were be been being this that these those it its i you he she we they me my your our their his her them us vs v how what why who when where which will can do does did not no yes new best top just more most than then so if as all any up out about into over after before it's i'm you're don't can't won't official video full episode ep part live 2025 2026 2027 shorts short ft feat".split(' '));
 let KEY='',busy=false;
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-KEY=store.get('nr-key','');if(KEY)$('key').value=KEY;
+// ===== YOUR API KEY: paste it between the quotes below =====
+const EMBED_KEY='AIzaSyDTzGWnPe0dIeUs4fXAv8iiakZFQdtyF6I';
+// ============================================================
+const EMBEDDED=/^AIza/.test(EMBED_KEY);
+KEY=EMBEDDED?EMBED_KEY:store.get('nr-key','');
+if(EMBEDDED){$('keyRow').hidden=true;$('saveKey').hidden=true}else if(KEY)$('key').value=KEY;
 scan=store.get('nr-scan2',null)||{niches:{},usTrending:[]};
 // quota counter, resets at midnight Pacific (YouTube's quota day)
 const pDay=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles'}).format(new Date());
@@ -430,7 +435,7 @@ $('scanAll').addEventListener('click',()=>{
 });
 $('detail').addEventListener('click',e=>{const b=e.target.closest('.scanOne');if(b)run([b.dataset.id],true)});
 showQuota();
-{const ages=Object.values(scan.niches).map(d=>new Date(d.at));if(ages.length)info(`Showing cached results for ${ages.length} niche${ages.length>1?'s':''}, newest from ${new Date(Math.max(...ages)).toLocaleString()}.`);else if(!KEY)info('Paste your API key above to start.')}
+{const ages=Object.values(scan.niches).map(d=>new Date(d.at));if(ages.length)info(`Showing cached results for ${ages.length} niche${ages.length>1?'s':''}, newest from ${new Date(Math.max(...ages)).toLocaleString()}.`);else if(!KEY)info('Paste your API key above to start.');else if(EMBEDDED)info('API key built in. Press Scan all niches, or Scan on any niche.')}
 
 drawRows();drawDetail(true);drawUS();
 }
